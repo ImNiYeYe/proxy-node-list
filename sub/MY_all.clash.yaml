@@ -1,0 +1,75 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: MY · ss · c4ee1d
+  server: 47.254.200.156
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: MY · vmess · 3205a5
+  server: 47.250.135.244
+  port: 10000
+  udp: true
+  type: vmess
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+- name: MY · vless · 8fafa2
+  server: 84.252.66.48
+  port: 2411
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: v6hn.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: MY · trojan · f10607
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  type: trojan
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: MY · vmess · 7b5729
+  server: 192.228.145.118
+  port: 10086
+  udp: true
+  type: vmess
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - MY · ss · c4ee1d
+  - MY · vmess · 3205a5
+  - MY · vless · 8fafa2
+  - MY · trojan · f10607
+  - MY · vmess · 7b5729
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - MY · ss · c4ee1d
+  - MY · vmess · 3205a5
+  - MY · vless · 8fafa2
+  - MY · trojan · f10607
+  - MY · vmess · 7b5729
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

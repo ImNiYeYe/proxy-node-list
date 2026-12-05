@@ -1,0 +1,1856 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: DE · ss · 32be3d
+  server: 193.108.116.98
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE · vless · e118a7
+  server: 191.44.118.152
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  flow: xtls-rprx-vision
+  tls: true
+  servername: node-de.webstealing.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+- name: DE · vmess · 6c0856
+  server: 193.108.117.61
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: DE · ss · 3e1408
+  server: 47.245.174.67
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 4be716
+  server: 47.91.77.165
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · 105966
+  server: 201.4.100.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: betmenvpn.store
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+- name: DE · ss · d555c6
+  server: 185.226.172.8
+  port: 8008
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+- name: DE · vless · 9d05de
+  server: demsn.welnax.ir
+  port: 9443
+  udp: true
+  type: vless
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  flow: xtls-rprx-vision
+  tls: true
+  servername: demsn.welnax.ir
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+- name: DE · ss · bd9766
+  server: 8.209.73.203
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vmess · 931635
+  server: 185.177.229.95
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: DE · vless · 23804c
+  server: 93.123.101.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de14-r.bankai.party
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+    short-id: ''
+- name: DE · vless · f5a5b8
+  server: 37.46.199.138
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5f3e8043-289f-0004-98e1-3d07f30b8140
+  flow: xtls-rprx-vision
+  tls: true
+  servername: brointelengence.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+- name: DE · ss · c30e1f
+  server: 8.220.81.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · 49317e
+  server: hw7.jirjirakirani.com
+  port: 993
+  udp: true
+  type: vless
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  tls: true
+  servername: hw7.jirjirakirani.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: hw7.jirjirakirani.com.
+- name: DE · vless · 0e1c06
+  server: 111.235.151.68
+  port: 9443
+  udp: true
+  type: vless
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  flow: xtls-rprx-vision
+  tls: true
+  servername: demsn.welnax.ir
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+- name: DE · ss · 66e9be
+  server: 47.245.173.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · ff16b9
+  server: 8.211.50.195
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · df2fce
+  server: 152.53.182.222
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.github.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+- name: DE · ss · 06a396
+  server: 107.151.141.238
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+- name: DE · vmess · 1366a8
+  server: 91.107.169.224
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    v2ray-http-upgrade: true
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.dns-look.space.
+- name: DE · vless · b3a155
+  server: 45.145.56.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  tls: true
+  servername: 45.145.56.78
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: DE · vless · 558dde
+  server: 91.107.188.129
+  port: 2083
+  udp: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: DE · vless · 17c7bc
+  server: cloud-de04.dynv6.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: tradingview.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+- name: DE · vless · 821a3c
+  server: 178.104.236.189
+  port: 8455
+  udp: true
+  type: vless
+  uuid: d321f7ae-eb2d-493e-b8fe-0d72bf37a326
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ads.x5.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+- name: DE · ss · 6a056b
+  server: 8.209.117.187
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · dbb2f0
+  server: 47.91.74.232
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · 24e103
+  server: 83.243.86.215
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: durov.sky-vault.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+- name: DE · vless · ca4bfa
+  server: 104.224.47.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: DE · vless · c9b137
+  server: 2.26.81.71
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250
+  flow: xtls-rprx-vision
+  tls: true
+  servername: max.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI
+    short-id: 10e8df4315515493
+- name: DE · vless · 81d575
+  server: 45.145.56.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  tls: true
+  servername: de5.omgcloud.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: DE · vless · 41b6c3
+  server: 152.53.236.22
+  port: 443
+  udp: true
+  type: vless
+  uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs
+    short-id: 7a76f3c4b9dd
+- name: DE · vless · 0b33a4
+  server: 212.17.225.65
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ger10.starmy.store
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+- name: DE · vless · 423bd7
+  server: ger10.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ger10.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 7a0120ca0e48b68d
+- name: DE · vless · 3d9953
+  server: 212.16.92.154
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: DE · vless · f6e25e
+  server: 91.107.182.189
+  port: 993
+  udp: true
+  type: vless
+  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
+  tls: true
+  servername: hw8.iranichergh.com.
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: hw8.iranichergh.com.
+- name: DE · vless · b5a153
+  server: de1.0a0.uk
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
+    short-id: d7f53772804d2cd0
+- name: DE · vless · f1ff23
+  server: 8d3887t.nl25.h1clayd.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- name: DE · vless · 93cf69
+  server: 202.61.246.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
+    short-id: d7f53772804d2cd0
+- name: DE · vless · d99e9a
+  server: 147.93.173.45
+  port: 10444
+  udp: true
+  type: vless
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: video.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+- name: DE · vless · f82000
+  server: durov.sky-vault.top
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: durov.sky-vault.top
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+- name: DE · vless · ea1631
+  server: 179e8ft.us3.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  servername: 179e8ft.us3.nodegate.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo
+    short-id: 124d6c010d03e1af
+- name: DE · ss · 26a5de
+  server: 8.209.72.224
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · b2aa9b
+  server: 194.61.31.126
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+- name: DE · vless · 02f4c3
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+- name: DE · vless · 83823a
+  server: 178.212.35.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+- name: DE · vless · dde69a
+  server: in.smrtai.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+- name: DE · vless · da7cdb
+  server: 91.107.185.86
+  port: 16893
+  udp: true
+  type: vless
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  tls: true
+  servername: play.google.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+- name: DE · vless · dd32d4
+  server: 95e489t.pl17.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+- name: DE · vless · 31e954
+  server: direct.newsportal.click
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250
+  flow: xtls-rprx-vision
+  tls: true
+  servername: max.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI
+    short-id: 10e8df4315515493
+- name: DE · vless · 35c2b1
+  server: 161.97.160.224
+  port: 443
+  udp: true
+  type: vless
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+- name: DE · ss · f319df
+  server: 8.209.106.54
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 68506c
+  server: 145.225.92.204
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ALQUUDx0IjczYJmyOz_szIveYfW8h6Bh
+- name: DE · ss · b91f53
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: DE · ss · 4a6054
+  server: 47.254.149.216
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · b4d5a0
+  server: leviko-de7253.shopingggg.ir
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 6faab4
+  server: 47.254.171.1
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vmess · 03acd5
+  server: 178.105.180.142
+  port: 4443
+  udp: true
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+- name: DE · ss · 8a0a7a
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: DE · hysteria2 · f37fe5
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: vPNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · vless · cf778a
+  server: 45.90.99.116
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  tls: true
+  servername: playza-app.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+    short-id: ''
+- name: DE · vless · 408d1d
+  server: 46.247.109.135
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  tls: true
+  servername: graff.cosmograff.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+    short-id: ''
+- name: DE · vmess · 9b0d8f
+  server: pUWwezf51uThORbP.v.3dns.vip
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 185229d401c34fc988127db14324c98b
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: pUWwezf51uThORbP.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: pUWwezf51uThORbP.v.3dns.vip
+- name: DE · vmess · e642c5
+  server: 178.105.168.171
+  port: 2110
+  udp: true
+  type: vmess
+  uuid: 06d4d001-4168-4876-9416-7caecf578f40
+  alterId: 0
+  cipher: auto
+- name: DE · vmess · 4a0eb1
+  server: YRwKyh6wttX2T9tp.v.3dns.vip
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 260d52aa163546b5a6cca8a13462f0dd
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: YRwKyh6wttX2T9tp.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: YRwKyh6wttX2T9tp.v.3dns.vip
+- name: DE · vmess · a37883
+  server: 85.215.41.19
+  port: 443
+  udp: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  network: ws
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+- name: DE · vmess · 8d70be
+  server: 57.129.59.200
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: serkat.org
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: serkat.org
+- name: DE · vmess · 4f63a3
+  server: m.cnmjin.net
+  port: 16632
+  udp: true
+  type: vmess
+  uuid: 21af4a11-cf99-4370-bdd7-8a50cd0c6c49
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: e176d51869ea80390a96391ec8361f3f.mobgslb.tbcache.com
+- name: DE · vmess · b7abdc
+  server: t.cnmjcn.cyou
+  port: 16632
+  udp: true
+  type: vmess
+  uuid: 56a511bd-f207-48f4-be5b-4652afe178a4
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 686a7558df571afb1408b0e77ae4f687.mobgslb.tbcache.com
+- name: DE · ss · 52cb75
+  server: 47.245.170.82
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 15decd
+  server: 47.254.174.203
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 13158d
+  server: 47.254.128.109
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · f55e30
+  server: 47.245.174.186
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 607c9b
+  server: 47.245.167.223
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vmess · 818053
+  server: 193.108.119.87
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: DE · ss · 19fa8c
+  server: 8.209.119.127
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 2cd9cd
+  server: 47.254.167.157
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · df65c2
+  server: 82.118.19.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+- name: DE · vless · 97f6db
+  server: 57.129.41.216
+  port: 80
+  udp: true
+  type: vless
+  uuid: 18535741-e8b3-4b43-9348-785b55936751
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: DE · vless · 09b6fe
+  server: hw7.jirjirakirani.com
+  port: 993
+  udp: true
+  type: vless
+  uuid: 76f48d1f-113a-4f4a-b67b-ecc8dc172218
+  tls: true
+  servername: hw7.jirjirakirani.com.
+  skip-cert-verify: true
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: DE · vless · cdae08
+  server: hw8.iranichergh.com
+  port: 993
+  udp: true
+  type: vless
+  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
+  tls: true
+  servername: hw8.iranichergh.com.
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: DE · vless · cee3ba
+  server: 83.243.86.209
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: durov.sky-vault.top
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+- name: DE · ss · c247f7
+  server: 47.91.91.33
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · 501418
+  server: 57.129.41.216
+  port: 80
+  udp: true
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  packet-encoding: xudp
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: DE · ss · 767c48
+  server: 8.211.57.86
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 2fbebd
+  server: 8.211.38.49
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · vless · ee2e13
+  server: de-tube-01.cccpbot.fuck-rkn.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2564cfc7-0251-493b-98bd-1b55e9b9b85d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de.ussr.party
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: DE · trojan · 243b9f
+  server: 156.226.174.41
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  skip-cert-verify: true
+- name: DE · vless · e8f548
+  server: k7m2.mediastok.shop
+  port: 2407
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: k7m2.mediastok.shop
+  client-fingerprint: edge
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: DE · vless · 4df49b
+  server: 185.125.50.189
+  port: 443
+  udp: true
+  type: vless
+  uuid: edb49b8b-42b1-46af-8e14-eded863166a1
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de.pinkworld.online
+  client-fingerprint: qq
+  reality-opts:
+    public-key: _PloBSRuDyGJljTKJt75dOqUFaUJValJiV9_uoTIHVQ
+    short-id: d19c73bd15c304d1
+- name: DE · trojan · 0aaa34
+  server: t29.emnode.top
+  port: 3232
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t29.emnode.top
+  client-fingerprint: chrome
+- name: DE · vless · 9a40df
+  server: r2kv.mediastok.shop
+  port: 2403
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: r2kv.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: DE · trojan · 6aeb90
+  server: t21.emnode.top
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  client-fingerprint: chrome
+- name: DE · vless · 787f94
+  server: 88.216.70.70
+  port: 443
+  udp: true
+  type: vless
+  uuid: b20df7fd-d742-46c5-ac3e-849a56e812f6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.streamru14.net
+  client-fingerprint: firefox
+- name: DE · vless · 1f7586
+  server: 45.90.99.161
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  tls: true
+  servername: de-modx.nodexphere.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
+    short-id: ''
+- name: DE · vless · 0c6de7
+  server: 50.7.125.62
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 14749907-2996-4555-868d-9741ceb7b5db
+  flow: xtls-rprx-vision
+  tls: true
+  servername: germka.romennaya.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZN-bwptpqDDxt9jeiE-FVF6bpXg6ZlrzNwUnoI1760s
+    short-id: 043b0bdef990d053
+- name: DE · vless · b93ba3
+  server: h6zp.mediastok.shop
+  port: 2404
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: h6zp.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: DE · vless · ef0161
+  server: 185.141.227.241
+  port: 1084
+  udp: true
+  type: vless
+  uuid: 8346b2c4-538a-4729-91dc-e4a08ed2ebab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: stream.selectus.ru
+  client-fingerprint: edge
+  reality-opts:
+    public-key: GyYuIjccJJRQZM72MGdBQEwGwGR9e0UMNlJxw0sQR2M
+    short-id: 38560e0003d69843
+- name: DE · vless · 572d71
+  server: d780cfdf.nl19.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 33c423f2-ecba-4b23-927a-4c5d0e017ebf
+  flow: xtls-rprx-vision
+  tls: true
+  servername: d780cfdf.nl19.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: rRl6Um92IHe06XWzyvcsRGvPNBO-UeU3dOC7UI1kXmM
+    short-id: 7e70a8579c560c14
+- name: DE · vless · a79286
+  server: 78.18.7.104
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 67eb8624-ff09-40d1-aaab-b514fc1e638a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.107.217.233.167.clients.your-server.de
+  client-fingerprint: firefox
+- name: DE · vless · c85bb4
+  server: insightfailover.ratethatrestaurant.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 10a489a6-c509-0002-8286-6db04c1a3d93
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: DE · vless · 5a0fa3
+  server: fi2-serv.maxleshax.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: ac6c9778-7be2-474e-85fb-5725549b7220
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi2-serv.maxleshax.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zWjUMD-iInBWwLrHKhu2O3eogAKGm6NVY0ueUTkeHGc
+    short-id: 1047b5ccf227653c
+- name: DE · vless · bf420a
+  server: 212.17.225.131
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0bffe81b-737e-477f-930a-79287166c5aa
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de-pirs1.maxtelemost.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CJcLmxzLM37buvS-jXkorKK0ofX8pc09pLeCOPmM2UI
+    short-id: ''
+- name: DE · vless · 259bd8
+  server: 31.77.7.146
+  port: 443
+  udp: true
+  type: vless
+  uuid: ac6c9778-7be2-474e-85fb-5725549b7220
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi2-serv.maxleshax.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zWjUMD-iInBWwLrHKhu2O3eogAKGm6NVY0ueUTkeHGc
+    short-id: 1047b5ccf227653c
+- name: DE · vless · a95173
+  server: p8dw.mediastok.shop
+  port: 2400
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: p8dw.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: DE · vless · 19f209
+  server: 94.159.98.82
+  port: 2053
+  udp: true
+  type: vless
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+- name: DE · vless · 303ae5
+  server: 185.125.50.21
+  port: 2053
+  udp: true
+  type: vless
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 185.125.50.21
+  client-fingerprint: firefox
+- name: DE · vless · d31ed1
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: DE · ss · a517ae
+  server: 47.254.170.95
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 83986a
+  server: 213.202.208.199
+  port: 7001
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: DE · vless · 6d4113
+  server: 212.16.92.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
+  tls: true
+  servername: mother-earth.fyi
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: DE · vless · 8a7357
+  server: 63.189.233.45
+  port: 39011
+  udp: true
+  type: vless
+  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+  tls: true
+  servername: 63.189.233.45
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  network: h2
+  h2-opts:
+    host: []
+    path: /
+- name: DE · vless · f94f4b
+  server: 138.124.37.18
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  tls: true
+  servername: de-modx.nodexphere.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
+    short-id: ''
+- name: DE · ss · 388e14
+  server: 145.239.1.100
+  port: 8881
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: DE · vmess · db5446
+  server: 5.75.201.2
+  port: 443
+  udp: true
+  type: vmess
+  uuid: c44c4ee0-6294-45b5-8a34-98e19f92e92a
+  alterId: 0
+  cipher: auto
+- name: DE · vmess · aa5941
+  server: 143.14.59.109
+  port: 2100
+  udp: true
+  type: vmess
+  uuid: 6b306661-93c7-4653-94d6-a8adb742b82f
+  alterId: 0
+  cipher: auto
+- name: DE · vmess · e7bcf6
+  server: 109.70.74.113
+  port: 30553
+  udp: true
+  type: vmess
+  uuid: 0490055e-41b4-4deb-a171-c8ec5c31cd46
+  alterId: 0
+  cipher: auto
+- name: DE · vmess · 4beb79
+  server: 109.70.74.217
+  port: 19829
+  udp: true
+  type: vmess
+  uuid: a83f3700-e75b-47c1-aff8-808ea793f23d
+  alterId: 0
+  cipher: auto
+- name: DE · vmess · 475db5
+  server: octpus2.gsmonline.ir
+  port: 8080
+  udp: true
+  type: vmess
+  uuid: 08e70d4f-c41e-4907-8205-9a7d3c73028a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snapp.ir
+- name: DE · vmess · 16f75b
+  server: 141.95.55.70
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 2496f711-f6c5-40ee-b9a3-972241fb09d4
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: DE · vless · 62a32e
+  server: 45.147.48.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+  tls: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: snip.edgeoneai.cc.cd
+- name: DE · vless · 85fc93
+  server: 45.90.99.86
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  tls: true
+  servername: playza-app.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+    short-id: ''
+- name: DE · hysteria2 · c63085
+  server: 2.27.41.111
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+- name: DE · vless · 11ef78
+  server: 45.131.65.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: auto-2.storagedirectguide.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: AiLOqdc8MtLlRdtyjM9wNd1CIStXleOlP6-NCOSKlTg
+    short-id: ''
+- name: DE · vless · fb5127
+  server: 84.21.189.147
+  port: 10182
+  udp: true
+  type: vless
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+  tls: true
+  servername: sub3.newvpnsubscribe.cfd
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: GXtqCC-ZBjlrf_y-HF228ycd5PkHjo1xzvDrxo__fAw
+    short-id: eaa0aa40a0
+- name: DE · vless · 96dac2
+  server: sub3.newvpnsubscribe.cfd
+  port: 10182
+  udp: true
+  type: vless
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+  tls: true
+  servername: sub3.newvpnsubscribe.cfd
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: GXtqCC-ZBjlrf_y-HF228ycd5PkHjo1xzvDrxo__fAw
+    short-id: eaa0aa40a0
+- name: DE · hysteria2 · 943064
+  server: 128.140.7.223
+  port: 30000
+  udp: true
+  type: hysteria2
+  password: 71rv8razg7dylovi
+  sni: dash.mahdighofran.xyz
+  obfs: salamander
+  obfs-password: ovhugc2itg9w5jyx
+- name: DE · hysteria2 · 1bff9c
+  server: 179.61.132.96
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: KevinZakarian
+  sni: 179.61.132.96
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: KevinZakarian
+- name: DE · hysteria2 · e9d4ce
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: Telegram-vpnjey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 26aa17
+  server: 179.61.138.145
+  port: 443
+  udp: true
+  type: hysteria2
+  password: Telegram
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · fea55b
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: VPNJEY
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 63d3ba
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: VPNJEy
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · a2fbb0
+  server: 2a0f:5707:aaf1:11a6::1
+  port: 5707
+  udp: true
+  type: hysteria2
+  password: VPNJEy
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 9bc5b2
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: VPNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · fa0c0b
+  server: 2a0f:5707:aaf1:11a6::1
+  port: 5707
+  udp: true
+  type: hysteria2
+  password: VPNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 5fc06a
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: VpNJEy
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · a92d7d
+  server: 2a0f:5707:aaf1:11a6::1
+  port: 5707
+  udp: true
+  type: hysteria2
+  password: VpNJEy
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 4ea9c0
+  server: 181.214.99.162
+  port: 35000
+  udp: true
+  type: hysteria2
+  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
+  sni: api.kermanshahi.org
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
+- name: DE · hysteria2 · 9f3cfa
+  server: 5.175.249.174
+  port: 35000
+  udp: true
+  type: hysteria2
+  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
+  sni: api.kermanshahi.org
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
+- name: DE · hysteria2 · 0ba610
+  server: 2a0f:5707:aaf1:11a6::1
+  port: 5707
+  udp: true
+  type: hysteria2
+  password: vPNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 75742c
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: vpNJEy
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · b7ce88
+  server: 2a0f:5707:aaf1:11a6::1
+  port: 5707
+  udp: true
+  type: hysteria2
+  password: vpNJEy
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · c46a3f
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: vpNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 779cea
+  server: 2a0f:5707:aaf1:11a6::1
+  port: 5707
+  udp: true
+  type: hysteria2
+  password: vpNJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 74ce1a
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: vpnJey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: DE · hysteria2 · 517679
+  server: 179.61.138.145
+  port: 36264
+  udp: true
+  type: hysteria2
+  password: vpnjey
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - DE · ss · 32be3d
+  - DE · vless · e118a7
+  - DE · vmess · 6c0856
+  - DE · ss · 3e1408
+  - DE · ss · 4be716
+  - DE · vless · 105966
+  - DE · ss · d555c6
+  - DE · vless · 9d05de
+  - DE · ss · bd9766
+  - DE · vmess · 931635
+  - DE · vless · 23804c
+  - DE · vless · f5a5b8
+  - DE · ss · c30e1f
+  - DE · vless · 49317e
+  - DE · vless · 0e1c06
+  - DE · ss · 66e9be
+  - DE · ss · ff16b9
+  - DE · vless · df2fce
+  - DE · ss · 06a396
+  - DE · vmess · 1366a8
+  - DE · vless · b3a155
+  - DE · vless · 558dde
+  - DE · vless · 17c7bc
+  - DE · vless · 821a3c
+  - DE · ss · 6a056b
+  - DE · ss · dbb2f0
+  - DE · vless · 24e103
+  - DE · vless · ca4bfa
+  - DE · vless · c9b137
+  - DE · vless · 81d575
+  - DE · vless · 41b6c3
+  - DE · vless · 0b33a4
+  - DE · vless · 423bd7
+  - DE · vless · 3d9953
+  - DE · vless · f6e25e
+  - DE · vless · b5a153
+  - DE · vless · f1ff23
+  - DE · vless · 93cf69
+  - DE · vless · d99e9a
+  - DE · vless · f82000
+  - DE · vless · ea1631
+  - DE · ss · 26a5de
+  - DE · vless · b2aa9b
+  - DE · vless · 02f4c3
+  - DE · vless · 83823a
+  - DE · vless · dde69a
+  - DE · vless · da7cdb
+  - DE · vless · dd32d4
+  - DE · vless · 31e954
+  - DE · vless · 35c2b1
+  - DE · ss · f319df
+  - DE · ss · 68506c
+  - DE · ss · b91f53
+  - DE · ss · 4a6054
+  - DE · ss · b4d5a0
+  - DE · ss · 6faab4
+  - DE · vmess · 03acd5
+  - DE · ss · 8a0a7a
+  - DE · hysteria2 · f37fe5
+  - DE · vless · cf778a
+  - DE · vless · 408d1d
+  - DE · vmess · 9b0d8f
+  - DE · vmess · e642c5
+  - DE · vmess · 4a0eb1
+  - DE · vmess · a37883
+  - DE · vmess · 8d70be
+  - DE · vmess · 4f63a3
+  - DE · vmess · b7abdc
+  - DE · ss · 52cb75
+  - DE · ss · 15decd
+  - DE · ss · 13158d
+  - DE · ss · f55e30
+  - DE · ss · 607c9b
+  - DE · vmess · 818053
+  - DE · ss · 19fa8c
+  - DE · ss · 2cd9cd
+  - DE · vless · df65c2
+  - DE · vless · 97f6db
+  - DE · vless · 09b6fe
+  - DE · vless · cdae08
+  - DE · vless · cee3ba
+  - DE · ss · c247f7
+  - DE · vless · 501418
+  - DE · ss · 767c48
+  - DE · ss · 2fbebd
+  - DE · vless · ee2e13
+  - DE · trojan · 243b9f
+  - DE · vless · e8f548
+  - DE · vless · 4df49b
+  - DE · trojan · 0aaa34
+  - DE · vless · 9a40df
+  - DE · trojan · 6aeb90
+  - DE · vless · 787f94
+  - DE · vless · 1f7586
+  - DE · vless · 0c6de7
+  - DE · vless · b93ba3
+  - DE · vless · ef0161
+  - DE · vless · 572d71
+  - DE · vless · a79286
+  - DE · vless · c85bb4
+  - DE · vless · 5a0fa3
+  - DE · vless · bf420a
+  - DE · vless · 259bd8
+  - DE · vless · a95173
+  - DE · vless · 19f209
+  - DE · vless · 303ae5
+  - DE · vless · d31ed1
+  - DE · ss · a517ae
+  - DE · ss · 83986a
+  - DE · vless · 6d4113
+  - DE · vless · 8a7357
+  - DE · vless · f94f4b
+  - DE · ss · 388e14
+  - DE · vmess · db5446
+  - DE · vmess · aa5941
+  - DE · vmess · e7bcf6
+  - DE · vmess · 4beb79
+  - DE · vmess · 475db5
+  - DE · vmess · 16f75b
+  - DE · vless · 62a32e
+  - DE · vless · 85fc93
+  - DE · hysteria2 · c63085
+  - DE · vless · 11ef78
+  - DE · vless · fb5127
+  - DE · vless · 96dac2
+  - DE · hysteria2 · 943064
+  - DE · hysteria2 · 1bff9c
+  - DE · hysteria2 · e9d4ce
+  - DE · hysteria2 · 26aa17
+  - DE · hysteria2 · fea55b
+  - DE · hysteria2 · 63d3ba
+  - DE · hysteria2 · a2fbb0
+  - DE · hysteria2 · 9bc5b2
+  - DE · hysteria2 · fa0c0b
+  - DE · hysteria2 · 5fc06a
+  - DE · hysteria2 · a92d7d
+  - DE · hysteria2 · 4ea9c0
+  - DE · hysteria2 · 9f3cfa
+  - DE · hysteria2 · 0ba610
+  - DE · hysteria2 · 75742c
+  - DE · hysteria2 · b7ce88
+  - DE · hysteria2 · c46a3f
+  - DE · hysteria2 · 779cea
+  - DE · hysteria2 · 74ce1a
+  - DE · hysteria2 · 517679
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - DE · ss · 32be3d
+  - DE · vless · e118a7
+  - DE · vmess · 6c0856
+  - DE · ss · 3e1408
+  - DE · ss · 4be716
+  - DE · vless · 105966
+  - DE · ss · d555c6
+  - DE · vless · 9d05de
+  - DE · ss · bd9766
+  - DE · vmess · 931635
+  - DE · vless · 23804c
+  - DE · vless · f5a5b8
+  - DE · ss · c30e1f
+  - DE · vless · 49317e
+  - DE · vless · 0e1c06
+  - DE · ss · 66e9be
+  - DE · ss · ff16b9
+  - DE · vless · df2fce
+  - DE · ss · 06a396
+  - DE · vmess · 1366a8
+  - DE · vless · b3a155
+  - DE · vless · 558dde
+  - DE · vless · 17c7bc
+  - DE · vless · 821a3c
+  - DE · ss · 6a056b
+  - DE · ss · dbb2f0
+  - DE · vless · 24e103
+  - DE · vless · ca4bfa
+  - DE · vless · c9b137
+  - DE · vless · 81d575
+  - DE · vless · 41b6c3
+  - DE · vless · 0b33a4
+  - DE · vless · 423bd7
+  - DE · vless · 3d9953
+  - DE · vless · f6e25e
+  - DE · vless · b5a153
+  - DE · vless · f1ff23
+  - DE · vless · 93cf69
+  - DE · vless · d99e9a
+  - DE · vless · f82000
+  - DE · vless · ea1631
+  - DE · ss · 26a5de
+  - DE · vless · b2aa9b
+  - DE · vless · 02f4c3
+  - DE · vless · 83823a
+  - DE · vless · dde69a
+  - DE · vless · da7cdb
+  - DE · vless · dd32d4
+  - DE · vless · 31e954
+  - DE · vless · 35c2b1
+  - DE · ss · f319df
+  - DE · ss · 68506c
+  - DE · ss · b91f53
+  - DE · ss · 4a6054
+  - DE · ss · b4d5a0
+  - DE · ss · 6faab4
+  - DE · vmess · 03acd5
+  - DE · ss · 8a0a7a
+  - DE · hysteria2 · f37fe5
+  - DE · vless · cf778a
+  - DE · vless · 408d1d
+  - DE · vmess · 9b0d8f
+  - DE · vmess · e642c5
+  - DE · vmess · 4a0eb1
+  - DE · vmess · a37883
+  - DE · vmess · 8d70be
+  - DE · vmess · 4f63a3
+  - DE · vmess · b7abdc
+  - DE · ss · 52cb75
+  - DE · ss · 15decd
+  - DE · ss · 13158d
+  - DE · ss · f55e30
+  - DE · ss · 607c9b
+  - DE · vmess · 818053
+  - DE · ss · 19fa8c
+  - DE · ss · 2cd9cd
+  - DE · vless · df65c2
+  - DE · vless · 97f6db
+  - DE · vless · 09b6fe
+  - DE · vless · cdae08
+  - DE · vless · cee3ba
+  - DE · ss · c247f7
+  - DE · vless · 501418
+  - DE · ss · 767c48
+  - DE · ss · 2fbebd
+  - DE · vless · ee2e13
+  - DE · trojan · 243b9f
+  - DE · vless · e8f548
+  - DE · vless · 4df49b
+  - DE · trojan · 0aaa34
+  - DE · vless · 9a40df
+  - DE · trojan · 6aeb90
+  - DE · vless · 787f94
+  - DE · vless · 1f7586
+  - DE · vless · 0c6de7
+  - DE · vless · b93ba3
+  - DE · vless · ef0161
+  - DE · vless · 572d71
+  - DE · vless · a79286
+  - DE · vless · c85bb4
+  - DE · vless · 5a0fa3
+  - DE · vless · bf420a
+  - DE · vless · 259bd8
+  - DE · vless · a95173
+  - DE · vless · 19f209
+  - DE · vless · 303ae5
+  - DE · vless · d31ed1
+  - DE · ss · a517ae
+  - DE · ss · 83986a
+  - DE · vless · 6d4113
+  - DE · vless · 8a7357
+  - DE · vless · f94f4b
+  - DE · ss · 388e14
+  - DE · vmess · db5446
+  - DE · vmess · aa5941
+  - DE · vmess · e7bcf6
+  - DE · vmess · 4beb79
+  - DE · vmess · 475db5
+  - DE · vmess · 16f75b
+  - DE · vless · 62a32e
+  - DE · vless · 85fc93
+  - DE · hysteria2 · c63085
+  - DE · vless · 11ef78
+  - DE · vless · fb5127
+  - DE · vless · 96dac2
+  - DE · hysteria2 · 943064
+  - DE · hysteria2 · 1bff9c
+  - DE · hysteria2 · e9d4ce
+  - DE · hysteria2 · 26aa17
+  - DE · hysteria2 · fea55b
+  - DE · hysteria2 · 63d3ba
+  - DE · hysteria2 · a2fbb0
+  - DE · hysteria2 · 9bc5b2
+  - DE · hysteria2 · fa0c0b
+  - DE · hysteria2 · 5fc06a
+  - DE · hysteria2 · a92d7d
+  - DE · hysteria2 · 4ea9c0
+  - DE · hysteria2 · 9f3cfa
+  - DE · hysteria2 · 0ba610
+  - DE · hysteria2 · 75742c
+  - DE · hysteria2 · b7ce88
+  - DE · hysteria2 · c46a3f
+  - DE · hysteria2 · 779cea
+  - DE · hysteria2 · 74ce1a
+  - DE · hysteria2 · 517679
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

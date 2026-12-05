@@ -1,0 +1,204 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "AE · hysteria2 · 2d91c2",
+        "AE · vless · 943756",
+        "AE · vless · a1395c",
+        "AE · vless · 133e18",
+        "AE · vless · 3e0b5b",
+        "AE · vless · eca983",
+        "AE · vless · 786d8c",
+        "AE · vless · 5a8be3"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "AE · hysteria2 · 2d91c2",
+        "AE · vless · 943756",
+        "AE · vless · a1395c",
+        "AE · vless · 133e18",
+        "AE · vless · 3e0b5b",
+        "AE · vless · eca983",
+        "AE · vless · 786d8c",
+        "AE · vless · 5a8be3"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "AE · hysteria2 · 2d91c2",
+      "server": "31.56.187.52",
+      "server_port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "tls": {
+        "enabled": true,
+        "server_name": "ex.physics.rest",
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · 943756",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · a1395c",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · 133e18",
+      "server": "153.75.93.13",
+      "server_port": 2403,
+      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "r2kv.mediastok.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "short_id": "85a933120af08de3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · 3e0b5b",
+      "server": "217.60.56.76",
+      "server_port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "maps.larchstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI",
+          "short_id": "3fe053968bc3e763"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · eca983",
+      "server": "217.60.57.76",
+      "server_port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "glyphs.larchstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
+          "short_id": "c41e35299956dfb4"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · 786d8c",
+      "server": "de.srv.hiddenmedia.pw",
+      "server_port": 443,
+      "uuid": "74137c20-a533-45e6-b1a4-1bcd0f7c58ab",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "de.srv.hiddenmedia.pw",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
+          "short_id": "e496f788cd4b7402"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AE · vless · 5a8be3",
+      "server": "217.60.57.77",
+      "server_port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "glyphs.larchstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
+          "short_id": "c41e35299956dfb4"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

@@ -1,0 +1,1029 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: GB · vless · 7fa24e
+  server: 136.148.77.240
+  port: 443
+  udp: true
+  type: vless
+  uuid: a9c9efca-446f-4802-a63a-a1f991111d4e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 45.kiska.lol
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ
+    short-id: a150dff4
+- name: GB · ss · f714fa
+  server: 38.114.120.221
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · ss · 6745a8
+  server: 185.176.206.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · vmess · 419351
+  server: 142.202.51.42
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: GB · ss · 11d042
+  server: 66.163.117.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: GB · ss · fb60c4
+  server: 198.244.202.215
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · vless · 68ea19
+  server: 51.89.194.151
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 7a321450-69a3-4fe5-b347-ad2169e5d284
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
+    short-id: c36042c276917a43
+- name: GB · vless · e0af2d
+  server: 57.129.131.200
+  port: 4443
+  udp: true
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: GB · vmess · a475d1
+  server: 149.7.16.228
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: GB · ss · 604036
+  server: 185.176.204.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · ss · cf5cf5
+  server: 142.202.51.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · ss · 324d87
+  server: 141.98.101.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: GB · vless · 758deb
+  server: 82.39.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+- name: GB · vless · c8ff1b
+  server: 104.164.82.74
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: GB · vless · cc92b2
+  server: ch.alderfield.apruxdomain.xyz
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  servername: chatgpt.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks
+    short-id: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api
+- name: GB · vless · b252e8
+  server: 194.122.84.180
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+- name: GB · ss · 11687d
+  server: 82.110.60.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · hysteria2 · eea0bf
+  server: 132.243.167.204
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: ch.alderfield.apruxdomain.xyz
+- name: GB · hysteria2 · 473d30
+  server: ch.alderfield.apruxdomain.xyz
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: ch.alderfield.apruxdomain.xyz
+- name: GB · ss · 1b5813
+  server: 16.61.237.83
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: GB · vless · 04dde9
+  server: 195.206.235.74
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: f0d7aft.nl13.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+    short-id: 8956c57cb4c4f8d2
+- name: GB · vless · 3054cc
+  server: 217.154.38.127
+  port: 443
+  udp: true
+  type: vless
+  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
+    short-id: 4a1fc9b79d8314d4
+- name: GB · vless · 6d0c4e
+  server: 138.124.125.193
+  port: 10444
+  udp: true
+  type: vless
+  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ads.x5.ru
+  client-fingerprint: edge
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+- name: GB · vless · 30fab7
+  server: fr3.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+- name: GB · vless · bf0ade
+  server: 195.206.235.202
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+- name: GB · vless · 0159bd
+  server: 185.224.210.89
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
+  packet-encoding: xudp
+  tls: true
+  servername: google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+    short-id: '31'
+- name: GB · ss · 92579d
+  server: leviko-gb5120.shopingggg.ir
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · ss · 9c34b2
+  server: 198.244.201.129
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · vless · e2d702
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  packet-encoding: none
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: GB · vless · 234165
+  server: 136.148.83.70
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  packet-encoding: none
+  tls: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+  client-fingerprint: qq
+- name: GB · ss · 3456fd
+  server: 146.70.61.18
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: GB · vless · cb527a
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: GB · ss · 3d080c
+  server: 172.99.190.149
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: GB · vmess · 2a897a
+  server: kentspark.org
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: kentspark.org
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: kentspark.org
+- name: GB · ss · f301f1
+  server: 141.98.101.179
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: GB · ss · 97d16d
+  server: 141.98.101.181
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: GB · ss · 271bab
+  server: 141.98.101.182
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: GB · ss · bbc258
+  server: 185.164.175.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · vless · 3f3595
+  server: 132.243.167.204
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  servername: chatgpt.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks
+    short-id: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api
+- name: GB · vmess · e764bf
+  server: 57.129.132.223
+  port: 80
+  udp: true
+  type: vmess
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: google.com
+- name: GB · vless · 92ee24
+  server: 94.247.142.218
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  tls: true
+  servername: vpn.parsvisit.org
+  alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn.parsvisit.org
+- name: GB · vless · d99f79
+  server: 195.206.235.72
+  port: 443
+  udp: true
+  type: vless
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  tls: true
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+- name: GB · ss · d3a8bd
+  server: 94.156.250.148
+  port: 7001
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: GB · vless · 040fb7
+  server: 83.147.18.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
+    short-id: fd8cf7e1173f0edb
+- name: GB · vless · 77bac6
+  server: pol.whitelistbot.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5cb9c254-a24f-4077-a191-ee2d159cf4b6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pol.whitelistbot.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 49cgUA2sNGz1QBjZgcxqHdcyaMVtcBCGg7fYpPd9rjU
+    short-id: e874d3e2783235c8
+- name: GB · vless · 85a806
+  server: 46.243.234.230
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: burstwe.net
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: burstwe.net
+- name: GB · vless · ae62bc
+  server: gb2.huananconn.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 67433f7c-47ae-4cec-a498-346974d3fc12
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gb2.huananconn.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CdgvZNTlON4WsCXbwuLruYjAEu8xGAllDlmcINH6SRg
+    short-id: 4c1456cca839
+- name: GB · vless · 3ed57c
+  server: 2.28.138.224
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 67eb8624-ff09-40d1-aaab-b514fc1e638a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.224.138.28.2.clients.your-server.de
+  client-fingerprint: firefox
+- name: GB · vless · 2fa935
+  server: 136.148.83.69
+  port: 443
+  udp: true
+  type: vless
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+  tls: true
+  servername: szqbx-ru-77dc.my-fade.cloud
+  client-fingerprint: edge
+- name: GB · vless · b836ac
+  server: 46.243.234.101
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+    short-id: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: GB · vless · f79dc4
+  server: mostmev2.loneliumvpn.click
+  port: 2053
+  udp: true
+  type: vless
+  uuid: bfd08fe9-2120-4169-aec0-572ea0c0631c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mostmev2.loneliumvpn.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FAUuH57fLCEjk_x63ulanKPX2kEeIBiKFQgZpx_g0mA
+    short-id: ''
+- name: GB · vless · 4a3fc0
+  server: 141.0.187.196
+  port: 11443
+  udp: true
+  type: vless
+  uuid: f6cd2a37-bab0-49b6-9787-88d108d9d39d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 141.0.187.6
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: 21bb339df984afbd
+- name: GB · vless · 344771
+  server: 141.0.187.228
+  port: 11443
+  udp: true
+  type: vless
+  uuid: f7e79ddc-5bf0-4bc3-9506-0120bdca37a2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 141.0.187.228
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
+    short-id: 26ca0f0ba115925d
+- name: GB · vless · a5863c
+  server: 35.246.108.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: d804fc2d-dcfd-4889-9828-fc9cb1632503
+  flow: xtls-rprx-vision
+  tls: true
+  servername: accounts.google.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 10GB4d5vJjj6xDqTOQAgKwiuUOyn79HQp7DgK4kESzY
+    short-id: d415b2f462089f37
+- name: GB · vless · a5d5a0
+  server: 82.148.240.113
+  port: 2097
+  udp: true
+  type: vless
+  uuid: 4d4da065-349b-4bdb-b705-a8bdb7a74f17
+  flow: xtls-rprx-vision
+  tls: true
+  servername: img.dota2top.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fbmLQjD5YDZoElmr8RqRP8Lh4HxmVRlh2VYUWwyp_z8
+    short-id: 4058609b4311a5a2
+- name: GB · vless · eaab1c
+  server: 145.79.141.163
+  port: 3263
+  udp: true
+  type: vless
+  uuid: 078e0bc1-f643-4142-8d1a-352f4e5221ce
+  tls: true
+  servername: pl3-g75.wcloud.su
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: GB · vless · e4170f
+  server: 478e9.ggdrops.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3764c1c3-df27-4ec1-a1f6-37da17d10189
+  tls: true
+  servername: 478e9.ggdrops.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QHh_UJffm-Oe4QtuSljlmCBlgCPidsAVY-DGfK9DoCg
+    short-id: 9cc9137a
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: GB · vless · 63243b
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 09fc738a-92f2-434e-897b-a07e5d1c8b06
+  tls: true
+  servername: edge-ingest.cyou
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /catalog/loyalty/watch
+    headers:
+      Host: edge-ingest.cyou
+- name: GB · vless · 7dd00f
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 797a6420-d2f8-4a59-a33c-a065a105d320
+  tls: true
+  servername: de.questlobby.com
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /flow/
+- name: GB · vless · bbe29d
+  server: 84.32.177.101
+  port: 443
+  udp: true
+  type: vless
+  uuid: 404152ef-2c1d-458d-94d6-5fa8f847a65c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: macbook.plus-hit.ru
+  client-fingerprint: edge
+  reality-opts:
+    public-key: N4UtYAhibzkb0n_U2Qmqze5-lZMQqDozqg7OCqvufGA
+    short-id: 7c8e3d4a9b1f26d3
+- name: GB · vless · 7c7d50
+  server: 141.0.187.220
+  port: 11443
+  udp: true
+  type: vless
+  uuid: c8e40f7d-5d6c-4c96-8151-0582c65b5465
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 141.0.187.4
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
+    short-id: 26ca0f0ba115925d
+- name: GB · vless · a2c23c
+  server: 46.243.234.248
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  servername: mistypelican.com
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+- name: GB · vless · 0d8c22
+  server: 84.32.154.75
+  port: 443
+  udp: true
+  type: vless
+  uuid: b20df7fd-d742-46c5-ac3e-849a56e812f6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.streamru10.net
+  client-fingerprint: firefox
+- name: GB · vless · e223ee
+  server: 160.5.218.12
+  port: 8443
+  udp: true
+  type: vless
+  uuid: dba3f8aa-585e-49b7-b9e6-88684840b9c5
+  tls: true
+  servername: vk109-edge.maxleshax.icu
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /edge/v1/connect
+- name: GB · vless · 54b157
+  server: 136.148.83.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+  client-fingerprint: qq
+- name: GB · vless · 7b2df8
+  server: node-uk.connectsuite.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  tls: true
+  servername: node-uk.connectsuite.org
+- name: GB · trojan · 6e4b7e
+  server: 185.49.33.47
+  port: 8461
+  udp: true
+  type: trojan
+  password: shenmegui
+  sni: $jp.swiftfalcon.app
+- name: GB · ss · bebc2d
+  server: 172.99.190.39
+  port: 8009
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+- name: GB · ss · 926484
+  server: 212.102.53.81
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: GB · vmess · e272b6
+  server: 206.245.166.132
+  port: 34204
+  udp: true
+  type: vmess
+  uuid: f004547b-58ec-4536-9608-0d68982ea904
+  alterId: 0
+  cipher: auto
+- name: GB · ss · 4fd8fb
+  server: 172.99.190.87
+  port: 5004
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: g5MeD6Ft3CWlJId
+- name: GB · vmess · 9be062
+  server: 8.208.30.41
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 3e9165fe-9145-4ff2-a058-56678d85ca6b
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /swoole
+- name: GB · vmess · c747ac
+  server: nnnmjku.932.pp.ua
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 2bfe58f7-da1d-45df-ab43-7c665b20ee29
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: nnnmjku.932.pp.ua
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /t1UV4HSrzbWGmJtbBhmKb8nOkg
+    headers:
+      Host: nnnmjku.932.pp.ua
+- name: GB · ss · 0cd4ec
+  server: 172.99.190.61
+  port: 3389
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: GB · ss · 24c78c
+  server: 172.99.190.39
+  port: 7001
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: GB · ss · 4ef96b
+  server: 35.178.6.34
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: GB · vless · c8116a
+  server: 46.243.234.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: amedia-vod.cdnvideo.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: 5feceb66ffc8
+- name: GB · ss · 8601e4
+  server: 136.148.77.250
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: GB · vless · 4750e2
+  server: 46.243.234.71
+  port: 41443
+  udp: true
+  type: vless
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: reality-local-1.concept7.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: 4e07408562be
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - GB · vless · 7fa24e
+  - GB · ss · f714fa
+  - GB · ss · 6745a8
+  - GB · vmess · 419351
+  - GB · ss · 11d042
+  - GB · ss · fb60c4
+  - GB · vless · 68ea19
+  - GB · vless · e0af2d
+  - GB · vmess · a475d1
+  - GB · ss · 604036
+  - GB · ss · cf5cf5
+  - GB · ss · 324d87
+  - GB · vless · 758deb
+  - GB · vless · c8ff1b
+  - GB · vless · cc92b2
+  - GB · vless · b252e8
+  - GB · ss · 11687d
+  - GB · hysteria2 · eea0bf
+  - GB · hysteria2 · 473d30
+  - GB · ss · 1b5813
+  - GB · vless · 04dde9
+  - GB · vless · 3054cc
+  - GB · vless · 6d0c4e
+  - GB · vless · 30fab7
+  - GB · vless · bf0ade
+  - GB · vless · 0159bd
+  - GB · ss · 92579d
+  - GB · ss · 9c34b2
+  - GB · vless · e2d702
+  - GB · vless · 234165
+  - GB · ss · 3456fd
+  - GB · vless · cb527a
+  - GB · ss · 3d080c
+  - GB · vmess · 2a897a
+  - GB · ss · f301f1
+  - GB · ss · 97d16d
+  - GB · ss · 271bab
+  - GB · ss · bbc258
+  - GB · vless · 3f3595
+  - GB · vmess · e764bf
+  - GB · vless · 92ee24
+  - GB · vless · d99f79
+  - GB · ss · d3a8bd
+  - GB · vless · 040fb7
+  - GB · vless · 77bac6
+  - GB · vless · 85a806
+  - GB · vless · ae62bc
+  - GB · vless · 3ed57c
+  - GB · vless · 2fa935
+  - GB · vless · b836ac
+  - GB · vless · f79dc4
+  - GB · vless · 4a3fc0
+  - GB · vless · 344771
+  - GB · vless · a5863c
+  - GB · vless · a5d5a0
+  - GB · vless · eaab1c
+  - GB · vless · e4170f
+  - GB · vless · 63243b
+  - GB · vless · 7dd00f
+  - GB · vless · bbe29d
+  - GB · vless · 7c7d50
+  - GB · vless · a2c23c
+  - GB · vless · 0d8c22
+  - GB · vless · e223ee
+  - GB · vless · 54b157
+  - GB · vless · 7b2df8
+  - GB · trojan · 6e4b7e
+  - GB · ss · bebc2d
+  - GB · ss · 926484
+  - GB · vmess · e272b6
+  - GB · ss · 4fd8fb
+  - GB · vmess · 9be062
+  - GB · vmess · c747ac
+  - GB · ss · 0cd4ec
+  - GB · ss · 24c78c
+  - GB · ss · 4ef96b
+  - GB · vless · c8116a
+  - GB · ss · 8601e4
+  - GB · vless · 4750e2
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - GB · vless · 7fa24e
+  - GB · ss · f714fa
+  - GB · ss · 6745a8
+  - GB · vmess · 419351
+  - GB · ss · 11d042
+  - GB · ss · fb60c4
+  - GB · vless · 68ea19
+  - GB · vless · e0af2d
+  - GB · vmess · a475d1
+  - GB · ss · 604036
+  - GB · ss · cf5cf5
+  - GB · ss · 324d87
+  - GB · vless · 758deb
+  - GB · vless · c8ff1b
+  - GB · vless · cc92b2
+  - GB · vless · b252e8
+  - GB · ss · 11687d
+  - GB · hysteria2 · eea0bf
+  - GB · hysteria2 · 473d30
+  - GB · ss · 1b5813
+  - GB · vless · 04dde9
+  - GB · vless · 3054cc
+  - GB · vless · 6d0c4e
+  - GB · vless · 30fab7
+  - GB · vless · bf0ade
+  - GB · vless · 0159bd
+  - GB · ss · 92579d
+  - GB · ss · 9c34b2
+  - GB · vless · e2d702
+  - GB · vless · 234165
+  - GB · ss · 3456fd
+  - GB · vless · cb527a
+  - GB · ss · 3d080c
+  - GB · vmess · 2a897a
+  - GB · ss · f301f1
+  - GB · ss · 97d16d
+  - GB · ss · 271bab
+  - GB · ss · bbc258
+  - GB · vless · 3f3595
+  - GB · vmess · e764bf
+  - GB · vless · 92ee24
+  - GB · vless · d99f79
+  - GB · ss · d3a8bd
+  - GB · vless · 040fb7
+  - GB · vless · 77bac6
+  - GB · vless · 85a806
+  - GB · vless · ae62bc
+  - GB · vless · 3ed57c
+  - GB · vless · 2fa935
+  - GB · vless · b836ac
+  - GB · vless · f79dc4
+  - GB · vless · 4a3fc0
+  - GB · vless · 344771
+  - GB · vless · a5863c
+  - GB · vless · a5d5a0
+  - GB · vless · eaab1c
+  - GB · vless · e4170f
+  - GB · vless · 63243b
+  - GB · vless · 7dd00f
+  - GB · vless · bbe29d
+  - GB · vless · 7c7d50
+  - GB · vless · a2c23c
+  - GB · vless · 0d8c22
+  - GB · vless · e223ee
+  - GB · vless · 54b157
+  - GB · vless · 7b2df8
+  - GB · trojan · 6e4b7e
+  - GB · ss · bebc2d
+  - GB · ss · 926484
+  - GB · vmess · e272b6
+  - GB · ss · 4fd8fb
+  - GB · vmess · 9be062
+  - GB · vmess · c747ac
+  - GB · ss · 0cd4ec
+  - GB · ss · 24c78c
+  - GB · ss · 4ef96b
+  - GB · vless · c8116a
+  - GB · ss · 8601e4
+  - GB · vless · 4750e2
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,148 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "CN · vless · 4ff13d",
+        "CN · http · 6e4b1c",
+        "CN · ss · fc4a8c",
+        "CN · vmess · c2cec2",
+        "CN · vmess · 9501c9",
+        "CN · trojan · 10df60",
+        "CN · ss · ec3278",
+        "CN · vless · af9646"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "CN · vless · 4ff13d",
+        "CN · http · 6e4b1c",
+        "CN · ss · fc4a8c",
+        "CN · vmess · c2cec2",
+        "CN · vmess · 9501c9",
+        "CN · trojan · 10df60",
+        "CN · ss · ec3278",
+        "CN · vless · af9646"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "CN · vless · 4ff13d",
+      "server": "se1.jp.fastline0927.com",
+      "server_port": 443,
+      "uuid": "7858b795-6585-4b85-974b-2130209d16a8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hhgaa.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE",
+          "short_id": "c5967a84c78d02d3"
+        }
+      }
+    },
+    {
+      "type": "http",
+      "tag": "CN · http · 6e4b1c",
+      "server": "58.254.153.146",
+      "server_port": 17981
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CN · ss · fc4a8c",
+      "server": "14.29.124.168",
+      "server_port": 25251,
+      "method": "aes-128-cfb",
+      "password": "QazEdcTgb159@$*"
+    },
+    {
+      "type": "vmess",
+      "tag": "CN · vmess · c2cec2",
+      "server": "157.148.7.55",
+      "server_port": 50011,
+      "uuid": "1b30f413-2865-4d40-9146-4207778718cd",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "vmess",
+      "tag": "CN · vmess · 9501c9",
+      "server": "183.238.202.173",
+      "server_port": 51193,
+      "uuid": "418048af-a293-4b99-9b0c-98ca3580dd24",
+      "security": "auto",
+      "alter_id": 64
+    },
+    {
+      "type": "trojan",
+      "tag": "CN · trojan · 10df60",
+      "server": "120.226.39.25",
+      "server_port": 19225,
+      "password": "0b2d98a4-25bc-3d9f-9694-9d1e929de8dd",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CN · ss · ec3278",
+      "server": "14.29.124.168",
+      "server_port": 25294,
+      "method": "aes-128-cfb",
+      "password": "QazEdcTgb159@$*"
+    },
+    {
+      "type": "vless",
+      "tag": "CN · vless · af9646",
+      "server": "106.52.219.230",
+      "server_port": 20000,
+      "uuid": "d1c0feb6-2823-40cd-a86c-e3ed55e73ff2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

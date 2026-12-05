@@ -1,0 +1,106 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: EE · vless · 40fd08
+  server: ea3933t.fi1.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+- name: EE · vless · 959234
+  server: 193.3.189.14
+  port: 443
+  udp: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+- name: EE · vless · 7cb913
+  server: 87.121.86.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: b19862d7-d3cc-4e47-8ebb-d5a22a05650e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: tv.chromocloud.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IIHyM9uT6O8UjISSvmvR5DkFOKTpIuGbeK8WSgy2vjU
+    short-id: d5d058599ea3dc1a
+- name: EE · trojan · b12bdb
+  server: 95.85.229.250
+  port: 2084
+  udp: true
+  type: trojan
+  password: YPVyL-1VPKFCqtmj0dmgPAQ8_Y-HXV5R
+  sni: login.vk.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-health-check
+- name: EE · vless · 67543e
+  server: ee.aksay.pro
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+  tls: true
+  servername: ee.aksay.pro
+  client-fingerprint: edge
+  reality-opts:
+    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
+    short-id: 4a5f04a5ea205fc3
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: EE · hysteria2 · 7ff159
+  server: 94.183.170.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  sni: w2y31bt.codyone.ru
+  skip-cert-verify: true
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - EE · vless · 40fd08
+  - EE · vless · 959234
+  - EE · vless · 7cb913
+  - EE · trojan · b12bdb
+  - EE · vless · 67543e
+  - EE · hysteria2 · 7ff159
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - EE · vless · 40fd08
+  - EE · vless · 959234
+  - EE · vless · 7cb913
+  - EE · trojan · b12bdb
+  - EE · vless · 67543e
+  - EE · hysteria2 · 7ff159
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

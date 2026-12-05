@@ -1,0 +1,68 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: UA · vless · 06e17e
+  server: api.mediatropa.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 805fe539-33fb-428d-8290-548730a8a41e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.mediatropa.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+- name: UA · vless · 1d83b2
+  server: 193.111.204.107
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2694d829-e345-4e3a-9a46-1d38f894a1f7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: xzyemdbkj7r.deliveredge.space
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA
+    short-id: 6ba85179e30d4fc2
+- name: UA · vless · f61d7d
+  server: api.mediatropa.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53bd4322-5b81-4e24-9e8a-1e85ce862ef8
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.mediatropa.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - UA · vless · 06e17e
+  - UA · vless · 1d83b2
+  - UA · vless · f61d7d
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - UA · vless · 06e17e
+  - UA · vless · 1d83b2
+  - UA · vless · f61d7d
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

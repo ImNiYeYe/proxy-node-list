@@ -1,0 +1,215 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: TR · vless · 92a1de
+  server: 153.56.231.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  tls: true
+  servername: b1fca7g.pl11.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: 761e084bfa7e0c78
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9de69a52a650
+- name: TR · vless · d86a3e
+  server: 188.132.174.237
+  port: 44309
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: TR · vless · 2a2d88
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: TR · vless · 9f2c27
+  server: f1a8d9g.se5.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  servername: f1a8d9g.se5.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
+    short-id: 4a77484861415543
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5cf02f416c89
+- name: TR · vless · 9e2235
+  server: 62.60.233.117
+  port: 443
+  udp: true
+  type: vless
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mctr.67resserv67.info
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM
+    short-id: 7a783e55a35f6335
+- name: TR · vless · 2f8317
+  server: 153.56.229.218
+  port: 443
+  udp: true
+  type: vless
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  tls: true
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+- name: TR · vless · 2e4efe
+  server: 31.56.18.99
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  flow: xtls-rprx-vision
+  tls: true
+  servername: play.cloudconsole.ru
+  client-fingerprint: safari
+  reality-opts:
+    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
+    short-id: d16188300cd57a53
+- name: TR · vless · 5fcc1d
+  server: 185.98.62.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: c78d5a04-19c5-437d-86c5-9492479b378c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: alfabank.blog
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: kwqG4Ibf2XQShhNa2MBCW0mNz4dQlHT2NQe2iRnReg4
+    short-id: aa7c41f97df1
+- name: TR · vless · e8ceee
+  server: 93.114.98.105
+  port: 443
+  udp: true
+  type: vless
+  uuid: 17068ac5-6748-406b-989e-106856b87f72
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.worldoftanks.eu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+- name: TR · vless · 2cd2c9
+  server: 31.59.216.196
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 2435d2f2-151a-4b2b-8de3-1d40405210a6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.nvidia.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU
+    short-id: 58c5b3ee013bdc8f
+- name: TR · vless · 9793c8
+  server: 185.98.62.248
+  port: 50229
+  udp: true
+  type: vless
+  uuid: c78d5a04-19c5-437d-86c5-9492479b378c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 185.98.62.248
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: La9gZiAErtkfbOsDHe_M-Drwf6rlLUBZlFdI8ZtdSFE
+    short-id: b38b957cb038385f
+- name: TR · vless · 5cda6b
+  server: brooded-plod.sports-streams.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0d395568-76c1-4264-aa88-4b9d0bfacc25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: game.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+- name: TR · vless · 29992b
+  server: 153.56.231.73
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - TR · vless · 92a1de
+  - TR · vless · d86a3e
+  - TR · vless · 2a2d88
+  - TR · vless · 9f2c27
+  - TR · vless · 9e2235
+  - TR · vless · 2f8317
+  - TR · vless · 2e4efe
+  - TR · vless · 5fcc1d
+  - TR · vless · e8ceee
+  - TR · vless · 2cd2c9
+  - TR · vless · 9793c8
+  - TR · vless · 5cda6b
+  - TR · vless · 29992b
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - TR · vless · 92a1de
+  - TR · vless · d86a3e
+  - TR · vless · 2a2d88
+  - TR · vless · 9f2c27
+  - TR · vless · 9e2235
+  - TR · vless · 2f8317
+  - TR · vless · 2e4efe
+  - TR · vless · 5fcc1d
+  - TR · vless · e8ceee
+  - TR · vless · 2cd2c9
+  - TR · vless · 9793c8
+  - TR · vless · 5cda6b
+  - TR · vless · 29992b
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

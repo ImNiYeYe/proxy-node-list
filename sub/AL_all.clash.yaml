@@ -1,0 +1,55 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: AL · vless · cea349
+  server: 185.187.154.49
+  port: 443
+  udp: true
+  type: vless
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+  tls: true
+  servername: vpn-4b16.al1.wcloud.pw
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0
+    short-id: dcbb245cace3e01e
+- name: AL · ss · 88b30c
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: AL · trojan · ba35c9
+  server: 78.159.131.12
+  port: 28259
+  udp: true
+  type: trojan
+  password: MeaDiUmPlkWbZJ2BON8tz
+  sni: 🔒
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - AL · vless · cea349
+  - AL · ss · 88b30c
+  - AL · trojan · ba35c9
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - AL · vless · cea349
+  - AL · ss · 88b30c
+  - AL · trojan · ba35c9
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

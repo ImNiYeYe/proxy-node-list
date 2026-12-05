@@ -1,0 +1,178 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: TW · vless · e73955
+  server: sky1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+- name: TW · vless · 47e8ad
+  server: 103.246.219.152
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+- name: TW · hysteria2 · 5f9fd3
+  server: 103.246.219.152
+  port: 443
+  udp: true
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+- name: TW · vless · 9aa504
+  server: 159.195.207.238
+  port: 49313
+  udp: true
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: TW · hysteria2 · 0d7818
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: TW · hysteria2 · 6a5e92
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a
+  skip-cert-verify: true
+- name: TW · hysteria2 · 0134ea
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: TW · hysteria2 · 74ce41
+  server: sky1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: true
+- name: TW · vmess · 56389c
+  server: 9641684.sdf65h4.top
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /
+- name: TW · trojan · 8d535c
+  server: official.taipeicitygovernment.kyiv.ua
+  port: 8443
+  udp: true
+  type: trojan
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+- name: TW · ss · 0363ce
+  server: 148.66.56.99
+  port: 809
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: G!yBwPWH3Vao
+- name: TW · ss · d56017
+  server: 148.66.56.99
+  port: 801
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: G!yBwPWH3Vao
+- name: TW · vmess · 24473b
+  server: 211.72.35.110
+  port: 443
+  udp: true
+  type: vmess
+  uuid: dfd1d80f-caf0-4b11-e0bb-733a2710a07a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: haxeu7.jsworld.eu.org
+  network: ws
+  ws-opts:
+    path: /nishikata3
+    headers:
+      Host: haxeu7.jsworld.eu.org
+- name: TW · vless · 954353
+  server: free.fugui.lol
+  port: 47396
+  udp: true
+  type: vless
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: swdist.apple.com
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - TW · vless · e73955
+  - TW · vless · 47e8ad
+  - TW · hysteria2 · 5f9fd3
+  - TW · vless · 9aa504
+  - TW · hysteria2 · 0d7818
+  - TW · hysteria2 · 6a5e92
+  - TW · hysteria2 · 0134ea
+  - TW · hysteria2 · 74ce41
+  - TW · vmess · 56389c
+  - TW · trojan · 8d535c
+  - TW · ss · 0363ce
+  - TW · ss · d56017
+  - TW · vmess · 24473b
+  - TW · vless · 954353
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - TW · vless · e73955
+  - TW · vless · 47e8ad
+  - TW · hysteria2 · 5f9fd3
+  - TW · vless · 9aa504
+  - TW · hysteria2 · 0d7818
+  - TW · hysteria2 · 6a5e92
+  - TW · hysteria2 · 0134ea
+  - TW · hysteria2 · 74ce41
+  - TW · vmess · 56389c
+  - TW · trojan · 8d535c
+  - TW · ss · 0363ce
+  - TW · ss · d56017
+  - TW · vmess · 24473b
+  - TW · vless · 954353
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

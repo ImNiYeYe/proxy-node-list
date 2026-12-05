@@ -1,0 +1,38 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: CN · vless · 4ff13d
+  server: se1.jp.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.hhgaa.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - CN · vless · 4ff13d
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - CN · vless · 4ff13d
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,182 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "CZ · ss · 905d0a",
+        "CZ · ss · b1e498",
+        "CZ · ss · defee7",
+        "CZ · ss · 0aa0a2",
+        "CZ · vless · c50cfc",
+        "CZ · vless · f3a1c2",
+        "CZ · vless · a3446b",
+        "CZ · vless · 5507c7",
+        "CZ · hysteria2 · 4a8f5b"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "CZ · ss · 905d0a",
+        "CZ · ss · b1e498",
+        "CZ · ss · defee7",
+        "CZ · ss · 0aa0a2",
+        "CZ · vless · c50cfc",
+        "CZ · vless · f3a1c2",
+        "CZ · vless · a3446b",
+        "CZ · vless · 5507c7",
+        "CZ · hysteria2 · 4a8f5b"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · 905d0a",
+      "server": "45.86.51.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · b1e498",
+      "server": "193.151.160.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · defee7",
+      "server": "193.151.163.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · 0aa0a2",
+      "server": "193.151.160.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "CZ · vless · c50cfc",
+      "server": "153.76.190.31",
+      "server_port": 2083,
+      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CZ · vless · f3a1c2",
+      "server": "92.118.149.108",
+      "server_port": 8443,
+      "uuid": "1b35f58b-5fb9-4fae-b4b0-c81eebf601a9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cz2.surfcomfort.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OrEiUjMHmD164tZvEX4NwckQ8jcFBIqUGgQgO_927wY",
+          "short_id": "4aa3a50175bc1dfa"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CZ · vless · a3446b",
+      "server": "109.248.17.252",
+      "server_port": 443,
+      "uuid": "9000a7f3-df2a-49a8-ae56-3e7777bd32f7",
+      "transport": {
+        "type": "grpc",
+        "service_name": "v4-clequinix-globalinetforallalwaysandneverbanyoubelieveme-com"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "v4.clequinix.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CZ · vless · 5507c7",
+      "server": "91.199.147.41",
+      "server_port": 443,
+      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
+      "transport": {
+        "type": "ws",
+        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chromesecurity=tls",
+        "headers": {
+          "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "CZ · hysteria2 · 4a8f5b",
+      "server": "45.151.180.14",
+      "server_port": 443,
+      "password": "khy2_478625731f3241c8b21cd6845db4075d_r3LhFCmIAPyBVKuY-A4dMXGuhiEtzveIFFLAcPGfWzw",
+      "tls": {
+        "enabled": true,
+        "server_name": "panel.kimicu.online"
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "TTwebimQkb2dh9humz7vAM-DkqjvJdV7"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

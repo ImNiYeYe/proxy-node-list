@@ -1,0 +1,134 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: CY · vmess · 204982
+  server: 154.92.9.121
+  port: 80
+  udp: true
+  type: vmess
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /blue
+- name: CY · vless · 462271
+  server: 104.239.72.33
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  tls: true
+  servername: vpn.parsvisit.org
+  alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn.parsvisit.org
+- name: CY · vless · ebdd67
+  server: 45.88.176.232
+  port: 24476
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  tls: true
+  servername: d58353g.nl5.h1clayd.lol
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30
+    short-id: ca97165046a795de
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 29f03bb27727
+- name: CY · vless · a85ad8
+  server: 45.88.176.232
+  port: 24475
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  servername: c81246t.nl5.h1clayd.lol
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KiDVh-3eqWU2ar7yT32242Gqbv_0k4xhbaWzA3bv0Do
+    short-id: d3ae50b6978da5d4
+- name: CY · vless · 5fda1a
+  server: 213.111.177.107
+  port: 443
+  udp: true
+  type: vless
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  network: ws
+  ws-opts:
+    path: /fp=chromesecurity=tls
+    headers:
+      Host: vlso5.1d.mom
+- name: CY · vless · 2be13e
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: CY · vless · 496af2
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: CY · hysteria2 · b794e2
+  server: 92.242.165.141
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: b84969fc-0d7d-428e-ac67-68feccfa2559
+  sni: speedtestmark.com
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - CY · vmess · 204982
+  - CY · vless · 462271
+  - CY · vless · ebdd67
+  - CY · vless · a85ad8
+  - CY · vless · 5fda1a
+  - CY · vless · 2be13e
+  - CY · vless · 496af2
+  - CY · hysteria2 · b794e2
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - CY · vmess · 204982
+  - CY · vless · 462271
+  - CY · vless · ebdd67
+  - CY · vless · a85ad8
+  - CY · vless · 5fda1a
+  - CY · vless · 2be13e
+  - CY · vless · 496af2
+  - CY · hysteria2 · b794e2
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

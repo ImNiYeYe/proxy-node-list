@@ -1,0 +1,101 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "TR · vless · 92a1de",
+        "TR · vless · d86a3e",
+        "TR · vless · 2a2d88"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "TR · vless · 92a1de",
+        "TR · vless · d86a3e",
+        "TR · vless · 2a2d88"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 92a1de",
+      "server": "153.56.231.249",
+      "server_port": 443,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "transport": {
+        "type": "grpc",
+        "service_name": "9de69a52a650"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "b1fca7g.pl11.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ",
+          "short_id": "761e084bfa7e0c78"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · d86a3e",
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 2a2d88",
+      "server": "6d0d3ct.se5.h1clayd.shop",
+      "server_port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

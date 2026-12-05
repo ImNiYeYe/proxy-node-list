@@ -1,0 +1,91 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: IN · vless · 077703
+  server: wallweb1.shipzo.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4735a740-a86d-428d-aeee-95e2e14c238d
+  tls: true
+  servername: wallweb1.shipzo.tech
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb1.shipzo.tech
+- name: IN · vmess · e72c77
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: in-152.67.8.205-0184
+- name: IN · ss · fd4013
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: IN · vless · 00ef6d
+  server: 31.57.211.76
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: thumbs.larchstatic.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
+    short-id: 441f606393768ae4
+- name: IN · vmess · 464087
+  server: 68.183.83.94
+  port: 59477
+  udp: true
+  type: vmess
+  uuid: b8f6a71c-6925-4e84-fb93-6e54f8d98b25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - IN · vless · 077703
+  - IN · vmess · e72c77
+  - IN · ss · fd4013
+  - IN · vless · 00ef6d
+  - IN · vmess · 464087
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - IN · vless · 077703
+  - IN · vmess · e72c77
+  - IN · ss · fd4013
+  - IN · vless · 00ef6d
+  - IN · vmess · 464087
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

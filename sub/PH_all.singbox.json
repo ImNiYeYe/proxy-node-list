@@ -1,0 +1,61 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "PH · hysteria2 · c0ebe0"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "PH · hysteria2 · c0ebe0"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "PH · hysteria2 · c0ebe0",
+      "server": "103.118.211.224",
+      "server_port": 443,
+      "password": "khy2_b31bfe07f728410ab1b34a393cdef611_IvsrJxXU8qOu5bbYtAKAjnwxemPr3yPlOmvmEPVRONU",
+      "tls": {
+        "enabled": true,
+        "server_name": "panel.kimicu.online"
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "6Fd7ZJIxGkeOXD1hU0HSvNvb-kGZh55j"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

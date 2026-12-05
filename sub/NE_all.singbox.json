@@ -1,0 +1,118 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "NE · vless · e2008f",
+        "NE · vless · a29e7a",
+        "NE · vless · 33edbc",
+        "NE · vless · 94b927"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "NE · vless · e2008f",
+        "NE · vless · a29e7a",
+        "NE · vless · 33edbc",
+        "NE · vless · 94b927"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "NE · vless · e2008f",
+      "server": "6a51dft.fi15.nodegate.club",
+      "server_port": 443,
+      "uuid": "7789434d-eaf7-46f6-9105-0875980204b6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6a51dft.fi15.nodegate.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MyAn98YQU4hrxxDWZfdmgqlpidVHSdkPPqNME6sIeFE",
+          "short_id": "6a4db4376b11b723"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "NE · vless · a29e7a",
+      "server": "196.196.148.85",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": {
+        "enabled": true,
+        "server_name": "5d0319t.nl7.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "NE · vless · 33edbc",
+      "server": "196.196.148.247",
+      "server_port": 443,
+      "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
+      "tls": {
+        "enabled": true,
+        "server_name": "6bab49t.pl4.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "NE · vless · 94b927",
+      "server": "196.196.148.227",
+      "server_port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

@@ -1,0 +1,218 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: RU · vless · 39a0ae
+  server: edge.bookmai.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: RU · vless · 5f1f9d
+  server: 185.134.203.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: RU · vless · 41a653
+  server: 94.228.169.99
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0e9f8f09-0750-4d49-ad76-715d8efc6682
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng
+    short-id: 70e62276c8cbe1e4
+- name: RU · vless · a1b978
+  server: 46.149.68.20
+  port: 8457
+  udp: true
+  type: vless
+  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ads.x5.ru
+  client-fingerprint: ios
+  reality-opts:
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+- name: RU · vless · 759941
+  server: 196.240.125.227
+  port: 8443
+  udp: true
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b10251e.vmagnum.win
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: RU · vless · 7d05a2
+  server: 196.240.125.226
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b0f0c5e.vmagnum.win
+  alpn:
+  - h2
+  client-fingerprint: edge
+- name: RU · vless · cc261f
+  server: 196.240.125.18
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b0eb825.vmagnum.win
+- name: RU · vless · 18570e
+  server: 93.77.191.33
+  port: 8566
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.siemens.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ
+    short-id: d53141e2
+- name: RU · vless · c6ae88
+  server: leviko-ru0432.shopingggg.ir
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b0f0c5e.vmagnum.win
+  client-fingerprint: chrome
+- name: RU · vless · 9696fc
+  server: 147.45.61.144
+  port: 443
+  udp: true
+  type: vless
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
+  flow: xtls-rprx-vision
+  tls: true
+  servername: s2.frenchymyrsep.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+- name: RU · vless · c8ecb0
+  server: 93.77.191.33
+  port: 8560
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.asus.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM
+    short-id: d8fb7d63
+- name: RU · vless · 8e2b57
+  server: 93.77.191.33
+  port: 8559
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.apache.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q
+    short-id: '56744993'
+- name: RU · vless · 1bb60d
+  server: 176.98.176.60
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: mosaic.topp-con.xyz
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+- name: RU · vless · f57bc5
+  server: 188.225.36.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: a077dc9a-712f-48ea-b75c-d94af64011ec
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: spb.b2ai.top
+  client-fingerprint: firefox
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - RU · vless · 39a0ae
+  - RU · vless · 5f1f9d
+  - RU · vless · 41a653
+  - RU · vless · a1b978
+  - RU · vless · 759941
+  - RU · vless · 7d05a2
+  - RU · vless · cc261f
+  - RU · vless · 18570e
+  - RU · vless · c6ae88
+  - RU · vless · 9696fc
+  - RU · vless · c8ecb0
+  - RU · vless · 8e2b57
+  - RU · vless · 1bb60d
+  - RU · vless · f57bc5
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - RU · vless · 39a0ae
+  - RU · vless · 5f1f9d
+  - RU · vless · 41a653
+  - RU · vless · a1b978
+  - RU · vless · 759941
+  - RU · vless · 7d05a2
+  - RU · vless · cc261f
+  - RU · vless · 18570e
+  - RU · vless · c6ae88
+  - RU · vless · 9696fc
+  - RU · vless · c8ecb0
+  - RU · vless · 8e2b57
+  - RU · vless · 1bb60d
+  - RU · vless · f57bc5
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

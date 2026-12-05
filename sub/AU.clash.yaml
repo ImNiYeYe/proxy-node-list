@@ -1,0 +1,67 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: AU · vless · 58ae3d
+  server: 51.161.204.242
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3c778768-d511-4221-8be3-3eba45640e9e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24
+    short-id: d432fe14bbdc17f6
+- name: AU · vless · ab57ee
+  server: 45.15.186.177
+  port: 23545
+  udp: true
+  type: vless
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+- name: AU · vless · 88f809
+  server: 46.250.240.80
+  port: 2053
+  udp: true
+  type: vless
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - AU · vless · 58ae3d
+  - AU · vless · ab57ee
+  - AU · vless · 88f809
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - AU · vless · 58ae3d
+  - AU · vless · ab57ee
+  - AU · vless · 88f809
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

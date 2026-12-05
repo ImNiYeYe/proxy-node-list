@@ -1,0 +1,83 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: BE · vless · 4ea02f
+  server: m6ct.mediastok.shop
+  port: 2413
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: m6ct.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: BE · vless · 8b6d4d
+  server: 138.124.249.126
+  port: 2409
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: z3ph.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: BE · vless · ad6196
+  server: 138.124.249.126
+  port: 2400
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: p8dw.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: BE · vless · e1dabc
+  server: 138.124.249.126
+  port: 2413
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: m6ct.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - BE · vless · 4ea02f
+  - BE · vless · 8b6d4d
+  - BE · vless · ad6196
+  - BE · vless · e1dabc
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - BE · vless · 4ea02f
+  - BE · vless · 8b6d4d
+  - BE · vless · ad6196
+  - BE · vless · e1dabc
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

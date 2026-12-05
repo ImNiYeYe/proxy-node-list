@@ -1,0 +1,142 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: KZ · vless · 63a3b6
+  server: 196.198.111.229
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+- name: KZ · vless · 461bf4
+  server: 109.248.170.119
+  port: 13447
+  udp: true
+  type: vless
+  uuid: b573cefb-7bc7-4a42-b407-b8b534e66773
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
+    short-id: '83'
+- name: KZ · vless · 0b952b
+  server: 196.198.111.212
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+- name: KZ · vmess · d7c02d
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: viber.com
+- name: KZ · vmess · ec2f35
+  server: 3h-kazakhstan1.09vpn.com
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+- name: KZ · vless · e8f53a
+  server: 194.87.138.206
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz4.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+- name: KZ · vless · e5b538
+  server: 196.198.111.173
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+- name: KZ · vless · beba12
+  server: 196.198.111.166
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: KZ · vless · 37f0b3
+  server: 46.247.41.18
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81c91c05-179f-4b87-95ca-3306677fb310
+  tls: true
+  servername: g-it-3.newdomainreska.beer
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: g3x
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - KZ · vless · 63a3b6
+  - KZ · vless · 461bf4
+  - KZ · vless · 0b952b
+  - KZ · vmess · d7c02d
+  - KZ · vmess · ec2f35
+  - KZ · vless · e8f53a
+  - KZ · vless · e5b538
+  - KZ · vless · beba12
+  - KZ · vless · 37f0b3
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - KZ · vless · 63a3b6
+  - KZ · vless · 461bf4
+  - KZ · vless · 0b952b
+  - KZ · vmess · d7c02d
+  - KZ · vmess · ec2f35
+  - KZ · vless · e8f53a
+  - KZ · vless · e5b538
+  - KZ · vless · beba12
+  - KZ · vless · 37f0b3
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

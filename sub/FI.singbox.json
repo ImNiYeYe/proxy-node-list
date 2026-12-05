@@ -1,0 +1,251 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "FI · vless · 612576",
+        "FI · vless · 9c9436",
+        "FI · vless · 93027f",
+        "FI · vless · c362b1",
+        "FI · vless · cf461f",
+        "FI · ss · c3f81b",
+        "FI · vless · 4a5965",
+        "FI · vless · 65d1f4",
+        "FI · vless · 4e48c1",
+        "FI · vless · 48a41a",
+        "FI · vless · a994df"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "FI · vless · 612576",
+        "FI · vless · 9c9436",
+        "FI · vless · 93027f",
+        "FI · vless · c362b1",
+        "FI · vless · cf461f",
+        "FI · ss · c3f81b",
+        "FI · vless · 4a5965",
+        "FI · vless · 65d1f4",
+        "FI · vless · 4e48c1",
+        "FI · vless · 48a41a",
+        "FI · vless · a994df"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 612576",
+      "server": "fi3.nucu4ka.space",
+      "server_port": 4443,
+      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bobaibiba.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
+          "short_id": "b6e0c5d0f2d5f45d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 9c9436",
+      "server": "144.31.119.115",
+      "server_port": 4443,
+      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bobaibiba.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
+          "short_id": "b6e0c5d0f2d5f45d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 93027f",
+      "server": "193.233.199.233",
+      "server_port": 8443,
+      "uuid": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M",
+          "short_id": "5f72ca3cb6ccd3f7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · c362b1",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · cf461f",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FI · ss · c3f81b",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 4a5965",
+      "server": "164.5.225.119",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "16b245t.us15.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc",
+          "short_id": "3cf39a81d92c6ad4"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 65d1f4",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 4e48c1",
+      "server": "164.5.225.125",
+      "server_port": 443,
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+      "tls": {
+        "enabled": true,
+        "server_name": "55661dt.nl9.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+          "short_id": "e1fe01eaac657173"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 48a41a",
+      "server": "89.167.2.185",
+      "server_port": 993,
+      "uuid": "17ead557-8407-42ae-b9a1-f11a869f99c6",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ifi1.modemjibi.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "ifi1.modemjibi.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · a994df",
+      "server": "94.183.234.245",
+      "server_port": 443,
+      "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
+      "flow": "xtls-rprx-vision",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
+          "short_id": "7f1e29593aa94ad1"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

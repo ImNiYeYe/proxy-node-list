@@ -1,0 +1,112 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "TW · vless · e73955",
+        "TW · vless · 47e8ad",
+        "TW · hysteria2 · 5f9fd3",
+        "TW · vless · 9aa504"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "TW · vless · e73955",
+        "TW · vless · 47e8ad",
+        "TW · hysteria2 · 5f9fd3",
+        "TW · vless · 9aa504"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · e73955",
+      "server": "sky1.tw.fastline0927.com",
+      "server_port": 443,
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "short_id": "5524f861c3b5d537"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · 47e8ad",
+      "server": "103.246.219.152",
+      "server_port": 443,
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "short_id": "5524f861c3b5d537"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "TW · hysteria2 · 5f9fd3",
+      "server": "103.246.219.152",
+      "server_port": 443,
+      "password": "YlijfGmWucFyK7CWFSvhzNw9",
+      "tls": {
+        "enabled": true,
+        "server_name": "sky1.tw.fastline0927.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · 9aa504",
+      "server": "159.195.207.238",
+      "server_port": 49313,
+      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

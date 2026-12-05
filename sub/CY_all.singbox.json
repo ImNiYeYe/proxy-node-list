@@ -1,0 +1,202 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "CY · vmess · 204982",
+        "CY · vless · 462271",
+        "CY · vless · ebdd67",
+        "CY · vless · a85ad8",
+        "CY · vless · 5fda1a",
+        "CY · vless · 2be13e",
+        "CY · vless · 496af2",
+        "CY · hysteria2 · b794e2"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "CY · vmess · 204982",
+        "CY · vless · 462271",
+        "CY · vless · ebdd67",
+        "CY · vless · a85ad8",
+        "CY · vless · 5fda1a",
+        "CY · vless · 2be13e",
+        "CY · vless · 496af2",
+        "CY · hysteria2 · b794e2"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vmess",
+      "tag": "CY · vmess · 204982",
+      "server": "154.92.9.121",
+      "server_port": 80,
+      "uuid": "dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/blue"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CY · vless · 462271",
+      "server": "104.239.72.33",
+      "server_port": 2087,
+      "uuid": "71748931-046a-4b26-a61f-81f87950fda5",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "vpn.parsvisit.org"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn.parsvisit.org",
+        "alpn": [
+          "http/1.1",
+          "h3",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CY · vless · ebdd67",
+      "server": "45.88.176.232",
+      "server_port": 24476,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "transport": {
+        "type": "grpc",
+        "service_name": "29f03bb27727"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "d58353g.nl5.h1clayd.lol",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "m-mEwvXLTkkE8MgtmyVzTwEOl_deiiepHav6McPkZ30",
+          "short_id": "ca97165046a795de"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CY · vless · a85ad8",
+      "server": "45.88.176.232",
+      "server_port": 24475,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "c81246t.nl5.h1clayd.lol",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KiDVh-3eqWU2ar7yT32242Gqbv_0k4xhbaWzA3bv0Do",
+          "short_id": "d3ae50b6978da5d4"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CY · vless · 5fda1a",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d",
+      "transport": {
+        "type": "ws",
+        "path": "/fp=chromesecurity=tls",
+        "headers": {
+          "Host": "vlso5.1d.mom"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CY · vless · 2be13e",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "a9b542bb-38ef-4cb4-9bba-0741f84222af",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CY · vless · 496af2",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "CY · hysteria2 · b794e2",
+      "server": "92.242.165.141",
+      "server_port": 8443,
+      "password": "b84969fc-0d7d-428e-ac67-68feccfa2559",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

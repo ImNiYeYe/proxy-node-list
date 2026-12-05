@@ -1,0 +1,34 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: PH · hysteria2 · c0ebe0
+  server: 103.118.211.224
+  port: 443
+  udp: true
+  type: hysteria2
+  password: khy2_b31bfe07f728410ab1b34a393cdef611_IvsrJxXU8qOu5bbYtAKAjnwxemPr3yPlOmvmEPVRONU
+  sni: panel.kimicu.online
+  obfs: salamander
+  obfs-password: 6Fd7ZJIxGkeOXD1hU0HSvNvb-kGZh55j
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - PH · hysteria2 · c0ebe0
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - PH · hysteria2 · c0ebe0
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

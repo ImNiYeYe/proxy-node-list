@@ -1,0 +1,328 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "KR · vless · 4e3e99",
+        "KR · vless · 38abd0",
+        "KR · vless · 01749f",
+        "KR · vless · ce3f92",
+        "KR · vless · d5b826",
+        "KR · ss · f09afa",
+        "KR · vmess · 743023",
+        "KR · hysteria2 · 3b7d33",
+        "KR · hysteria2 · 9bf87d",
+        "KR · hysteria2 · fbef00",
+        "KR · hysteria2 · fceb85",
+        "KR · vmess · eaf730",
+        "KR · vmess · d3c0f0",
+        "KR · ss · e5be5b",
+        "KR · trojan · 478f33",
+        "KR · hysteria2 · 0051f4",
+        "KR · vless · ddd64c",
+        "KR · hysteria2 · fb3c57"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "KR · vless · 4e3e99",
+        "KR · vless · 38abd0",
+        "KR · vless · 01749f",
+        "KR · vless · ce3f92",
+        "KR · vless · d5b826",
+        "KR · ss · f09afa",
+        "KR · vmess · 743023",
+        "KR · hysteria2 · 3b7d33",
+        "KR · hysteria2 · 9bf87d",
+        "KR · hysteria2 · fbef00",
+        "KR · hysteria2 · fceb85",
+        "KR · vmess · eaf730",
+        "KR · vmess · d3c0f0",
+        "KR · ss · e5be5b",
+        "KR · trojan · 478f33",
+        "KR · hysteria2 · 0051f4",
+        "KR · vless · ddd64c",
+        "KR · hysteria2 · fb3c57"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "KR · vless · 4e3e99",
+      "server": "kd1.kr.fastline0927.com",
+      "server_port": 443,
+      "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "erp.earsheen.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
+          "short_id": "0a8811f9c2090394"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "KR · vless · 38abd0",
+      "server": "27.102.129.91",
+      "server_port": 443,
+      "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "erp.earsheen.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
+          "short_id": "0a8811f9c2090394"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "KR · vless · 01749f",
+      "server": "151.245.106.49",
+      "server_port": 2053,
+      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
+          "short_id": "c78cf8492031bfb0"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "KR · vless · ce3f92",
+      "server": "3.35.206.90",
+      "server_port": 2087,
+      "uuid": "bf5129f1-31f5-4edf-a07a-27ec31b26c1d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ap-northeast-2.prod.subscription.kraken.identity.aws.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "AAYhSMyOgyytc9fhznqZtWFV-XZJ9t1vwV6vzGaWUi0",
+          "short_id": "3208691e9b9f3369"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "KR · vless · d5b826",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "KR · ss · f09afa",
+      "server": "211.233.33.228",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "qpowi_vip_tunnel_2026_secure"
+    },
+    {
+      "type": "vmess",
+      "tag": "KR · vmess · 743023",
+      "server": "129.154.61.196",
+      "server_port": 800,
+      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "hysteria2",
+      "tag": "KR · hysteria2 · 3b7d33",
+      "server": "132.226.226.189",
+      "server_port": 50160,
+      "password": "1671a252e2a97dc2bda4e515475931da",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "KR · hysteria2 · 9bf87d",
+      "server": "152.70.237.123",
+      "server_port": 2053,
+      "password": "maintell",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.comsocks5%3a%2f%2f152.70.237.238%3a3128",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "KR · hysteria2 · fbef00",
+      "server": "kd1.kr.fastline0927.com",
+      "server_port": 443,
+      "password": "LYJ3SvPxkqdHy1HvgeJcPfFU",
+      "tls": {
+        "enabled": true,
+        "server_name": "kd1.kr.fastline0927.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "KR · hysteria2 · fceb85",
+      "server": "152.67.200.82",
+      "server_port": 50160,
+      "password": "3d7634af8cb2c6cb4bac1c0efad8b43d",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtest.tinkoff.ru",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "KR · vmess · eaf730",
+      "server": "132.145.80.230",
+      "server_port": 80,
+      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/cctv13.m3u8",
+        "headers": {
+          "Host": "132.145.80.230"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "KR · vmess · d3c0f0",
+      "server": "140.238.2.250",
+      "server_port": 443,
+      "uuid": "41a7089a-040b-4538-8b8d-010902405bde",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "KR · ss · e5be5b",
+      "server": "3.36.73.23",
+      "server_port": 8443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    },
+    {
+      "type": "trojan",
+      "tag": "KR · trojan · 478f33",
+      "server": "121.78.213.3",
+      "server_port": 443,
+      "password": "KLF0qOU0ZZGw5Tnu",
+      "tls": {
+        "enabled": true,
+        "server_name": "swift.protocolbuffer.com"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "KR · hysteria2 · 0051f4",
+      "server": "13.124.59.246",
+      "server_port": 443,
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "KR · vless · ddd64c",
+      "server": "3.36.73.23",
+      "server_port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "momentivemate.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
+          "short_id": "e04a526b0b09c765"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "KR · hysteria2 · fb3c57",
+      "server": "3.36.73.23",
+      "server_port": 443,
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

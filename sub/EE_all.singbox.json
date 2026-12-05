@@ -1,0 +1,172 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "EE · vless · 40fd08",
+        "EE · vless · 959234",
+        "EE · vless · 7cb913",
+        "EE · trojan · b12bdb",
+        "EE · vless · 67543e",
+        "EE · hysteria2 · 7ff159"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "EE · vless · 40fd08",
+        "EE · vless · 959234",
+        "EE · vless · 7cb913",
+        "EE · trojan · b12bdb",
+        "EE · vless · 67543e",
+        "EE · hysteria2 · 7ff159"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "EE · vless · 40fd08",
+      "server": "ea3933t.fi1.h1clayd.click",
+      "server_port": 443,
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "tls": {
+        "enabled": true,
+        "server_name": "ea3933t.fi1.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
+          "short_id": "8bb8b79f1b956c75"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "EE · vless · 959234",
+      "server": "193.3.189.14",
+      "server_port": 443,
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "tls": {
+        "enabled": true,
+        "server_name": "ea3933t.fi1.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
+          "short_id": "8bb8b79f1b956c75"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "EE · vless · 7cb913",
+      "server": "87.121.86.167",
+      "server_port": 443,
+      "uuid": "b19862d7-d3cc-4e47-8ebb-d5a22a05650e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tv.chromocloud.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IIHyM9uT6O8UjISSvmvR5DkFOKTpIuGbeK8WSgy2vjU",
+          "short_id": "d5d058599ea3dc1a"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "EE · trojan · b12bdb",
+      "server": "95.85.229.250",
+      "server_port": 2084,
+      "password": "YPVyL-1VPKFCqtmj0dmgPAQ8_Y-HXV5R",
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-health-check"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "login.vk.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "EE · vless · 67543e",
+      "server": "ee.aksay.pro",
+      "server_port": 8443,
+      "uuid": "b59f2a1e-e9a0-4faf-b04f-196a3ddabff3",
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "ee.aksay.pro",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI",
+          "short_id": "4a5f04a5ea205fc3"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "EE · hysteria2 · 7ff159",
+      "server": "94.183.170.54",
+      "server_port": 443,
+      "password": "89a4df1a-9b59-42e9-8dea-f859b0161d29",
+      "tls": {
+        "enabled": true,
+        "server_name": "w2y31bt.codyone.ru",
+        "insecure": true
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

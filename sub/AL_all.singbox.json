@@ -1,0 +1,89 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "AL · vless · cea349",
+        "AL · ss · 88b30c",
+        "AL · trojan · ba35c9"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "AL · vless · cea349",
+        "AL · ss · 88b30c",
+        "AL · trojan · ba35c9"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "AL · vless · cea349",
+      "server": "185.187.154.49",
+      "server_port": 443,
+      "uuid": "012c68c0-8f80-4f42-a6c3-1c30b775c2c1",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-4b16.al1.wcloud.pw",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0",
+          "short_id": "dcbb245cace3e01e"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "AL · ss · 88b30c",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "type": "trojan",
+      "tag": "AL · trojan · ba35c9",
+      "server": "78.159.131.12",
+      "server_port": 28259,
+      "password": "MeaDiUmPlkWbZJ2BON8tz",
+      "tls": {
+        "enabled": true,
+        "server_name": "🔒"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

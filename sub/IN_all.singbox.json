@@ -1,0 +1,134 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "IN · vless · 077703",
+        "IN · vmess · e72c77",
+        "IN · ss · fd4013",
+        "IN · vless · 00ef6d",
+        "IN · vmess · 464087"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "IN · vless · 077703",
+        "IN · vmess · e72c77",
+        "IN · ss · fd4013",
+        "IN · vless · 00ef6d",
+        "IN · vmess · 464087"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "IN · vless · 077703",
+      "server": "wallweb1.shipzo.tech",
+      "server_port": 443,
+      "uuid": "4735a740-a86d-428d-aeee-95e2e14c238d",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "wallweb1.shipzo.tech"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb1.shipzo.tech",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "IN · vmess · e72c77",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0184"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IN · ss · fd4013",
+      "server": "172.105.39.124",
+      "server_port": 7002,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "type": "vless",
+      "tag": "IN · vless · 00ef6d",
+      "server": "31.57.211.76",
+      "server_port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "thumbs.larchstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8",
+          "short_id": "441f606393768ae4"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "IN · vmess · 464087",
+      "server": "68.183.83.94",
+      "server_port": 59477,
+      "uuid": "b8f6a71c-6925-4e84-fb93-6e54f8d98b25",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

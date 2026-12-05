@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proxy node list</title>
+<style>
+  /* Windows browsers can't draw flag emoji; this small font (Twemoji, flags only) fixes that */
+  @font-face{font-family:"Twemoji Country Flags";unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E0063,U+E0065,U+E0067,U+E006C,U+E006E,U+E0073-E0074,U+E0077,U+E007F;src:url('TwemojiCountryFlags.woff2') format('woff2');font-display:swap}
+
+  :root{
+    color-scheme:dark light;
+    --bg:#0f1117; --card:#181b24; --raised:#1f2330; --line:#272b36;
+    --fg:#e6e6e6; --mut:#8b93a1;
+    --acc:#6ea8fe; --acc-ink:#0b1220;
+    --bad:#f28b82; --ok:#81c995;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  @media(prefers-color-scheme:light){:root{
+    --bg:#fafafa; --card:#fff; --raised:#f1f3f8; --line:#e2e4ea;
+    --fg:#1b1b1f; --mut:#667;
+    --acc:#1a5fd0; --acc-ink:#fff;
+    --bad:#c5221f; --ok:#188038;
+  }}
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font:15px/1.5 "Twemoji Country Flags",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg)}
+  button,input,select{font:inherit;color:inherit}
+  main{max-width:1120px;margin:0 auto;padding:20px 16px 48px;display:grid;gap:14px}
+  .top{display:grid;gap:14px;grid-template-columns:1fr}
+  :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  header h1{font-size:22px;line-height:1.2;margin:0}
+  .ghlink{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none;font-size:14px;flex:none}
+  .ghlink:hover{border-color:var(--mut)}
+  header p{margin:4px 0 0;color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card h2{font-size:16px;margin:0 0 4px}
+  .hint{color:var(--mut);font-size:13px;margin:0}
+
+  /* buttons and fields */
+  .btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--raised);cursor:pointer;white-space:nowrap}
+  .btn:hover{border-color:var(--mut)}
+  .btn.primary{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:600}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .field{min-height:44px;width:100%;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
+  select.field{width:auto}
+
+  /* subscription card: the main job of the page */
+  .sub{background:color-mix(in srgb,var(--acc) 7%,var(--card));border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+  .sub .controls{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;margin:10px 0}
+  .sel{display:inline-flex;align-items:center;gap:8px;color:var(--mut)}
+  .urlrow{display:flex;gap:8px}
+  .urlrow input{flex:1;min-width:0;font:13px var(--mono);text-overflow:ellipsis}
+
+  /* switches */
+  .switch{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;user-select:none}
+  .switch input,.opt input{appearance:none;-webkit-appearance:none;flex:none;width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;margin:0;cursor:pointer;transition:background .15s}
+  .switch input::after,.opt input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--fg);transition:transform .15s}
+  .switch input:checked,.opt input:checked{background:var(--acc)}
+  .switch input:checked::after,.opt input:checked::after{transform:translateX(16px);background:var(--acc-ink)}
+  .switch input:disabled,.opt input:disabled{opacity:.5}
+
+  /* filters */
+  .filters{display:grid;gap:18px}
+  .fields{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+  .grouplabel{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:8px}
+  .steps{margin:0;padding-left:20px;color:var(--mut);font-size:13.5px;display:grid;gap:4px}
+  .opts{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+  .opt{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 14px;min-height:56px;cursor:pointer;user-select:none}
+  .opt + .opt{border-top:1px solid var(--line)}
+  .opt b{display:block;font-weight:500}
+  .opt small{display:block;color:var(--mut);font-size:12.5px;line-height:1.35}
+  .opt input{flex:none}
+  select.field{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;
+    background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);
+    background-position:calc(100% - 18px) 52%,calc(100% - 12px) 52%;background-size:6px 6px;background-repeat:no-repeat}
+  .searchwrap{position:relative}
+  .searchwrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--mut);pointer-events:none}
+  .searchwrap input{padding-left:38px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{position:relative}
+  .chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+  .chip span{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--mut)}
+  .chip input:checked + span{background:color-mix(in srgb,var(--acc) 16%,var(--bg));border-color:var(--acc);color:var(--fg)}
+  .chip input:focus-visible + span{outline:2px solid var(--acc);outline-offset:2px}
+  .chip b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--mut)}
+
+  /* results */
+  .resultbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .resultbar .count{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+  .actions{display:flex;flex-wrap:wrap;gap:8px}
+  ul.nodes{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+  .node{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+  .flagbox{width:36px;height:36px;border-radius:10px;background:var(--raised);display:grid;place-items:center;font-size:20px;line-height:1}
+  .flagbox.none{color:var(--mut);font-size:15px}
+  .nname{font-weight:600;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .nmeta{display:flex;flex-wrap:wrap;gap:2px 12px;color:var(--mut);font-size:13px;margin-top:2px}
+  .nmeta .addr{font-family:var(--mono);overflow-wrap:anywhere}
+  .st{display:inline-flex;align-items:center;gap:5px}
+  .st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+  .st.bad{color:var(--bad)} .st.ok{color:var(--ok)}
+  .icon{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--raised);cursor:pointer;display:grid;place-items:center}
+  .icon:hover{border-color:var(--mut)}
+  .empty{grid-column:1/-1;padding:28px 8px;text-align:center;color:var(--mut)}
+  .sentinel{text-align:center;color:var(--mut);font-size:13px;padding:16px 0 2px;font-variant-numeric:tabular-nums}
+
+  footer{text-align:center;color:var(--mut);font-size:12px;margin-top:8px}
+  footer a{color:inherit}
+
+  #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  @media(min-width:560px){.fields{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+  @media(min-width:900px){
+    .top{grid-template-columns:1fr 1fr}
+    ul.nodes{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .icon{width:36px;height:36px}
+  }
+  @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  @media(max-width:480px){
+    .urlrow{flex-direction:column}
+    .urlrow .btn{width:100%}
+    .actions{width:100%} .actions .btn{flex:1}
+    .actions select{flex:1 1 100%}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Proxy node list</h1>
+      <p id="updated">Loading nodes…</p>
+    </div>
+    <a class="ghlink" href="https://github.com/ImNiYeYe/proxy-node-list" target="_blank" rel="noopener noreferrer">
+      GitHub
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+    </a>
+  </header>
+
+  <div class="top">
+  <section class="card sub" aria-labelledby="subTitle">
+    <h2 id="subTitle">Subscription link</h2>
+    <p class="hint">Paste it once into your app and the nodes update themselves. It follows the country chosen below.</p>
+    <div class="controls">
+      <label class="sel">Format
+        <select id="subFmt" class="field" aria-label="Subscription format">
+          <option value="links">v2ray links</option>
+          <option value="clash">Clash config</option>
+          <option value="singbox">sing-box config</option>
+        </select>
+      </label>
+      <label class="sel switch"><input type="checkbox" id="subSafe" checked> Safe nodes only</label>
+    </div>
+    <div class="urlrow">
+      <input id="subUrl" class="field" type="text" readonly aria-label="Subscription URL">
+      <button class="btn primary" id="subCopy">Copy link</button>
+    </div>
+    <p class="hint" id="subNote" style="margin-top:8px"></p>
+    <div class="grouplabel" style="margin:18px 0 6px">Add it to your app</div>
+    <ol class="steps" id="subSteps"></ol>
+  </section>
+
+  <section class="card filters" aria-label="Filters">
+    <div class="fields">
+      <div class="searchwrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" class="field" type="search" placeholder="Search name, host or port" aria-label="Search nodes">
+      </div>
+      <select id="country" class="field" aria-label="Country"><option value="">All countries</option></select>
+    </div>
+
+    <div>
+      <div class="grouplabel">Protocols</div>
+      <div class="chips" id="protos" role="group" aria-label="Protocols"></div>
+    </div>
+
+    <div>
+      <div class="grouplabel">Safety</div>
+      <div class="opts">
+        <label class="opt"><span><b>Hide insecure TLS</b><small>Nodes that skip certificate checks</small></span><input type="checkbox" id="noInsecure" checked></label>
+        <label class="opt"><span><b>Hide weak Shadowsocks ciphers</b><small>Old ciphers such as rc4 and cfb</small></span><input type="checkbox" id="noWeak" checked></label>
+        <label class="opt"><span><b>Hide unencrypted proxies</b><small>Open HTTP and SOCKS proxies with no encryption</small></span><input type="checkbox" id="noPlain" checked></label>
+        <label class="opt"><span><b>Hide dead nodes</b><small>Nodes that failed a connection or proxy test</small></span><input type="checkbox" id="onlyReach" checked></label>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+  <section class="card" aria-label="Results">
+    <div class="resultbar">
+      <span class="count" aria-live="polite"><span id="count">0</span> nodes match</span>
+      <div class="actions">
+        <select id="fmt" class="field" aria-label="Export format">
+          <option value="links">v2ray links</option>
+          <option value="clash">Clash config</option>
+          <option value="singbox">sing-box config</option>
+        </select>
+        <button class="btn primary" id="copyAll">Copy all</button>
+        <button class="btn" id="dl">Download</button>
+      </div>
+    </div>
+    <p class="hint" id="fmtNote" style="margin-top:8px"></p>
+    <ul class="nodes" id="list"></ul>
+    <div id="sentinel" class="sentinel" hidden></div>
+  </section>
+
+  <footer>
+    Public nodes are run by strangers who can see your traffic. Don't log in to anything through them.<br>
+    <a href="https://db-ip.com">IP Geolocation by DB-IP</a> · Flags: Twemoji (CC-BY 4.0)
+  </footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+const PAGE = 48;   // divisible by 3 so a 3-column grid never ends on a part-filled row
+let nodes = [], subs = {};
+const protoOn = new Set();
+
+function flag(cc) { return [...cc].map(c => String.fromCodePoint(127397 + c.charCodeAt(0))).join(''); }
+
+function visible() {
+  const q = $('q').value.trim().toLowerCase();
+  const cc = $('country').value;
+  return nodes.filter(n => {
+    if (!protoOn.has(n.type)) return false;
+    if (cc && n.country !== cc) return false;
+    if ($('noInsecure').checked && n.insecure) return false;
+    if ($('noWeak').checked && n.weak) return false;
+    if ($('noPlain').checked && n.plain) return false;
+    if ($('onlyReach').checked && (n.reachable === false || n.working === false)) return false;
+    if (q && !(`${n.name} ${n.host} ${n.port}`.toLowerCase().includes(q))) return false;
+    return true;
+  });
+}
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+const COPY_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
+
+function row(n) {
+  const li = el('li', 'node');
+  const fb = el('span', 'flagbox' + (n.country ? '' : ' none'), n.country ? flag(n.country) : '?');
+  fb.title = n.country ? `${n.country} (from ${n.country_src === 'geoip' ? 'server IP' : 'node name'})` : 'Country unknown';
+  const mid = el('div');
+  mid.append(el('div', 'nname', n.name || n.host));
+  const meta = el('div', 'nmeta');
+  meta.append(el('span', '', n.type), el('span', 'addr', `${n.host}:${n.port}`));
+  if (n.insecure) meta.append(el('span', 'st bad', 'insecure TLS'));
+  if (n.weak) meta.append(el('span', 'st bad', 'weak cipher'));
+  if (n.plain) meta.append(el('span', 'st bad', 'unencrypted'));
+  if (n.working === true) meta.append(el('span', 'st ok', 'working \u00b7 ' + n.ms + ' ms'));
+  else if (n.working === false) meta.append(el('span', 'st bad', 'failed test'));
+  else if (n.reachable === true) meta.append(el('span', 'st ok', 'reachable'));
+  else if (n.reachable === false) meta.append(el('span', 'st bad', 'unreachable'));
+  mid.append(meta);
+  const btn = el('button', 'icon');
+  btn.innerHTML = COPY_ICON;
+  btn.setAttribute('aria-label', `Copy link for ${n.name || n.host}`);
+  btn.onclick = () => copy(n.link, 'Link copied');
+  li.append(fb, mid, btn);
+  return li;
+}
+
+/* Infinite scroll: render PAGE rows, then append more when the sentinel nears the viewport. */
+let current = [], rendered = 0;
+const STEP = 'IntersectionObserver' in window ? PAGE : Infinity;   // no observer support: render everything
+
+function appendRows() {
+  const ul = $('list');
+  const next = current.slice(rendered, rendered + STEP);
+  next.forEach(n => ul.append(row(n)));
+  rendered += next.length;
+  syncSentinel();
+}
+
+function syncSentinel() {
+  const s = $('sentinel');
+  s.hidden = rendered >= current.length;
+  s.textContent = `Showing ${rendered.toLocaleString()} of ${current.length.toLocaleString()}`;
+  io && io.unobserve(s);
+  if (!s.hidden && io) io.observe(s);   // observing again re-checks, so short pages keep filling
+}
+
+const io = 'IntersectionObserver' in window
+  ? new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) appendRows(); }, {rootMargin: '600px'})
+  : null;
+
+function render() {
+  current = visible();
+  rendered = 0;
+  $('count').textContent = current.length.toLocaleString();
+  const ul = $('list');
+  ul.replaceChildren();
+  if (!current.length) {
+    ul.append(el('li', 'empty', 'No nodes match. Try another country, or turn off "Hide dead nodes" or "Hide insecure TLS".'));
+    syncSentinel();
+    return;
+  }
+  appendRows();
+}
+
+let toastTimer;
+function toast(msg) {
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 1600);
+}
+
+async function copy(text, msg = 'Copied') {
+  try { await navigator.clipboard.writeText(text); }
+  catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+  toast(msg);
+}
+
+function ago(iso) {
+  const s = Math.max(0, (Date.now() - new Date(iso)) / 1000);
+  if (s < 90) return 'just now';
+  if (s < 5400) return `${Math.round(s / 60)} minutes ago`;
+  if (s < 129600) return `${Math.round(s / 3600)} hours ago`;
+  return `${Math.round(s / 86400)} days ago`;
+}
+
+const SUBFILE = {
+  links:   {safe: cc => cc ? `sub/${cc}.txt` : 'safe_base64.txt',
+            all:  cc => cc ? `sub/${cc}_all.txt` : 'all_base64.txt'},
+  clash:   {safe: cc => cc ? `sub/${cc}.clash.yaml` : 'clash.yaml',
+            all:  cc => cc ? `sub/${cc}_all.clash.yaml` : 'clash_all.yaml'},
+  singbox: {safe: cc => cc ? `sub/${cc}.singbox.json` : 'singbox.json',
+            all:  cc => cc ? `sub/${cc}_all.singbox.json` : 'singbox_all.json'},
+};
+const STEPS = {
+  links: ['Open v2rayNG, tap the menu (☰), then Subscription group settings.',
+          'Tap +, paste the link into URL, and save with the tick.',
+          'Back on the main screen, open ⋮ and choose Update subscription.'],
+  clash: ['In Clash Verge, Mihomo or FlClash, open the Profiles screen.',
+          'Paste the link into the URL box and import it.',
+          'Select the new profile, then pick a node in the Proxy group.'],
+  singbox: ['In your sing-box app, open Profiles and add a new one.',
+            'Choose the remote type and paste the link as the URL.',
+            'Save it, update it, then start the connection.'],
+};
+let root = null, cap = 150;
+
+function updateSub() {
+  const cc = $('country').value, safe = $('subSafe').checked, fmt = $('subFmt').value;
+  const which = safe ? 'safe' : 'all';
+  const info = cc ? subs[cc] : root;
+  let count = 0;
+  if (info) count = fmt === 'links' ? info[which] : info[fmt][which];
+  const where = cc ? `from ${cc}` : 'from every country';
+  const kind = fmt === 'links' ? 'node' : 'node';
+  let note;
+  if (!count) {
+    const other = info ? (fmt === 'links' ? info.all : info[fmt].all) : 0;
+    note = safe && other
+      ? `No safe nodes ${where} that this format can use right now. Turn off "Safe nodes only" to get ${other}.`
+      : `No nodes ${where} are available in this format right now.`;
+  } else {
+    note = `${count.toLocaleString()} ${kind}${count === 1 ? '' : 's'} ${where} in this link.`
+      + (fmt !== 'links' && count >= cap ? ` That is the ${cap}-node maximum for config files; nodes that passed the reachability test come first.` : '');
+  }
+  const path = count ? SUBFILE[fmt][which](cc) : '';
+  $('subUrl').value = path ? new URL(path, location.href).href : '';
+  $('subCopy').disabled = !path;
+  $('subNote').textContent = note;
+  $('subSteps').replaceChildren(...STEPS[fmt].map(t => el('li', '', t)));
+}
+
+/* ---- export formats (JSON is valid YAML, so Clash reads the .yaml fine) ---- */
+const RESERVED = new Set(['proxy', 'auto', 'direct']);
+function uniq(names) {
+  const seen = new Set(RESERVED);
+  return names.map(n => {
+    n = n || 'node';
+    let c = n, i = 2;
+    while (seen.has(c)) c = `${n} #${i++}`;
+    seen.add(c);
+    return c;
+  });
+}
+
+function buildClash(list) {
+  const items = list.filter(n => n.clash).map(n => ({...n.clash}));
+  const names = uniq(items.map(p => p.name));
+  items.forEach((p, i) => p.name = names[i]);
+  const cfg = {
+    'mixed-port': 7890, 'allow-lan': false, mode: 'rule', 'log-level': 'info',
+    proxies: items,
+    'proxy-groups': [
+      {name: 'Proxy', type: 'select', proxies: ['Auto', 'DIRECT', ...names]},
+      {name: 'Auto', type: 'url-test', url: 'http://www.gstatic.com/generate_204', interval: 300, tolerance: 50, proxies: names},
+    ],
+    rules: ['IP-CIDR,127.0.0.0/8,DIRECT,no-resolve', 'IP-CIDR,10.0.0.0/8,DIRECT,no-resolve',
+            'IP-CIDR,172.16.0.0/12,DIRECT,no-resolve', 'IP-CIDR,192.168.0.0/16,DIRECT,no-resolve', 'MATCH,Proxy'],
+  };
+  return {text: JSON.stringify(cfg, null, 2), count: items.length, ext: 'yaml', mime: 'text/yaml'};
+}
+
+function buildSingbox(list) {
+  const outs = list.filter(n => n.singbox).map(n => ({...n.singbox}));
+  const tags = uniq(outs.map(o => o.tag));
+  outs.forEach((o, i) => o.tag = tags[i]);
+  const cfg = {
+    log: {level: 'info'},
+    inbounds: [{type: 'mixed', tag: 'mixed-in', listen: '127.0.0.1', listen_port: 2080}],
+    outbounds: [
+      {type: 'selector', tag: 'proxy', outbounds: ['auto', ...tags], default: 'auto'},
+      {type: 'urltest', tag: 'auto', outbounds: tags, url: 'https://www.gstatic.com/generate_204', interval: '5m'},
+      ...outs,
+      {type: 'direct', tag: 'direct'},
+    ],
+    route: {rules: [{ip_is_private: true, outbound: 'direct'}], final: 'proxy'},
+  };
+  return {text: JSON.stringify(cfg, null, 2), count: outs.length, ext: 'json', mime: 'application/json'};
+}
+
+function output() {
+  const list = visible(), fmt = $('fmt').value;
+  if (fmt === 'clash') return buildClash(list);
+  if (fmt === 'singbox') return buildSingbox(list);
+  return {text: list.map(n => n.link).join('\n'), count: list.length, ext: 'txt', mime: 'text/plain'};
+}
+
+function updateNote() {
+  const fmt = $('fmt').value, list = visible(), note = $('fmtNote');
+  if (fmt === 'links') { note.textContent = 'For v2rayNG, Hiddify and NekoBox: copy, then choose Import from clipboard.'; return; }
+  const key = fmt === 'clash' ? 'clash' : 'singbox';
+  const skipped = list.length - list.filter(n => n[key]).length;
+  note.textContent = (fmt === 'clash' ? 'Save as a .yaml file and import it in Clash or Mihomo. ' : 'Save as a .json file and import it in a sing-box client. ')
+    + (skipped ? `${skipped} matching node(s) use options this format can't express and are left out. ` : '')
+    + (list.length > 200 ? 'Long lists make the fastest-node group slow, so filter first.' : '');
+}
+
+function refresh() { render(); updateNote(); updateSub(); }
+
+$('copyAll').onclick = () => { const o = output(); copy(o.text, `Copied ${o.count.toLocaleString()} node${o.count === 1 ? '' : 's'}`); };
+$('dl').onclick = () => {
+  const o = output();
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([o.text + '\n'], {type: o.mime}));
+  a.download = `nodes.${o.ext}`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast('Downloaded');
+};
+$('subCopy').onclick = () => copy($('subUrl').value, 'Subscription link copied');
+$('fmt').addEventListener('input', updateNote);
+$('subSafe').addEventListener('input', updateSub);
+$('subFmt').addEventListener('input', updateSub);
+for (const id of ['q', 'noInsecure', 'noWeak', 'noPlain', 'onlyReach', 'country']) $(id).addEventListener('input', refresh);
+
+fetch('nodes.json', {cache: 'no-store'}).then(r => r.json()).then(data => {
+  nodes = data.nodes;
+  subs = data.subs || {};
+  root = data.root || null;
+  cap = data.cap || 150;
+  $('updated').textContent = `${nodes.length.toLocaleString()} nodes · updated ${ago(data.updated)}`;
+  $('updated').title = new Date(data.updated).toLocaleString();
+
+  const counts = {};
+  nodes.forEach(n => counts[n.type] = (counts[n.type] || 0) + 1);
+  for (const [p, c] of Object.entries(counts).sort()) {
+    protoOn.add(p);
+    const lab = el('label', 'chip');
+    const cb = el('input');
+    cb.type = 'checkbox';
+    cb.checked = true;
+    cb.onchange = () => { cb.checked ? protoOn.add(p) : protoOn.delete(p); refresh(); };
+    const face = el('span');
+    face.append(p + ' ', el('b', '', c.toLocaleString()));
+    lab.append(cb, face);
+    $('protos').append(lab);
+  }
+
+  const cc = {};
+  nodes.forEach(n => { if (n.country) cc[n.country] = (cc[n.country] || 0) + 1; });
+  for (const [c, k] of Object.entries(cc).sort((a, b) => b[1] - a[1])) {
+    const o = el('option', '', `${flag(c)} ${c} (${k})`);
+    o.value = c;
+    $('country').append(o);
+  }
+  refresh();
+}).catch(() => { $('updated').textContent = 'Could not load nodes.json. The list may not have been built yet.'; });
+</script>
+</body>
+</html>

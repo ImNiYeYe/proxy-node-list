@@ -1,0 +1,136 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "BE · vless · 4ea02f",
+        "BE · vless · 8b6d4d",
+        "BE · vless · ad6196",
+        "BE · vless · e1dabc"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "BE · vless · 4ea02f",
+        "BE · vless · 8b6d4d",
+        "BE · vless · ad6196",
+        "BE · vless · e1dabc"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "BE · vless · 4ea02f",
+      "server": "m6ct.mediastok.shop",
+      "server_port": 2413,
+      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "m6ct.mediastok.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "short_id": "85a933120af08de3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BE · vless · 8b6d4d",
+      "server": "138.124.249.126",
+      "server_port": 2409,
+      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "z3ph.mediastok.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "short_id": "85a933120af08de3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BE · vless · ad6196",
+      "server": "138.124.249.126",
+      "server_port": 2400,
+      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "p8dw.mediastok.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "short_id": "85a933120af08de3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BE · vless · e1dabc",
+      "server": "138.124.249.126",
+      "server_port": 2413,
+      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "m6ct.mediastok.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "short_id": "85a933120af08de3"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

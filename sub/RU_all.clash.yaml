@@ -1,0 +1,2263 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: RU · vless · 39a0ae
+  server: edge.bookmai.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: RU · vless · 5f1f9d
+  server: 185.134.203.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: RU · vless · 41a653
+  server: 94.228.169.99
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0e9f8f09-0750-4d49-ad76-715d8efc6682
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng
+    short-id: 70e62276c8cbe1e4
+- name: RU · vless · a1b978
+  server: 46.149.68.20
+  port: 8457
+  udp: true
+  type: vless
+  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ads.x5.ru
+  client-fingerprint: ios
+  reality-opts:
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+- name: RU · vless · 759941
+  server: 196.240.125.227
+  port: 8443
+  udp: true
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b10251e.vmagnum.win
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: RU · vless · 7d05a2
+  server: 196.240.125.226
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b0f0c5e.vmagnum.win
+  alpn:
+  - h2
+  client-fingerprint: edge
+- name: RU · vless · cc261f
+  server: 196.240.125.18
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b0eb825.vmagnum.win
+- name: RU · vless · 18570e
+  server: 93.77.191.33
+  port: 8566
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.siemens.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ
+    short-id: d53141e2
+- name: RU · vless · c6ae88
+  server: leviko-ru0432.shopingggg.ir
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b0f0c5e.vmagnum.win
+  client-fingerprint: chrome
+- name: RU · vless · 9696fc
+  server: 147.45.61.144
+  port: 443
+  udp: true
+  type: vless
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
+  flow: xtls-rprx-vision
+  tls: true
+  servername: s2.frenchymyrsep.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+- name: RU · vless · c8ecb0
+  server: 93.77.191.33
+  port: 8560
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.asus.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM
+    short-id: d8fb7d63
+- name: RU · vless · 8e2b57
+  server: 93.77.191.33
+  port: 8559
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.apache.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q
+    short-id: '56744993'
+- name: RU · vless · 1bb60d
+  server: 176.98.176.60
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: mosaic.topp-con.xyz
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+- name: RU · vless · f57bc5
+  server: 188.225.36.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: a077dc9a-712f-48ea-b75c-d94af64011ec
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: spb.b2ai.top
+  client-fingerprint: firefox
+- name: RU · vless · e52552
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: RU · vless · eb252e
+  server: 188.225.38.82
+  port: 443
+  udp: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  tls: true
+  servername: origin.dgmasterai.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+- name: RU · vless · dd3892
+  server: chunk.grg.digital
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7796bb7f-cf58-4ca4-8495-f306454dd38e
+  tls: true
+  servername: chunk.grg.digital
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /assets/chunk/ru-nl
+    headers:
+      Host: chunk.grg.digital
+- name: RU · vless · 479f26
+  server: 185.148.104.216
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 71748931-046a-4b26-a61f-81f87950fda5
+  tls: true
+  servername: vpn.parsvisit.org
+  alpn:
+  - http/1.1
+  - h3
+  - h2
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vpn.parsvisit.org
+- name: RU · vless · 537a09
+  server: nl.alpheratzz.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b10251e.vmagnum.win
+  alpn:
+  - h2
+  client-fingerprint: chrome
+- name: RU · vless · 871f21
+  server: baza221.wba-pn.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  servername: baza221.wba-pn.ru
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: RU · vless · 875c27
+  server: 84.23.52.53
+  port: 2099
+  udp: true
+  type: vless
+  uuid: 396c8904-49bf-4d4f-828e-ce86298e19f6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 331456.relay-edge.net
+  client-fingerprint: qq
+  reality-opts:
+    public-key: 4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI
+    short-id: 11f303a9ff001d7c
+- name: RU · vless · 13756b
+  server: b-3.anarabdulaev.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: f78ad3e4-0ce3-48a3-ad70-47656759fe46
+  flow: xtls-rprx-vision
+  tls: true
+  servername: b-3.anarabdulaev.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 10pHPLYoqUmpcLRoTbEYCuGuMxTW4_WBfOPsslZMmEA
+    short-id: cab55e3e
+- name: RU · vless · caa8dd
+  server: 193.233.250.187
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Azsl3CBcyYK3oMo17v0XmrUx2CSOMgivyxxZWp4YUAI
+    short-id: b8aa3181
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-al
+- name: RU · vless · 410b59
+  server: ru-1.fantoff.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5db78e15-0491-4c6f-a51e-1428bd7fcfcd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kraw-pl.fantoff.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: c8IEc_c_QBmI5YAwILoVH0xw2xC4AJgJDKEYKcmKogo
+    short-id: 7f2e9c4b1a8d6e55
+- name: RU · vless · f7f6ba
+  server: api.setevoypriliv.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 90af065b-5a43-48a2-b077-322f1ee564ab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.setevoypriliv.cc
+  client-fingerprint: safari
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+- name: RU · vless · 8d198b
+  server: lagoon.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  tls: true
+  servername: lagoon.gerqix.online
+  network: ws
+  ws-opts:
+    path: /api/de5/stream
+    headers:
+      Host: lagoon.gerqix.online
+- name: RU · vless · 401bb6
+  server: 188.225.35.207
+  port: 443
+  udp: true
+  type: vless
+  uuid: ab439f3f-f2be-40f5-8035-09c5ca9a84d1
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ag.coffeezavr.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE
+    short-id: 1276479846f68521
+- name: RU · vless · 87bf64
+  server: 193.233.250.187
+  port: 2088
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: wWkb1TkL-4ihlO60tp2WBPBUR7dzyVUJ2skCWeUl2Tw
+    short-id: a56a7af7
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-fi
+- name: RU · vless · a8dca1
+  server: 81.163.22.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  packet-encoding: xudp
+  tls: true
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  client-fingerprint: chrome
+- name: RU · vless · a58148
+  server: uk4nhxzp.edgecdn.pro
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2399b08e-da00-4a8c-ab4d-c344b9f2a83f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: aseh.russiagaming.live
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: kALeMhyLGZgRuvZnY8ay1nVbdLU2OAa5ZyMNHFrT1EY
+    short-id: c64a29f87d13be50
+- name: RU · vless · d6f07b
+  server: 89.223.6.106
+  port: 24445
+  udp: true
+  type: vless
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo
+    short-id: 026cb5f83f28c41b
+- name: RU · vless · 731dc6
+  server: 717252g.nl8.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: RU · vless · 95743f
+  server: 193.233.250.187
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DsPZ3lgHqCmFnp-f9gtbR4pBZcFZNyjbldKYBm6-iWc
+    short-id: 2048c75f
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-pl
+- name: RU · vless · 0f5cd5
+  server: cdn223.whitenw.net
+  port: 8446
+  udp: true
+  type: vless
+  uuid: ae8d07ba-8e85-480d-b2dd-11430193460b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: image2d.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U8yhhQTieIzorSj_S2ZGKlac4zfbP1d_ywFAn-7NGDs
+    short-id: 7f3e9c4b1a8d6e53
+- name: RU · vless · 948b21
+  server: velvet.merlano.monster
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: velvet.merlano.monster
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de6/stream
+- name: RU · vless · c962d7
+  server: 95.163.232.8
+  port: 555
+  udp: true
+  type: vless
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+  tls: true
+  servername: 1.4.8.8
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: RU · vless · c8bdc8
+  server: 46.243.233.254
+  port: 41443
+  udp: true
+  type: vless
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: reality-local-1.concept7.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: 4b227777d4dd
+- name: RU · vless · c0bb1d
+  server: ru-msk-fvds-01.cccpbot.fuck-rkn.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2564cfc7-0251-493b-98bd-1b55e9b9b85d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de.ussr.party
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: RU · vless · e4725f
+  server: cove.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: cove.gerqix.online
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de6/stream
+- name: RU · vless · 061c4a
+  server: 46.8.220.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  tls: true
+  servername: tvsportslive.fr
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+- name: RU · vless · 93b811
+  server: 185.86.147.77
+  port: 10002
+  udp: true
+  type: vless
+  uuid: b3abcc53-d116-43f2-99a8-0f1fe342223b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: an.yandex.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Gc9_EFy9mw5UvB0EjeqcgTFJbwl7y5WxP4RbzN-IFXs
+    short-id: e09533c2dc998499
+- name: RU · vless · 4a5aec
+  server: ws3.falmero.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  tls: true
+  servername: paperbirch.merlano.monster
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: paperbirch.merlano.monster
+- name: RU · vless · 116e3e
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: ios
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+    short-id: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: RU · vless · 8beb92
+  server: 185.86.147.204
+  port: 14443
+  udp: true
+  type: vless
+  uuid: e5555899-058c-4cde-a522-b1af13c3334d
+  tls: true
+  servername: gas.rtkdvbr.cc
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /euapws
+- name: RU · vless · 3f77f2
+  server: 78.159.246.83
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: safari
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+    short-id: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: RU · vless · ed5672
+  server: yellow-2hmq5ehr3ievlnabv8l2.concept7.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: river-3-369.rtbcdn.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: 4e07408562be
+- name: RU · vless · 219b7b
+  server: 46.243.232.222
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  servername: scarletlagoon.com
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v1/updates
+    headers:
+      Host: scarletlagoon.com
+- name: RU · vless · 7e44a2
+  server: admin2.veliknat.band
+  port: 443
+  udp: true
+  type: vless
+  uuid: f6cdd0ef-3533-47b2-bd69-080859c978dc
+  tls: true
+  servername: admin2.veliknat.band
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/v1/events
+- name: RU · vless · cd9917
+  server: 147.45.108.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  flow: xtls-rprx-vision
+  tls: true
+  servername: absolute-disaster.org
+  client-fingerprint: safari
+  reality-opts:
+    public-key: IuzAWh6UM62Txrnh_No9y5n6wmZecyR1ki8z5xor-0g
+    short-id: ''
+- name: RU · vless · 6f795a
+  server: yellow-4hmq5ehr3ievlnabv8l2.concept7.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: river-3-369.rtbcdn.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: 4e07408562be
+- name: RU · vless · 285814
+  server: 37.139.42.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 14185c26-c66d-450b-ac76-8718af263464
+  tls: true
+  servername: vivozim.vyvoz-musora.cc
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /e8ws
+- name: RU · vless · 7c3edb
+  server: d-vrutw-don.vktunnel.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: ac6f6d18-6322-4344-829f-550ba28bc45d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: m-vruaz-ed.mvpstr.com
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+- name: RU · vless · d1741f
+  server: 176.108.245.73
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pawuk.belka.tv
+  client-fingerprint: edge
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+- name: RU · vless · b2d1fd
+  server: 93.77.191.33
+  port: 8551
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: www.nvidia.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A
+    short-id: b584f888
+- name: RU · vless · 4f2516
+  server: sundial.filnex.baby
+  port: 443
+  udp: true
+  type: vless
+  uuid: 83706ae4-be2f-4b2b-8079-c3eb4e0b2e3e
+  tls: true
+  servername: silverfen.elvano.website
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sundial.filnex.baby
+- name: RU · vless · 8f0239
+  server: 81.163.22.134
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 4095e5e6-425e-450e-8020-3d5e6636dbf5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: x5media.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: rzywhwED4wcRBxnCRINWfm_Rr5U8KaM_JRflrrbTsDQ
+    short-id: 27d21121681bce91
+- name: RU · vless · 4275ff
+  server: 46.243.233.254
+  port: 443
+  udp: true
+  type: vless
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-maps.yandex.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg
+    short-id: 6b86b273ff34
+- name: RU · vless · 9650b0
+  server: 193.233.250.187
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gsuQHti6SLz-veMOx3f2VdWGQMgaOwgKsvK2jVrLw0M
+    short-id: 560a5152
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-de
+- name: RU · vless · d2cdae
+  server: 188.225.33.139
+  port: 8888
+  udp: true
+  type: vless
+  uuid: dc8e9e55-d033-4026-aff3-954133cf4fa2
+  tls: true
+  servername: static.anmbl.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: agZZLk3GNH8CME1dobmtO1UwIrXYL-WrEuLREy_EqnA
+    short-id: aefe467c7b22f190
+- name: RU · vless · be2e40
+  server: 95.129.236.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  servername: d.nehtar.ru
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
+- name: RU · vless · c32b35
+  server: 81.200.158.26
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  tls: true
+  servername: fernglade.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de1.v1
+- name: RU · vless · 899904
+  server: 188.225.32.75
+  port: 25446
+  udp: true
+  type: vless
+  uuid: b8122287-8548-4517-bbd1-4e02d2541520
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.moy-sad-ogorod.site
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NzExXvFV3fCDZapFDxB3yQT8DBUZI5zWK8-n_qjXKCo
+    short-id: 096816ee6a84b61e
+- name: RU · vless · e29dcd
+  server: 188.225.62.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3d64ddf5-39a1-4c2a-8eac-82c2feba6efe
+  flow: xtls-rprx-vision
+  tls: true
+  servername: data-1.1984vpn.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI
+    short-id: 4640a2f00a8b7e02
+- name: RU · vless · 3ad3b9
+  server: 188.225.18.199
+  port: 38363
+  udp: true
+  type: vless
+  uuid: b883936e-4bf5-4e11-ada5-06e55f5bb8b6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.dobro.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI
+    short-id: 141c8a15d905cbe9
+- name: RU · vless · 1b8fe5
+  server: 212.115.55.88
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  tls: true
+  servername: lesnoy-cherdak.duckdns.org
+  client-fingerprint: safari
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: RU · vless · e7445c
+  server: 46.243.232.222
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  servername: scarletlagoon.com
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v1/updates
+- name: RU · vless · dd74e7
+  server: vellum.filnex.baby
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  tls: true
+  servername: rookery.moltex.click
+  client-fingerprint: random
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de3.v1
+- name: RU · vless · ffc73d
+  server: 81.163.23.123
+  port: 8463
+  udp: true
+  type: vless
+  uuid: 8a5e1cbf-3ff5-4f5a-bdcc-0481dea24a8d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: f2o6jw.lindenwork.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7GpKlTm_s0v0ekg80qVuB4w366CYKZgmoQT33vn72Vw
+    short-id: f26ca9ca
+- name: RU · vless · 422d3c
+  server: 78.159.250.100
+  port: 1088
+  udp: true
+  type: vless
+  uuid: 88a5ebca-18b4-4551-b5c2-5ba93f93eefc
+  flow: xtls-rprx-vision
+  tls: true
+  servername: bcw2jtya3m9.hat.yachts
+  client-fingerprint: qq
+  reality-opts:
+    public-key: 8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM
+    short-id: ce680883ad484149
+- name: RU · vless · 3ad334
+  server: 213.139.208.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: lesnoy-cherdak.duckdns.org
+  client-fingerprint: firefox
+- name: RU · vless · 3a1654
+  server: birchbark.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0b6a7fe0-206b-4071-9f96-cd397d1ec01a
+  tls: true
+  servername: birchbark.gerqix.online
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de7.v1
+- name: RU · vless · 0e43b1
+  server: 213.171.26.214
+  port: 80
+  udp: true
+  type: vless
+  uuid: 06faca2b-ccae-45c1-9b3a-5e927dc08efb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de.drom-buy.help
+  client-fingerprint: chrome
+- name: RU · vless · 24e626
+  server: 193.233.250.187
+  port: 2091
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Qz4CBe0VoWyxkyp5IF9n8QvR3t5Fq-soal_5aE2g-DI
+    short-id: 1df8be6e
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-it
+- name: RU · vless · 7dfe38
+  server: orbit884.quorven.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
+  flow: xtls-rprx-vision
+  tls: true
+  servername: orbit884.quorven.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
+    short-id: e6ceaacce552a2fc
+- name: RU · vless · 1cb292
+  server: web.belka.tv
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6da5b530-53a8-48f4-a135-01059342d1e9
+  flow: xtls-rprx-vision
+  tls: true
+  servername: web.belka.tv
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+- name: RU · vless · a65d2e
+  server: 45.151.30.168
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: RU · vless · c5cee1
+  server: 212.233.90.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
+  flow: xtls-rprx-vision
+  tls: true
+  servername: birch-ledger.justext.space
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: 2c6df23e
+- name: RU · vless · e65d1e
+  server: 193.233.250.187
+  port: 2092
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FuNeSu4y-j_nXt9VRVwTJQeKTzOOHimF62fsdk_HTR4
+    short-id: 9a9e5ae3
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-kz
+- name: RU · vless · 61e251
+  server: 185.189.195.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: edge
+- name: RU · vless · c5c214
+  server: 82.202.157.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd27945b-d372-45d8-9b1d-df10ed83715b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz.greatecloud.com
+  client-fingerprint: firefox
+- name: RU · vless · 2500a8
+  server: 193.233.250.187
+  port: 13443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WBbJyXavZLygTUNuV5P89vnK2ZvRWHJmjqao-Dd7Mko
+    short-id: bdb3cef5
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-mk
+- name: RU · vless · d97409
+  server: 185.192.247.74
+  port: 2096
+  udp: true
+  type: vless
+  uuid: ccf2ef24-e32b-5835-8dc1-8aa5497d374b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: timeweb.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss
+    short-id: 3350508d
+- name: RU · vless · 2247aa
+  server: 193.233.250.187
+  port: 2089
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: BN0z-h7lN68dHFVTM9FCiE25tDCwfCwVZhu_AM7AOhY
+    short-id: 79e3fbc9
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-fr
+- name: RU · vless · caa175
+  server: 193.233.88.137
+  port: 52206
+  udp: true
+  type: vless
+  uuid: 5fd508e5-51fa-4a36-8a58-a25245ecfd92
+  tls: true
+  servername: n6.lumenedge.fun
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HB4nPwLmF2IqfJpGh0Seuo8-cmm_l1cmoJFfc53HMUQ
+    short-id: 94738b21
+- name: RU · vless · 212829
+  server: 109.237.99.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2694d829-e345-4e3a-9a46-1d38f894a1f7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: istvt8wsslo4.edgemesh.space
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA
+    short-id: ''
+- name: RU · vless · 70e2d3
+  server: 95.174.92.199
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: RU · vless · 3661a0
+  server: sandstone.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: sandstone.gerqix.online
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de6.v1
+- name: RU · vless · 2adf37
+  server: 85.208.86.15
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: RU · vless · ae04ad
+  server: 193.233.250.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: EthVbSD-zD7w_snLypPnJyfX_caYG0TegJ0Ov5l30nI
+    short-id: f90b2ad6
+- name: RU · vless · aa9ac6
+  server: 176.108.243.168
+  port: 443
+  udp: true
+  type: vless
+  uuid: 51b59830-2f47-4f07-9dad-4bab221a6fba
+  flow: xtls-rprx-vision
+  tls: true
+  servername: web.belka.tv
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+- name: RU · vless · cd5b82
+  server: 193.233.88.137
+  port: 52207
+  udp: true
+  type: vless
+  uuid: 5fd508e5-51fa-4a36-8a58-a25245ecfd92
+  tls: true
+  servername: n6.lumenedge.fun
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HB4nPwLmF2IqfJpGh0Seuo8-cmm_l1cmoJFfc53HMUQ
+    short-id: 94738b21
+- name: RU · vless · 5efc99
+  server: 82.202.138.92
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: RU · vless · a8a871
+  server: 147.45.213.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: 42c83523-9f96-41b2-82d6-2edb71a4ac19
+  flow: xtls-rprx-vision
+  tls: true
+  servername: zkgbzlv5d42.vortenix-data59.cfd
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA
+    short-id: ''
+- name: RU · vless · aecb5a
+  server: 2.26.8.210
+  port: 443
+  udp: true
+  type: vless
+  uuid: 224afcff-381c-4334-b24d-a03418c4a1ab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: x4-2.megabitvpn.org
+  client-fingerprint: randomized
+  reality-opts:
+    public-key: b5VaXsT5MRRBTqUeSC4vSCgX_Jb9oEsSaoAoUGkihG0
+    short-id: bcdc67aebc7e14cf
+- name: RU · vless · da0379
+  server: 201.51.12.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: RU · vless · 456127
+  server: 136.234.36.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: f1a5d970-d25c-4710-bae8-60eb1d8aff6b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pawuk.belka.tv
+  client-fingerprint: ios
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+- name: RU · vless · add5c4
+  server: 87.239.111.174
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7cbd9bf9-a3b1-4257-8406-df6109cd882f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi.chick-chirik.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2v1vd2gw3A9Sw6w36s63QaSeMYnY4DrkEPUdKAbBPzE
+    short-id: 25f11b01338a8963
+- name: RU · vless · 257e80
+  server: vps3.nemnogogo.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: RU · vless · 5598a3
+  server: brookhaven.moltex.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: brookhaven.moltex.click
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.wifi.v1
+- name: RU · vless · a28d9a
+  server: 193.233.88.137
+  port: 52205
+  udp: true
+  type: vless
+  uuid: 5fd508e5-51fa-4a36-8a58-a25245ecfd92
+  tls: true
+  servername: n6.lumenedge.fun
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HB4nPwLmF2IqfJpGh0Seuo8-cmm_l1cmoJFfc53HMUQ
+    short-id: 94738b21
+- name: RU · vless · 0b3af1
+  server: 193.233.88.137
+  port: 33480
+  udp: true
+  type: vless
+  uuid: 5fd508e5-51fa-4a36-8a58-a25245ecfd92
+  tls: true
+  servername: n6.lumenedge.fun
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HB4nPwLmF2IqfJpGh0Seuo8-cmm_l1cmoJFfc53HMUQ
+    short-id: 94738b21
+- name: RU · vless · 32d8a3
+  server: 193.233.88.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5fd508e5-51fa-4a36-8a58-a25245ecfd92
+  tls: true
+  servername: n6.lumenedge.fun
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HB4nPwLmF2IqfJpGh0Seuo8-cmm_l1cmoJFfc53HMUQ
+    short-id: 94738b21
+- name: RU · vless · 70433d
+  server: 201.51.11.65
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  flow: xtls-rprx-vision
+  tls: true
+  servername: absolute-disaster.org
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8
+    short-id: ''
+- name: RU · vless · 0b55ab
+  server: 193.233.250.187
+  port: 9443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: iuKPg6MZ3B2Tv_sIfucX4Tu_h6uJLk_frb7mAmS0Di0
+    short-id: 3533adc7
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-tr
+- name: RU · vless · ae5d86
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  servername: baza221.wba-pn.ru
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+- name: RU · vless · 0b93b5
+  server: 45.151.31.184
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: RU · vless · b65cf0
+  server: 212.41.28.104
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: akzvjfpucditncujua.fcloudservices.site
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+- name: RU · vless · 90c8af
+  server: 144.31.49.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: f78ad3e4-0ce3-48a3-ad70-47656759fe46
+  flow: xtls-rprx-vision
+  tls: true
+  servername: b-3.anarabdulaev.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 10pHPLYoqUmpcLRoTbEYCuGuMxTW4_WBfOPsslZMmEA
+    short-id: cab55e3e
+- name: RU · vless · 0652db
+  server: sienna.merlano.monster
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: sienna.merlano.monster
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+- name: RU · vless · 170f83
+  server: 193.233.250.187
+  port: 2093
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oEoZg6K68OLXUIoAMiCzgcAE6ECHJve-97Q1QqB2KSA
+    short-id: 7c5ab441
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-nl
+- name: RU · vless · a11b86
+  server: 46.149.68.20
+  port: 2101
+  udp: true
+  type: vless
+  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ads.x5.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U
+    short-id: af6bd9c40ec3b19b
+- name: RU · vless · 078b08
+  server: 176.108.249.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: RU · vless · dce2ab
+  server: 185.86.145.190
+  port: 12460
+  udp: true
+  type: vless
+  uuid: 9626157e-5d1c-46c9-acc5-72682432e848
+  flow: xtls-rprx-vision
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6iY9vVjXFPDfNVhmDsV5IlC0NcaPpaba83dxDEmxVzo
+    short-id: 7d752340c0e7c473
+- name: RU · vless · 184573
+  server: mintleaf.moltex.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: mintleaf.moltex.click
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+- name: RU · vless · 8ac226
+  server: 193.178.158.138
+  port: 9443
+  udp: true
+  type: vless
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: s3.yandexcloud.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: t7TvIAb2y4iMTVGCL_wCz0ox9cb3oVDJfC65MSzLimM
+    short-id: 19e7375c
+- name: RU · vless · 1bd3a4
+  server: 193.233.250.187
+  port: 14443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vstJulJ2tWgzrGFT_N9WLCSRNGsHBAGDfczgcLEMHn0
+    short-id: a0168f2a
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-za
+- name: RU · vless · ea23d4
+  server: 62.113.105.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5db78e15-0491-4c6f-a51e-1428bd7fcfcd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kraw-pl.fantoff.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: c8IEc_c_QBmI5YAwILoVH0xw2xC4AJgJDKEYKcmKogo
+    short-id: 7f2e9c4b1a8d6e55
+- name: RU · vless · bf4bde
+  server: ruse.organic-cdn.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: ae489b23-7771-029a-9fec-6ac3ef3fbb11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: se.convexia.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dAywk2CpVoA14GcQBWxgkamea0yaLkF6jUmy4--vHAU
+    short-id: fd
+- name: RU · vless · 4c5fde
+  server: pawuk.belka.tv
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6da5b530-53a8-48f4-a135-01059342d1e9
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pawuk.belka.tv
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+- name: RU · vless · bfc365
+  server: cobblestone.merlano.monster
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: cobblestone.merlano.monster
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- name: RU · vless · 8a5c28
+  server: 193.233.250.187
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fW9WkL1pEWoJ4hKkrVSR29on5jYN9jY5GC8oGQNOxVQ
+    short-id: 2725df57
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-se
+- name: RU · vless · 9dd968
+  server: 193.233.250.187
+  port: 2090
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: iDrV6ujPigGhYe_XM-X-FDekpp2vo2lKlV5jnlMvvys
+    short-id: 2a77ae67
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-gb
+- name: RU · vless · 519e75
+  server: 136.234.36.210
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
+  flow: xtls-rprx-vision
+  tls: true
+  servername: perdelka.belka.tv
+  client-fingerprint: edge
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+- name: RU · vless · fa628e
+  server: 178.20.208.174
+  port: 443
+  udp: true
+  type: vless
+  uuid: 11f09daa-9895-49a3-b296-f2c636fa0c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.troyinc.tech
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg
+    short-id: abaa
+- name: RU · vless · 3993eb
+  server: 188.225.83.52
+  port: 443
+  udp: true
+  type: vless
+  uuid: 455534f5-fa6a-4e33-b290-4a35a0664195
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 188-225-83-52.sslip.io
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: F5EezGRwGHa9XXmd1PHoof4cP-I85x_rumI2u0mX_WE
+    short-id: 3c4376f75ed7ceb4
+- name: RU · vless · 14239c
+  server: 193.233.88.137
+  port: 56201
+  udp: true
+  type: vless
+  uuid: 5fd508e5-51fa-4a36-8a58-a25245ecfd92
+  tls: true
+  servername: n6.lumenedge.fun
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HB4nPwLmF2IqfJpGh0Seuo8-cmm_l1cmoJFfc53HMUQ
+    short-id: 94738b21
+- name: RU · vless · bf59e9
+  server: 193.233.250.187
+  port: 11443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: pBcRYq_wutc57ba6VQ_11lksHd4kjwAGIMsNFeLpDGw
+    short-id: 84b085f8
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: RU · vless · 67ff18
+  server: spindle.filnex.baby
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: elderglade.elvano.website
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de5/stream
+- name: RU · vless · 5e15ec
+  server: 95.182.123.75
+  port: 8122
+  udp: true
+  type: vless
+  uuid: b3abcc53-d116-43f2-99a8-0f1fe342223b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: grid.roamnotes.site
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N5bq3KqnpqhnIjX6I6RdIaAfmcvS5l1IjOfsF5DJJGI
+    short-id: 35d294f525d75ad4
+- name: RU · vless · b7072c
+  server: api.troyinc.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: 11f09daa-9895-49a3-b296-f2c636fa0c11
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.troyinc.tech
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg
+    short-id: abaa
+- name: RU · vless · e86b46
+  server: inlay.merlano.monster
+  port: 443
+  udp: true
+  type: vless
+  uuid: b657eb3a-4e0f-41e2-9b97-e82652fde245
+  tls: true
+  servername: inlay.merlano.monster
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de3/stream
+- name: RU · vless · 29be17
+  server: 95.215.108.39
+  port: 443
+  udp: true
+  type: vless
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  packet-encoding: xudp
+  tls: true
+  servername: www.redhat.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0
+    short-id: aff2c9d6
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: RU · vless · 910e17
+  server: 176.114.83.146
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: ngblevxjbmevtocdgk.fcloudservices.site
+  client-fingerprint: firefox
+- name: RU · vless · b6dcbc
+  server: 87.249.37.213
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5db78e15-0491-4c6f-a51e-1428bd7fcfcd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kraw-pl.fantoff.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: c8IEc_c_QBmI5YAwILoVH0xw2xC4AJgJDKEYKcmKogo
+    short-id: 7f2e9c4b1a8d6e55
+- name: RU · vless · 8ef783
+  server: 45.133.149.214
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: RU · vless · d9fb6c
+  server: 37.48.253.188
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: knrkqomrwmgogjuzpp.fcloudservices.site
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+- name: RU · vless · f51746
+  server: 176.109.103.238
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rumos.yandex-api.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gQYbz6BaTE05ZD6sk_0lHZGsk2cXzt1cKdjVWZM_C2g
+    short-id: badfead2ae4dca2e
+- name: RU · vless · ee9673
+  server: 193.233.250.187
+  port: 10443
+  udp: true
+  type: vless
+  uuid: 3cc13bc8-add7-451c-bb99-4893734559cd
+  tls: true
+  servername: editorial.lindenmark-studio.de
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: xeZ3RMpRICumws54Oz5KtQ7jLezj5OlnpRl9nlaQCG8
+    short-id: 64144e34
+  network: grpc
+  grpc-opts:
+    grpc-service-name: cas-us
+- name: RU · vless · 4bcd6e
+  server: 87.242.117.59
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5fd92346-0d8f-4dd9-9425-2409a1a2d517
+  tls: true
+  servername: se1.my-cdn.org
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: hls-vod.iJxGWWENB3HP4nTjN8IcrA.1790085537.2512.0x5000039ce83a2b8d.2ac8ad72028049619c2fb844a825a.ca.mp4.segment-20-v1-a1.ts
+- name: RU · vless · f84f18
+  server: 144.31.222.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4dfc82ea-d42f-49ce-aee9-84d458b16fa5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: in-de.wgcsrv.stream
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eWZTT3b4Xa0dYUdW52WtF1n8w3-AS4EHcaettRRa_0Q
+    short-id: 5f96c103e5734528
+- name: RU · vless · 5bda76
+  server: 165.231.157.178
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+- name: RU · vless · 6dfbd1
+  server: 188.225.44.208
+  port: 443
+  udp: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  tls: true
+  servername: origin.dgmasterai.org
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+- name: RU · vless · fb4ed2
+  server: 91.215.43.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls
+    headers:
+      Host: session.stream-stars.org
+- name: RU · vless · b6cedd
+  server: 185.134.203.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+- name: RU · vless · 71999d
+  server: ru1.japancase.site
+  port: 443
+  udp: true
+  type: vless
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ru1.japancase.site
+  client-fingerprint: edge
+- name: RU · vless · 4f16d0
+  server: xssite.webredirect.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xssite.webredirect.org
+  client-fingerprint: random
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-ru
+- name: RU · ss · 50c725
+  server: 90.156.203.62
+  port: 5112
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: VVlAff77CnAU43Aoc5j15Y
+- name: RU · vless · 508595
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: ios
+- name: RU · vless · 224acb
+  server: r9.pythonmakemigreat.wiki
+  port: 443
+  udp: true
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  servername: assets.study.golangwikito.cfd
+  client-fingerprint: firefox
+- name: RU · vless · e66b88
+  server: 185.134.203.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.vk.me
+  client-fingerprint: firefox
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - RU · vless · 39a0ae
+  - RU · vless · 5f1f9d
+  - RU · vless · 41a653
+  - RU · vless · a1b978
+  - RU · vless · 759941
+  - RU · vless · 7d05a2
+  - RU · vless · cc261f
+  - RU · vless · 18570e
+  - RU · vless · c6ae88
+  - RU · vless · 9696fc
+  - RU · vless · c8ecb0
+  - RU · vless · 8e2b57
+  - RU · vless · 1bb60d
+  - RU · vless · f57bc5
+  - RU · vless · e52552
+  - RU · vless · eb252e
+  - RU · vless · dd3892
+  - RU · vless · 479f26
+  - RU · vless · 537a09
+  - RU · vless · 871f21
+  - RU · vless · 875c27
+  - RU · vless · 13756b
+  - RU · vless · caa8dd
+  - RU · vless · 410b59
+  - RU · vless · f7f6ba
+  - RU · vless · 8d198b
+  - RU · vless · 401bb6
+  - RU · vless · 87bf64
+  - RU · vless · a8dca1
+  - RU · vless · a58148
+  - RU · vless · d6f07b
+  - RU · vless · 731dc6
+  - RU · vless · 95743f
+  - RU · vless · 0f5cd5
+  - RU · vless · 948b21
+  - RU · vless · c962d7
+  - RU · vless · c8bdc8
+  - RU · vless · c0bb1d
+  - RU · vless · e4725f
+  - RU · vless · 061c4a
+  - RU · vless · 93b811
+  - RU · vless · 4a5aec
+  - RU · vless · 116e3e
+  - RU · vless · 8beb92
+  - RU · vless · 3f77f2
+  - RU · vless · ed5672
+  - RU · vless · 219b7b
+  - RU · vless · 7e44a2
+  - RU · vless · cd9917
+  - RU · vless · 6f795a
+  - RU · vless · 285814
+  - RU · vless · 7c3edb
+  - RU · vless · d1741f
+  - RU · vless · b2d1fd
+  - RU · vless · 4f2516
+  - RU · vless · 8f0239
+  - RU · vless · 4275ff
+  - RU · vless · 9650b0
+  - RU · vless · d2cdae
+  - RU · vless · be2e40
+  - RU · vless · c32b35
+  - RU · vless · 899904
+  - RU · vless · e29dcd
+  - RU · vless · 3ad3b9
+  - RU · vless · 1b8fe5
+  - RU · vless · e7445c
+  - RU · vless · dd74e7
+  - RU · vless · ffc73d
+  - RU · vless · 422d3c
+  - RU · vless · 3ad334
+  - RU · vless · 3a1654
+  - RU · vless · 0e43b1
+  - RU · vless · 24e626
+  - RU · vless · 7dfe38
+  - RU · vless · 1cb292
+  - RU · vless · a65d2e
+  - RU · vless · c5cee1
+  - RU · vless · e65d1e
+  - RU · vless · 61e251
+  - RU · vless · c5c214
+  - RU · vless · 2500a8
+  - RU · vless · d97409
+  - RU · vless · 2247aa
+  - RU · vless · caa175
+  - RU · vless · 212829
+  - RU · vless · 70e2d3
+  - RU · vless · 3661a0
+  - RU · vless · 2adf37
+  - RU · vless · ae04ad
+  - RU · vless · aa9ac6
+  - RU · vless · cd5b82
+  - RU · vless · 5efc99
+  - RU · vless · a8a871
+  - RU · vless · aecb5a
+  - RU · vless · da0379
+  - RU · vless · 456127
+  - RU · vless · add5c4
+  - RU · vless · 257e80
+  - RU · vless · 5598a3
+  - RU · vless · a28d9a
+  - RU · vless · 0b3af1
+  - RU · vless · 32d8a3
+  - RU · vless · 70433d
+  - RU · vless · 0b55ab
+  - RU · vless · ae5d86
+  - RU · vless · 0b93b5
+  - RU · vless · b65cf0
+  - RU · vless · 90c8af
+  - RU · vless · 0652db
+  - RU · vless · 170f83
+  - RU · vless · a11b86
+  - RU · vless · 078b08
+  - RU · vless · dce2ab
+  - RU · vless · 184573
+  - RU · vless · 8ac226
+  - RU · vless · 1bd3a4
+  - RU · vless · ea23d4
+  - RU · vless · bf4bde
+  - RU · vless · 4c5fde
+  - RU · vless · bfc365
+  - RU · vless · 8a5c28
+  - RU · vless · 9dd968
+  - RU · vless · 519e75
+  - RU · vless · fa628e
+  - RU · vless · 3993eb
+  - RU · vless · 14239c
+  - RU · vless · bf59e9
+  - RU · vless · 67ff18
+  - RU · vless · 5e15ec
+  - RU · vless · b7072c
+  - RU · vless · e86b46
+  - RU · vless · 29be17
+  - RU · vless · 910e17
+  - RU · vless · b6dcbc
+  - RU · vless · 8ef783
+  - RU · vless · d9fb6c
+  - RU · vless · f51746
+  - RU · vless · ee9673
+  - RU · vless · 4bcd6e
+  - RU · vless · f84f18
+  - RU · vless · 5bda76
+  - RU · vless · 6dfbd1
+  - RU · vless · fb4ed2
+  - RU · vless · b6cedd
+  - RU · vless · 71999d
+  - RU · vless · 4f16d0
+  - RU · ss · 50c725
+  - RU · vless · 508595
+  - RU · vless · 224acb
+  - RU · vless · e66b88
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - RU · vless · 39a0ae
+  - RU · vless · 5f1f9d
+  - RU · vless · 41a653
+  - RU · vless · a1b978
+  - RU · vless · 759941
+  - RU · vless · 7d05a2
+  - RU · vless · cc261f
+  - RU · vless · 18570e
+  - RU · vless · c6ae88
+  - RU · vless · 9696fc
+  - RU · vless · c8ecb0
+  - RU · vless · 8e2b57
+  - RU · vless · 1bb60d
+  - RU · vless · f57bc5
+  - RU · vless · e52552
+  - RU · vless · eb252e
+  - RU · vless · dd3892
+  - RU · vless · 479f26
+  - RU · vless · 537a09
+  - RU · vless · 871f21
+  - RU · vless · 875c27
+  - RU · vless · 13756b
+  - RU · vless · caa8dd
+  - RU · vless · 410b59
+  - RU · vless · f7f6ba
+  - RU · vless · 8d198b
+  - RU · vless · 401bb6
+  - RU · vless · 87bf64
+  - RU · vless · a8dca1
+  - RU · vless · a58148
+  - RU · vless · d6f07b
+  - RU · vless · 731dc6
+  - RU · vless · 95743f
+  - RU · vless · 0f5cd5
+  - RU · vless · 948b21
+  - RU · vless · c962d7
+  - RU · vless · c8bdc8
+  - RU · vless · c0bb1d
+  - RU · vless · e4725f
+  - RU · vless · 061c4a
+  - RU · vless · 93b811
+  - RU · vless · 4a5aec
+  - RU · vless · 116e3e
+  - RU · vless · 8beb92
+  - RU · vless · 3f77f2
+  - RU · vless · ed5672
+  - RU · vless · 219b7b
+  - RU · vless · 7e44a2
+  - RU · vless · cd9917
+  - RU · vless · 6f795a
+  - RU · vless · 285814
+  - RU · vless · 7c3edb
+  - RU · vless · d1741f
+  - RU · vless · b2d1fd
+  - RU · vless · 4f2516
+  - RU · vless · 8f0239
+  - RU · vless · 4275ff
+  - RU · vless · 9650b0
+  - RU · vless · d2cdae
+  - RU · vless · be2e40
+  - RU · vless · c32b35
+  - RU · vless · 899904
+  - RU · vless · e29dcd
+  - RU · vless · 3ad3b9
+  - RU · vless · 1b8fe5
+  - RU · vless · e7445c
+  - RU · vless · dd74e7
+  - RU · vless · ffc73d
+  - RU · vless · 422d3c
+  - RU · vless · 3ad334
+  - RU · vless · 3a1654
+  - RU · vless · 0e43b1
+  - RU · vless · 24e626
+  - RU · vless · 7dfe38
+  - RU · vless · 1cb292
+  - RU · vless · a65d2e
+  - RU · vless · c5cee1
+  - RU · vless · e65d1e
+  - RU · vless · 61e251
+  - RU · vless · c5c214
+  - RU · vless · 2500a8
+  - RU · vless · d97409
+  - RU · vless · 2247aa
+  - RU · vless · caa175
+  - RU · vless · 212829
+  - RU · vless · 70e2d3
+  - RU · vless · 3661a0
+  - RU · vless · 2adf37
+  - RU · vless · ae04ad
+  - RU · vless · aa9ac6
+  - RU · vless · cd5b82
+  - RU · vless · 5efc99
+  - RU · vless · a8a871
+  - RU · vless · aecb5a
+  - RU · vless · da0379
+  - RU · vless · 456127
+  - RU · vless · add5c4
+  - RU · vless · 257e80
+  - RU · vless · 5598a3
+  - RU · vless · a28d9a
+  - RU · vless · 0b3af1
+  - RU · vless · 32d8a3
+  - RU · vless · 70433d
+  - RU · vless · 0b55ab
+  - RU · vless · ae5d86
+  - RU · vless · 0b93b5
+  - RU · vless · b65cf0
+  - RU · vless · 90c8af
+  - RU · vless · 0652db
+  - RU · vless · 170f83
+  - RU · vless · a11b86
+  - RU · vless · 078b08
+  - RU · vless · dce2ab
+  - RU · vless · 184573
+  - RU · vless · 8ac226
+  - RU · vless · 1bd3a4
+  - RU · vless · ea23d4
+  - RU · vless · bf4bde
+  - RU · vless · 4c5fde
+  - RU · vless · bfc365
+  - RU · vless · 8a5c28
+  - RU · vless · 9dd968
+  - RU · vless · 519e75
+  - RU · vless · fa628e
+  - RU · vless · 3993eb
+  - RU · vless · 14239c
+  - RU · vless · bf59e9
+  - RU · vless · 67ff18
+  - RU · vless · 5e15ec
+  - RU · vless · b7072c
+  - RU · vless · e86b46
+  - RU · vless · 29be17
+  - RU · vless · 910e17
+  - RU · vless · b6dcbc
+  - RU · vless · 8ef783
+  - RU · vless · d9fb6c
+  - RU · vless · f51746
+  - RU · vless · ee9673
+  - RU · vless · 4bcd6e
+  - RU · vless · f84f18
+  - RU · vless · 5bda76
+  - RU · vless · 6dfbd1
+  - RU · vless · fb4ed2
+  - RU · vless · b6cedd
+  - RU · vless · 71999d
+  - RU · vless · 4f16d0
+  - RU · ss · 50c725
+  - RU · vless · 508595
+  - RU · vless · 224acb
+  - RU · vless · e66b88
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

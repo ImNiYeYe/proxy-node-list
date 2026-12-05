@@ -1,0 +1,181 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: IR · vless · abbc14
+  server: gery.dimoby.ir
+  port: 80
+  udp: true
+  type: vless
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  network: ws
+  ws-opts:
+    path: /WEbSOCKLET
+    headers:
+      Host: gery.dimoby.ir
+- name: IR · vmess · 4712d8
+  server: dashboard.abdshop.top
+  port: 5382
+  udp: true
+  type: vmess
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · 9d5c7a
+  server: dashboard.greenstore.top
+  port: 5389
+  udp: true
+  type: vmess
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · f2bdb5
+  server: dashboard.nixamarket.top
+  port: 12427
+  udp: true
+  type: vmess
+  uuid: 3666af1e-8fa9-4285-b0e2-58e2f61dbbab
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · 0b4585
+  server: dd3.extraservices.ir
+  port: 2096
+  udp: true
+  type: vmess
+  uuid: 7e52d64b-9156-4b3b-9afe-9784269b0b4e
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · 4b51a7
+  server: rma4.rmaaccshop.ir
+  port: 44808
+  udp: true
+  type: vmess
+  uuid: 0a6c6c12-d4bd-485e-9bf1-59acec564eef
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /rma
+    headers:
+      Host: rma4.rmaaccshop.ir
+- name: IR · vmess · 7ff86d
+  server: vip9.ez0535.com
+  port: 443
+  udp: true
+  type: vmess
+  uuid: '2016'
+  alterId: 0
+  cipher: auto
+- name: IR · vless · 310f93
+  server: 94.183.167.163
+  port: 443
+  udp: true
+  type: vless
+  uuid: 568e8615-886e-48d4-b1cd-2e293eb14609
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl-cdn.xhttp.dev
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE
+    short-id: 4640a2f00a8b7e07
+- name: IR · vless · c5acf0
+  server: detun.primesell.ir
+  port: 3535
+  udp: true
+  type: vless
+  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
+  tls: true
+  servername: pars.aitseller.ir
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: ttuit.aitseller.ir
+- name: IR · vmess · 6546fd
+  server: fw.amazingworld.cfd
+  port: 2087
+  udp: true
+  type: vmess
+  uuid: 7f3829ae-01c3-47f6-a98b-27e892669167
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · b63f5c
+  server: dashboard.ojeshop.top
+  port: 5380
+  udp: true
+  type: vmess
+  uuid: 5fd3e4f6-877a-4d02-9d80-03b8b70ba8b6
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · 698fa5
+  server: jolyot.kimjo.ir
+  port: 1718
+  udp: true
+  type: vmess
+  uuid: 65c3d100-782f-4828-ba57-c03e1929f2d2
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · c23924
+  server: 212.80.8.184
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 8aafc141-9118-47b0-9d69-7cb0fdd8cb68
+  alterId: 0
+  cipher: auto
+- name: IR · vmess · cc547f
+  server: dashboard.afragame.top
+  port: 5387
+  udp: true
+  type: vmess
+  uuid: cfd42ad2-6fc7-443f-994e-10e3d7df24d1
+  alterId: 0
+  cipher: auto
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - IR · vless · abbc14
+  - IR · vmess · 4712d8
+  - IR · vmess · 9d5c7a
+  - IR · vmess · f2bdb5
+  - IR · vmess · 0b4585
+  - IR · vmess · 4b51a7
+  - IR · vmess · 7ff86d
+  - IR · vless · 310f93
+  - IR · vless · c5acf0
+  - IR · vmess · 6546fd
+  - IR · vmess · b63f5c
+  - IR · vmess · 698fa5
+  - IR · vmess · c23924
+  - IR · vmess · cc547f
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - IR · vless · abbc14
+  - IR · vmess · 4712d8
+  - IR · vmess · 9d5c7a
+  - IR · vmess · f2bdb5
+  - IR · vmess · 0b4585
+  - IR · vmess · 4b51a7
+  - IR · vmess · 7ff86d
+  - IR · vless · 310f93
+  - IR · vless · c5acf0
+  - IR · vmess · 6546fd
+  - IR · vmess · b63f5c
+  - IR · vmess · 698fa5
+  - IR · vmess · c23924
+  - IR · vmess · cc547f
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

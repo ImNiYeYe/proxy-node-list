@@ -1,0 +1,257 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "TW · vless · e73955",
+        "TW · vless · 47e8ad",
+        "TW · hysteria2 · 5f9fd3",
+        "TW · vless · 9aa504",
+        "TW · hysteria2 · 0d7818",
+        "TW · hysteria2 · 6a5e92",
+        "TW · hysteria2 · 0134ea",
+        "TW · hysteria2 · 74ce41",
+        "TW · vmess · 56389c",
+        "TW · trojan · 8d535c",
+        "TW · ss · 0363ce",
+        "TW · ss · d56017",
+        "TW · vmess · 24473b",
+        "TW · vless · 954353"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "TW · vless · e73955",
+        "TW · vless · 47e8ad",
+        "TW · hysteria2 · 5f9fd3",
+        "TW · vless · 9aa504",
+        "TW · hysteria2 · 0d7818",
+        "TW · hysteria2 · 6a5e92",
+        "TW · hysteria2 · 0134ea",
+        "TW · hysteria2 · 74ce41",
+        "TW · vmess · 56389c",
+        "TW · trojan · 8d535c",
+        "TW · ss · 0363ce",
+        "TW · ss · d56017",
+        "TW · vmess · 24473b",
+        "TW · vless · 954353"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · e73955",
+      "server": "sky1.tw.fastline0927.com",
+      "server_port": 443,
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "short_id": "5524f861c3b5d537"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · 47e8ad",
+      "server": "103.246.219.152",
+      "server_port": 443,
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "short_id": "5524f861c3b5d537"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "TW · hysteria2 · 5f9fd3",
+      "server": "103.246.219.152",
+      "server_port": 443,
+      "password": "YlijfGmWucFyK7CWFSvhzNw9",
+      "tls": {
+        "enabled": true,
+        "server_name": "sky1.tw.fastline0927.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · 9aa504",
+      "server": "159.195.207.238",
+      "server_port": 49313,
+      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "TW · hysteria2 · 0d7818",
+      "server": "vpn-tw-002.fastervpn.world",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "TW · hysteria2 · 6a5e92",
+      "server": "103.115.109.49",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%25253a",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "TW · hysteria2 · 0134ea",
+      "server": "160.187.100.109",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "TW · hysteria2 · 74ce41",
+      "server": "sky1.tw.fastline0927.com",
+      "server_port": 443,
+      "password": "YlijfGmWucFyK7CWFSvhzNw9",
+      "tls": {
+        "enabled": true,
+        "server_name": "sky1.tw.fastline0927.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "TW · vmess · 56389c",
+      "server": "9641684.sdf65h4.top",
+      "server_port": 443,
+      "uuid": "250c015d-bab0-4ed3-b638-b4eda48f5840",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "TW · trojan · 8d535c",
+      "server": "official.taipeicitygovernment.kyiv.ua",
+      "server_port": 8443,
+      "password": "96983eb4-c8f1-316e-ab00-500014ed3d8b",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "TW · ss · 0363ce",
+      "server": "148.66.56.99",
+      "server_port": 809,
+      "method": "chacha20-ietf-poly1305",
+      "password": "G!yBwPWH3Vao"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "TW · ss · d56017",
+      "server": "148.66.56.99",
+      "server_port": 801,
+      "method": "chacha20-ietf-poly1305",
+      "password": "G!yBwPWH3Vao"
+    },
+    {
+      "type": "vmess",
+      "tag": "TW · vmess · 24473b",
+      "server": "211.72.35.110",
+      "server_port": 443,
+      "uuid": "dfd1d80f-caf0-4b11-e0bb-733a2710a07a",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/nishikata3",
+        "headers": {
+          "Host": "haxeu7.jsworld.eu.org"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "haxeu7.jsworld.eu.org"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TW · vless · 954353",
+      "server": "free.fugui.lol",
+      "server_port": 47396,
+      "uuid": "ead3595f-4020-4e76-a3ec-c248e1a2f2f7",
+      "flow": "xtls-rprx-vision-udp443",
+      "tls": {
+        "enabled": true,
+        "server_name": "swdist.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

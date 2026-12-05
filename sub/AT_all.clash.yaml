@@ -1,0 +1,71 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: AT · ss · 431304
+  server: 152.53.1.57
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: AT · vmess · 2a5f07
+  server: 154.47.19.225
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: AT · vless · 2fa4c5
+  server: 66.90.106.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7af8ad56-33ce-4f3d-ad15-ef32a71d67f7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: dash.syn2.online
+  client-fingerprint: edge
+  reality-opts:
+    public-key: 2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys
+    short-id: accded3297
+- name: AT · vmess · 5c838b
+  server: leviko-at9305.shopingggg.ir
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - AT · ss · 431304
+  - AT · vmess · 2a5f07
+  - AT · vless · 2fa4c5
+  - AT · vmess · 5c838b
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - AT · ss · 431304
+  - AT · vmess · 2a5f07
+  - AT · vless · 2fa4c5
+  - AT · vmess · 5c838b
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

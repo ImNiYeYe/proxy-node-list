@@ -1,0 +1,336 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "TR · vless · 92a1de",
+        "TR · vless · d86a3e",
+        "TR · vless · 2a2d88",
+        "TR · vless · 9f2c27",
+        "TR · vless · 9e2235",
+        "TR · vless · 2f8317",
+        "TR · vless · 2e4efe",
+        "TR · vless · 5fcc1d",
+        "TR · vless · e8ceee",
+        "TR · vless · 2cd2c9",
+        "TR · vless · 9793c8",
+        "TR · vless · 5cda6b",
+        "TR · vless · 29992b"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "TR · vless · 92a1de",
+        "TR · vless · d86a3e",
+        "TR · vless · 2a2d88",
+        "TR · vless · 9f2c27",
+        "TR · vless · 9e2235",
+        "TR · vless · 2f8317",
+        "TR · vless · 2e4efe",
+        "TR · vless · 5fcc1d",
+        "TR · vless · e8ceee",
+        "TR · vless · 2cd2c9",
+        "TR · vless · 9793c8",
+        "TR · vless · 5cda6b",
+        "TR · vless · 29992b"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 92a1de",
+      "server": "153.56.231.249",
+      "server_port": 443,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "transport": {
+        "type": "grpc",
+        "service_name": "9de69a52a650"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "b1fca7g.pl11.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ",
+          "short_id": "761e084bfa7e0c78"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · d86a3e",
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 2a2d88",
+      "server": "6d0d3ct.se5.h1clayd.shop",
+      "server_port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 9f2c27",
+      "server": "f1a8d9g.se5.hopnode.icu",
+      "server_port": 443,
+      "uuid": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+      "transport": {
+        "type": "grpc",
+        "service_name": "5cf02f416c89"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "f1a8d9g.se5.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg",
+          "short_id": "4a77484861415543"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 9e2235",
+      "server": "62.60.233.117",
+      "server_port": 443,
+      "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mctr.67resserv67.info",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM",
+          "short_id": "7a783e55a35f6335"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 2f8317",
+      "server": "153.56.229.218",
+      "server_port": 443,
+      "uuid": "ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b",
+      "tls": {
+        "enabled": true,
+        "server_name": "71b840t.de7.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE",
+          "short_id": "e572b6579ea525d4"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 2e4efe",
+      "server": "31.56.18.99",
+      "server_port": 443,
+      "uuid": "0ef68b29-266e-4e0a-b935-eaa02975a439",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.cloudconsole.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8",
+          "short_id": "d16188300cd57a53"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 5fcc1d",
+      "server": "185.98.62.252",
+      "server_port": 443,
+      "uuid": "c78d5a04-19c5-437d-86c5-9492479b378c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "alfabank.blog",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kwqG4Ibf2XQShhNa2MBCW0mNz4dQlHT2NQe2iRnReg4",
+          "short_id": "aa7c41f97df1"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · e8ceee",
+      "server": "93.114.98.105",
+      "server_port": 443,
+      "uuid": "17068ac5-6748-406b-989e-106856b87f72",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.worldoftanks.eu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 2cd2c9",
+      "server": "31.59.216.196",
+      "server_port": 2053,
+      "uuid": "2435d2f2-151a-4b2b-8de3-1d40405210a6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.nvidia.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU",
+          "short_id": "58c5b3ee013bdc8f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 9793c8",
+      "server": "185.98.62.248",
+      "server_port": 50229,
+      "uuid": "c78d5a04-19c5-437d-86c5-9492479b378c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "185.98.62.248",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "La9gZiAErtkfbOsDHe_M-Drwf6rlLUBZlFdI8ZtdSFE",
+          "short_id": "b38b957cb038385f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 5cda6b",
+      "server": "brooded-plod.sports-streams.org",
+      "server_port": 443,
+      "uuid": "0d395568-76c1-4264-aa88-4b9d0bfacc25",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "game.worldoftanks.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "TR · vless · 29992b",
+      "server": "153.56.231.73",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "transport": {
+        "type": "grpc",
+        "service_name": "204adda7e3da"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "717252g.nl8.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
+          "short_id": "d3bd772514c87d28"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

@@ -1,0 +1,153 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: AU · vless · 58ae3d
+  server: 51.161.204.242
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3c778768-d511-4221-8be3-3eba45640e9e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24
+    short-id: d432fe14bbdc17f6
+- name: AU · vless · ab57ee
+  server: 45.15.186.177
+  port: 23545
+  udp: true
+  type: vless
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+- name: AU · vless · 88f809
+  server: 46.250.240.80
+  port: 2053
+  udp: true
+  type: vless
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+- name: AU · vless · b4a09c
+  server: 82.117.225.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+- name: AU · vmess · daff12
+  server: 21.72img.xyz
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 81d93f62-15a2-4994-adb9-0b5d906aac7e
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 21.72img.xyz
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 21.72img.xyz
+- name: AU · vless · dbbeec
+  server: 27.123.224.194
+  port: 8080
+  udp: true
+  type: vless
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+  tls: true
+  servername: cdn.shopify.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE
+    short-id: e4
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: AU · vless · 5f5889
+  server: 45.15.186.145
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2694d829-e345-4e3a-9a46-1d38f894a1f7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yeso8s6g6ozz.img-assets.world
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: jFqwGpIrZSPqlvF4XglDWhsuHxljBLeiaMtESLsZsVk
+    short-id: ''
+- name: AU · vless · fac79e
+  server: 202.166.187.132
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8be20011-59b1-4118-91ed-83e8e6b662cd
+  tls: true
+  servername: f.yoptybla.ru
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: f.yoptybla.ru
+- name: AU · vless · 7b8334
+  server: e89a95t.es4.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  servername: e89a95t.es4.nodegate.club
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - AU · vless · 58ae3d
+  - AU · vless · ab57ee
+  - AU · vless · 88f809
+  - AU · vless · b4a09c
+  - AU · vmess · daff12
+  - AU · vless · dbbeec
+  - AU · vless · 5f5889
+  - AU · vless · fac79e
+  - AU · vless · 7b8334
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - AU · vless · 58ae3d
+  - AU · vless · ab57ee
+  - AU · vless · 88f809
+  - AU · vless · b4a09c
+  - AU · vmess · daff12
+  - AU · vless · dbbeec
+  - AU · vless · 5f5889
+  - AU · vless · fac79e
+  - AU · vless · 7b8334
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

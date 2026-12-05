@@ -1,0 +1,133 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: AE · hysteria2 · 2d91c2
+  server: 31.56.187.52
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: ex.physics.rest
+  alpn:
+  - h3
+- name: AE · vless · 943756
+  server: 95.174.68.188
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
+- name: AE · vless · a1395c
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: AE · vless · 133e18
+  server: 153.75.93.13
+  port: 2403
+  udp: true
+  type: vless
+  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: r2kv.mediastok.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
+    short-id: 85a933120af08de3
+- name: AE · vless · 3e0b5b
+  server: 217.60.56.76
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: maps.larchstatic.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI
+    short-id: 3fe053968bc3e763
+- name: AE · vless · eca983
+  server: 217.60.57.76
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: glyphs.larchstatic.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+- name: AE · vless · 786d8c
+  server: de.srv.hiddenmedia.pw
+  port: 443
+  udp: true
+  type: vless
+  uuid: 74137c20-a533-45e6-b1a4-1bcd0f7c58ab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de.srv.hiddenmedia.pw
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
+    short-id: e496f788cd4b7402
+- name: AE · vless · 5a8be3
+  server: 217.60.57.77
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: glyphs.larchstatic.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - AE · hysteria2 · 2d91c2
+  - AE · vless · 943756
+  - AE · vless · a1395c
+  - AE · vless · 133e18
+  - AE · vless · 3e0b5b
+  - AE · vless · eca983
+  - AE · vless · 786d8c
+  - AE · vless · 5a8be3
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - AE · hysteria2 · 2d91c2
+  - AE · vless · 943756
+  - AE · vless · a1395c
+  - AE · vless · 133e18
+  - AE · vless · 3e0b5b
+  - AE · vless · eca983
+  - AE · vless · 786d8c
+  - AE · vless · 5a8be3
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

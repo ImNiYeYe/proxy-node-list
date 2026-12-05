@@ -1,0 +1,103 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: CN · vless · 4ff13d
+  server: se1.jp.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.hhgaa.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+- name: CN · http · 6e4b1c
+  server: 58.254.153.146
+  port: 17981
+  type: http
+- name: CN · ss · fc4a8c
+  server: 14.29.124.168
+  port: 25251
+  udp: true
+  type: ss
+  cipher: aes-128-cfb
+  password: QazEdcTgb159@$*
+- name: CN · vmess · c2cec2
+  server: 157.148.7.55
+  port: 50011
+  udp: true
+  type: vmess
+  uuid: 1b30f413-2865-4d40-9146-4207778718cd
+  alterId: 0
+  cipher: auto
+- name: CN · vmess · 9501c9
+  server: 183.238.202.173
+  port: 51193
+  udp: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  alterId: 64
+  cipher: auto
+- name: CN · trojan · 10df60
+  server: 120.226.39.25
+  port: 19225
+  udp: true
+  type: trojan
+  password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
+- name: CN · ss · ec3278
+  server: 14.29.124.168
+  port: 25294
+  udp: true
+  type: ss
+  cipher: aes-128-cfb
+  password: QazEdcTgb159@$*
+- name: CN · vless · af9646
+  server: 106.52.219.230
+  port: 20000
+  udp: true
+  type: vless
+  uuid: d1c0feb6-2823-40cd-a86c-e3ed55e73ff2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - CN · vless · 4ff13d
+  - CN · http · 6e4b1c
+  - CN · ss · fc4a8c
+  - CN · vmess · c2cec2
+  - CN · vmess · 9501c9
+  - CN · trojan · 10df60
+  - CN · ss · ec3278
+  - CN · vless · af9646
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - CN · vless · 4ff13d
+  - CN · http · 6e4b1c
+  - CN · ss · fc4a8c
+  - CN · vmess · c2cec2
+  - CN · vmess · 9501c9
+  - CN · trojan · 10df60
+  - CN · ss · ec3278
+  - CN · vless · af9646
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,54 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: SI · vless · 464b77
+  server: xray-c02-3pkt1e.cranl.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+  tls: true
+  servername: xray-c02-3pkt1e.cranl.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-c02-3pkt1e.cranl.net
+- name: SI · vless · aa0395
+  server: xray-bzvhnc.cranl.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  tls: true
+  servername: xray-bzvhnc.cranl.net
+  network: ws
+  ws-opts:
+    path: /vlessfp=chrome
+    headers:
+      Host: xray-bzvhnc.cranl.net
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - SI · vless · 464b77
+  - SI · vless · aa0395
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - SI · vless · 464b77
+  - SI · vless · aa0395
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,98 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: LV · vless · 965ec0
+  server: 195.123.213.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
+    short-id: 5c256336e3b673fa
+- name: LV · vless · 637ccc
+  server: 150.241.75.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: latvia-1.shared-download.vip
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+- name: LV · vless · cd396a
+  server: latvia-1.shared-download.vip
+  port: 443
+  udp: true
+  type: vless
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: latvia-1.shared-download.vip
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+- name: LV · vless · 8e2e74
+  server: fi2.huananconn.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 67433f7c-47ae-4cec-a498-346974d3fc12
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi2.huananconn.xyz
+  client-fingerprint: qq
+  reality-opts:
+    public-key: O6EHS3Et8tzFn2Ci2XqOuF9abCLmAgScaVX59UfwZGg
+    short-id: 1ca3a17b8729
+- name: LV · vless · bc407c
+  server: 186.243.168.214
+  port: 443
+  udp: true
+  type: vless
+  uuid: 67433f7c-47ae-4cec-a498-346974d3fc12
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ch1.huananconn.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: V8B7mK7AvyfNBrgjypfrzbTQ2JuR08_yhPrcAHuLfjI
+    short-id: f4d4728be18a
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - LV · vless · 965ec0
+  - LV · vless · 637ccc
+  - LV · vless · cd396a
+  - LV · vless · 8e2e74
+  - LV · vless · bc407c
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - LV · vless · 965ec0
+  - LV · vless · 637ccc
+  - LV · vless · cd396a
+  - LV · vless · 8e2e74
+  - LV · vless · bc407c
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

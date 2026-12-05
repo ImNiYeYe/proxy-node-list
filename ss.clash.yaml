@@ -1,0 +1,1373 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: US · ss · f10ccc
+  server: 173.244.56.6
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: US · ss · a14497
+  server: 173.244.56.9
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: US · ss · 50ffd4
+  server: 169.197.142.68
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR · ss · 3fadca
+  server: 95.215.201.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 9295fa
+  server: 108.181.9.202
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+- name: US · ss · df21b3
+  server: 38.143.66.146
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 06c54a
+  server: 108.181.88.2
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+- name: ES · ss · db144d
+  server: 185.215.132.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 6f9789
+  server: 172.111.36.123
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 0bb167
+  server: 38.121.43.231
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · fda266
+  server: 167.88.63.39
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 875913
+  server: 38.121.43.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · c5ec38
+  server: 167.88.63.99
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 277625
+  server: 38.22.17.219
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · e548d7
+  server: 38.22.17.139
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 5dfc12
+  server: 38.22.17.214
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · a905bb
+  server: 38.22.17.129
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · f51cbe
+  server: 38.121.43.225
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CZ · ss · 905d0a
+  server: 45.86.51.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ZA · ss · 5b6928
+  server: 185.230.230.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 12ef60
+  server: 216.106.178.169
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · b7a2af
+  server: 67.220.73.247
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+- name: US · ss · fcc0a5
+  server: 38.107.226.140
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 245e26
+  server: 172.111.38.72
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ES · ss · 48e882
+  server: 185.215.132.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 3ddfb0
+  server: 108.181.133.138
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+- name: US · ss · 9efc51
+  server: 169.197.140.247
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 8ec23e
+  server: 38.64.138.135
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CZ · ss · b1e498
+  server: 193.151.160.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CZ · ss · defee7
+  server: 193.151.163.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · a59471
+  server: 138.197.89.234
+  port: 28960
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: US · ss · 970a47
+  server: 162.251.62.31
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · bd65eb
+  server: 38.99.82.34
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+- name: US · ss · 9163b4
+  server: 38.91.107.188
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 271714
+  server: 149.40.57.134
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 6bcb58
+  server: 149.40.57.138
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · e997ff
+  server: 135.148.42.13
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: US · ss · 9a6f64
+  server: 149.40.57.135
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 5e6f46
+  server: 198.98.53.130
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: US · ss · b4f123
+  server: 40.160.86.43
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: US · ss · becba0
+  server: 15.204.247.244
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: US · ss · d301eb
+  server: 149.40.57.133
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 4f36db
+  server: 38.91.100.39
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 0a11cb
+  server: 200.102.179.179
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: US · ss · 5169c5
+  server: 38.91.107.57
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CZ · ss · 0aa0a2
+  server: 193.151.160.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA · ss · 2818e7
+  server: 54.39.96.233
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: gpw3chbi1bquce0s
+- name: CA · ss · 1a60b1
+  server: 192.99.151.230
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: US · ss · 588a75
+  server: 66.163.125.120
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 148df8
+  server: 84.20.27.183
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA · ss · eb89c6
+  server: 134.195.198.163
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+- name: JP · ss · 915ff2
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: l687GgWVkR2hOKCmp799zA
+- name: JP · ss · 311c5d
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · f0fbd2
+  server: 8.216.8.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 1a4177
+  server: 8.216.8.84
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 21a5a4
+  server: jpa.123069.xyz
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: JP · ss · df6d8d
+  server: 8.209.253.213
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · c3fd02
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: r711ALsXTIQgmPTvUCqVkw
+- name: JP · ss · 8dc444
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JGDTowVz1zQjcA3II5u6mA
+- name: JP · ss · ba7821
+  server: 8.216.17.189
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 6533e0
+  server: 8.216.3.83
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · d14554
+  server: 47.91.18.202
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 674183
+  server: 8.216.8.185
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · b39464
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: JP · ss · ba9a93
+  server: 8.216.9.41
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: US · ss · d64b97
+  server: 198.46.171.187
+  port: 23331
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: A6034C4106C14A54EBB79A3F9B843297
+- name: GB · ss · f714fa
+  server: 38.114.120.221
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · ss · 6745a8
+  server: 185.176.206.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · cebf66
+  server: 108.181.122.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+- name: GB · ss · 11d042
+  server: 66.163.117.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: GB · ss · fb60c4
+  server: 198.244.202.215
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR · ss · 4a7fd7
+  server: 38.109.228.110
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR · ss · f1fa2f
+  server: leviko-fr5455.shopingggg.ir
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+- name: FR · ss · 0283c9
+  server: 167.17.64.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR · ss · 7d98d1
+  server: 172.99.189.142
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 8d1104
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR · ss · cefb78
+  server: 167.17.64.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: GB · ss · 604036
+  server: 185.176.204.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR · ss · a08e1e
+  server: 23.162.152.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE · ss · 32be3d
+  server: 193.108.116.98
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 319713
+  server: 151.241.19.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · d1afb7
+  server: 82.38.31.162
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: GB · ss · cf5cf5
+  server: 142.202.51.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 318187
+  server: 82.38.31.61
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: FR · ss · 36393f
+  server: 23.162.152.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+- name: NL · ss · cfa217
+  server: 82.38.31.48
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: DE · ss · 3e1408
+  server: 47.245.174.67
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE · ss · 4be716
+  server: 47.91.77.165
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: NL · ss · 0a7392
+  server: 82.38.31.39
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: FR · ss · 6bbf9d
+  server: 79.137.99.183
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE · ss · d555c6
+  server: 185.226.172.8
+  port: 8008
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+- name: NL · ss · b5b20f
+  server: 82.38.31.202
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: DE · ss · bd9766
+  server: 8.209.73.203
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: US · ss · 27d54b
+  server: 216.172.144.199
+  port: 40643
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+- name: NL · ss · 4605d0
+  server: 193.29.139.235
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 983260
+  server: 193.29.139.168
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: NL · ss · 0abcdf
+  server: 82.38.31.219
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: GB · ss · 324d87
+  server: 141.98.101.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: NL · ss · ef9b74
+  server: 82.38.31.213
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 0710a8
+  server: 82.38.31.195
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · b740ef
+  server: 82.38.31.35
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · e4b696
+  server: 82.38.31.46
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 112ff6
+  server: 82.38.31.62
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 8040b1
+  server: 82.38.31.200
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 43746b
+  server: 82.38.31.220
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: US · ss · cb5577
+  server: 23.150.152.38
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · b20e84
+  server: 82.38.31.165
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 1d9f6f
+  server: 82.38.31.191
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: DE · ss · c30e1f
+  server: 8.220.81.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: NL · ss · 8e6a70
+  server: 82.38.31.214
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 1e15ed
+  server: 82.38.31.194
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 688477
+  server: 193.29.139.147
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 80cd08
+  server: 82.38.31.179
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 3088be
+  server: 82.38.31.201
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: DE · ss · 66e9be
+  server: 47.245.173.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: NL · ss · 8527ba
+  server: 82.38.31.210
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 47f1e8
+  server: 82.38.31.182
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: DE · ss · ff16b9
+  server: 8.211.50.195
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: CH · ss · 7aa692
+  server: 208.69.78.133
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: DE · ss · 06a396
+  server: 107.151.141.238
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+- name: US · ss · ef7509
+  server: 202.50.253.72
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 0d8048
+  server: 202.50.253.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH · ss · acb3c7
+  server: 186.190.215.251
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH · ss · 62e615
+  server: 23.166.88.127
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH · ss · 459029
+  server: 23.166.88.189
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 8d1275
+  server: 82.38.31.212
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: US · ss · ac7552
+  server: 202.50.253.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 242833
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · e697d5
+  server: 202.50.253.63
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 44cf94
+  server: 82.38.31.192
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 9c893f
+  server: 82.38.31.183
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: US · ss · 2f578f
+  server: 202.50.253.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 920a59
+  server: 193.29.139.198
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: DE · ss · 6a056b
+  server: 8.209.117.187
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: US · ss · 7e64c0
+  server: 202.50.253.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · e16905
+  server: 82.38.31.184
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: US · ss · 02cc39
+  server: 202.50.253.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · 2f5869
+  server: 89.127.4.161
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+- name: US · ss · 821bfa
+  server: 202.50.253.99
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH · ss · 988a60
+  server: leviko-ch5435.shopingggg.ir
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: NL · ss · 6604b3
+  server: 82.38.31.157
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: DE · ss · dbb2f0
+  server: 47.91.74.232
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: NL · ss · 87e24b
+  server: 82.38.31.185
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: CH · ss · 13ebf4
+  server: 79.127.184.75
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US · ss · a4a178
+  server: 202.50.253.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 737f3a
+  server: 82.38.31.187
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 75ccdd
+  server: 82.38.31.49
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: SE · ss · 1af39d
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH · ss · b775ed
+  server: leviko-ch3741.shopingggg.ir
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 54775b
+  server: 82.38.31.193
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - US · ss · f10ccc
+  - US · ss · a14497
+  - US · ss · 50ffd4
+  - FR · ss · 3fadca
+  - US · ss · 9295fa
+  - US · ss · df21b3
+  - US · ss · 06c54a
+  - ES · ss · db144d
+  - US · ss · 6f9789
+  - US · ss · 0bb167
+  - US · ss · fda266
+  - US · ss · 875913
+  - US · ss · c5ec38
+  - US · ss · 277625
+  - US · ss · e548d7
+  - US · ss · 5dfc12
+  - US · ss · a905bb
+  - US · ss · f51cbe
+  - CZ · ss · 905d0a
+  - ZA · ss · 5b6928
+  - US · ss · 12ef60
+  - US · ss · b7a2af
+  - US · ss · fcc0a5
+  - US · ss · 245e26
+  - ES · ss · 48e882
+  - US · ss · 3ddfb0
+  - US · ss · 9efc51
+  - US · ss · 8ec23e
+  - CZ · ss · b1e498
+  - CZ · ss · defee7
+  - US · ss · a59471
+  - US · ss · 970a47
+  - US · ss · bd65eb
+  - US · ss · 9163b4
+  - US · ss · 271714
+  - US · ss · 6bcb58
+  - US · ss · e997ff
+  - US · ss · 9a6f64
+  - US · ss · 5e6f46
+  - US · ss · b4f123
+  - US · ss · becba0
+  - US · ss · d301eb
+  - US · ss · 4f36db
+  - US · ss · 0a11cb
+  - US · ss · 5169c5
+  - CZ · ss · 0aa0a2
+  - CA · ss · 2818e7
+  - CA · ss · 1a60b1
+  - US · ss · 588a75
+  - US · ss · 148df8
+  - CA · ss · eb89c6
+  - JP · ss · 915ff2
+  - JP · ss · 311c5d
+  - JP · ss · f0fbd2
+  - JP · ss · 1a4177
+  - JP · ss · 21a5a4
+  - JP · ss · df6d8d
+  - JP · ss · c3fd02
+  - JP · ss · 8dc444
+  - JP · ss · ba7821
+  - JP · ss · 6533e0
+  - JP · ss · d14554
+  - JP · ss · 674183
+  - JP · ss · b39464
+  - JP · ss · ba9a93
+  - US · ss · d64b97
+  - GB · ss · f714fa
+  - GB · ss · 6745a8
+  - NL · ss · cebf66
+  - GB · ss · 11d042
+  - GB · ss · fb60c4
+  - FR · ss · 4a7fd7
+  - FR · ss · f1fa2f
+  - FR · ss · 0283c9
+  - FR · ss · 7d98d1
+  - NL · ss · 8d1104
+  - FR · ss · cefb78
+  - GB · ss · 604036
+  - FR · ss · a08e1e
+  - DE · ss · 32be3d
+  - NL · ss · 319713
+  - NL · ss · d1afb7
+  - GB · ss · cf5cf5
+  - NL · ss · 318187
+  - FR · ss · 36393f
+  - NL · ss · cfa217
+  - DE · ss · 3e1408
+  - DE · ss · 4be716
+  - NL · ss · 0a7392
+  - FR · ss · 6bbf9d
+  - DE · ss · d555c6
+  - NL · ss · b5b20f
+  - DE · ss · bd9766
+  - US · ss · 27d54b
+  - NL · ss · 4605d0
+  - NL · ss · 983260
+  - NL · ss · 0abcdf
+  - GB · ss · 324d87
+  - NL · ss · ef9b74
+  - NL · ss · 0710a8
+  - NL · ss · b740ef
+  - NL · ss · e4b696
+  - NL · ss · 112ff6
+  - NL · ss · 8040b1
+  - NL · ss · 43746b
+  - US · ss · cb5577
+  - NL · ss · b20e84
+  - NL · ss · 1d9f6f
+  - DE · ss · c30e1f
+  - NL · ss · 8e6a70
+  - NL · ss · 1e15ed
+  - NL · ss · 688477
+  - NL · ss · 80cd08
+  - NL · ss · 3088be
+  - DE · ss · 66e9be
+  - NL · ss · 8527ba
+  - NL · ss · 47f1e8
+  - DE · ss · ff16b9
+  - CH · ss · 7aa692
+  - DE · ss · 06a396
+  - US · ss · ef7509
+  - US · ss · 0d8048
+  - CH · ss · acb3c7
+  - CH · ss · 62e615
+  - CH · ss · 459029
+  - NL · ss · 8d1275
+  - US · ss · ac7552
+  - US · ss · 242833
+  - US · ss · e697d5
+  - NL · ss · 44cf94
+  - NL · ss · 9c893f
+  - US · ss · 2f578f
+  - NL · ss · 920a59
+  - DE · ss · 6a056b
+  - US · ss · 7e64c0
+  - NL · ss · e16905
+  - US · ss · 02cc39
+  - US · ss · 2f5869
+  - US · ss · 821bfa
+  - CH · ss · 988a60
+  - NL · ss · 6604b3
+  - DE · ss · dbb2f0
+  - NL · ss · 87e24b
+  - CH · ss · 13ebf4
+  - US · ss · a4a178
+  - NL · ss · 737f3a
+  - NL · ss · 75ccdd
+  - SE · ss · 1af39d
+  - CH · ss · b775ed
+  - NL · ss · 54775b
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - US · ss · f10ccc
+  - US · ss · a14497
+  - US · ss · 50ffd4
+  - FR · ss · 3fadca
+  - US · ss · 9295fa
+  - US · ss · df21b3
+  - US · ss · 06c54a
+  - ES · ss · db144d
+  - US · ss · 6f9789
+  - US · ss · 0bb167
+  - US · ss · fda266
+  - US · ss · 875913
+  - US · ss · c5ec38
+  - US · ss · 277625
+  - US · ss · e548d7
+  - US · ss · 5dfc12
+  - US · ss · a905bb
+  - US · ss · f51cbe
+  - CZ · ss · 905d0a
+  - ZA · ss · 5b6928
+  - US · ss · 12ef60
+  - US · ss · b7a2af
+  - US · ss · fcc0a5
+  - US · ss · 245e26
+  - ES · ss · 48e882
+  - US · ss · 3ddfb0
+  - US · ss · 9efc51
+  - US · ss · 8ec23e
+  - CZ · ss · b1e498
+  - CZ · ss · defee7
+  - US · ss · a59471
+  - US · ss · 970a47
+  - US · ss · bd65eb
+  - US · ss · 9163b4
+  - US · ss · 271714
+  - US · ss · 6bcb58
+  - US · ss · e997ff
+  - US · ss · 9a6f64
+  - US · ss · 5e6f46
+  - US · ss · b4f123
+  - US · ss · becba0
+  - US · ss · d301eb
+  - US · ss · 4f36db
+  - US · ss · 0a11cb
+  - US · ss · 5169c5
+  - CZ · ss · 0aa0a2
+  - CA · ss · 2818e7
+  - CA · ss · 1a60b1
+  - US · ss · 588a75
+  - US · ss · 148df8
+  - CA · ss · eb89c6
+  - JP · ss · 915ff2
+  - JP · ss · 311c5d
+  - JP · ss · f0fbd2
+  - JP · ss · 1a4177
+  - JP · ss · 21a5a4
+  - JP · ss · df6d8d
+  - JP · ss · c3fd02
+  - JP · ss · 8dc444
+  - JP · ss · ba7821
+  - JP · ss · 6533e0
+  - JP · ss · d14554
+  - JP · ss · 674183
+  - JP · ss · b39464
+  - JP · ss · ba9a93
+  - US · ss · d64b97
+  - GB · ss · f714fa
+  - GB · ss · 6745a8
+  - NL · ss · cebf66
+  - GB · ss · 11d042
+  - GB · ss · fb60c4
+  - FR · ss · 4a7fd7
+  - FR · ss · f1fa2f
+  - FR · ss · 0283c9
+  - FR · ss · 7d98d1
+  - NL · ss · 8d1104
+  - FR · ss · cefb78
+  - GB · ss · 604036
+  - FR · ss · a08e1e
+  - DE · ss · 32be3d
+  - NL · ss · 319713
+  - NL · ss · d1afb7
+  - GB · ss · cf5cf5
+  - NL · ss · 318187
+  - FR · ss · 36393f
+  - NL · ss · cfa217
+  - DE · ss · 3e1408
+  - DE · ss · 4be716
+  - NL · ss · 0a7392
+  - FR · ss · 6bbf9d
+  - DE · ss · d555c6
+  - NL · ss · b5b20f
+  - DE · ss · bd9766
+  - US · ss · 27d54b
+  - NL · ss · 4605d0
+  - NL · ss · 983260
+  - NL · ss · 0abcdf
+  - GB · ss · 324d87
+  - NL · ss · ef9b74
+  - NL · ss · 0710a8
+  - NL · ss · b740ef
+  - NL · ss · e4b696
+  - NL · ss · 112ff6
+  - NL · ss · 8040b1
+  - NL · ss · 43746b
+  - US · ss · cb5577
+  - NL · ss · b20e84
+  - NL · ss · 1d9f6f
+  - DE · ss · c30e1f
+  - NL · ss · 8e6a70
+  - NL · ss · 1e15ed
+  - NL · ss · 688477
+  - NL · ss · 80cd08
+  - NL · ss · 3088be
+  - DE · ss · 66e9be
+  - NL · ss · 8527ba
+  - NL · ss · 47f1e8
+  - DE · ss · ff16b9
+  - CH · ss · 7aa692
+  - DE · ss · 06a396
+  - US · ss · ef7509
+  - US · ss · 0d8048
+  - CH · ss · acb3c7
+  - CH · ss · 62e615
+  - CH · ss · 459029
+  - NL · ss · 8d1275
+  - US · ss · ac7552
+  - US · ss · 242833
+  - US · ss · e697d5
+  - NL · ss · 44cf94
+  - NL · ss · 9c893f
+  - US · ss · 2f578f
+  - NL · ss · 920a59
+  - DE · ss · 6a056b
+  - US · ss · 7e64c0
+  - NL · ss · e16905
+  - US · ss · 02cc39
+  - US · ss · 2f5869
+  - US · ss · 821bfa
+  - CH · ss · 988a60
+  - NL · ss · 6604b3
+  - DE · ss · dbb2f0
+  - NL · ss · 87e24b
+  - CH · ss · 13ebf4
+  - US · ss · a4a178
+  - NL · ss · 737f3a
+  - NL · ss · 75ccdd
+  - SE · ss · 1af39d
+  - CH · ss · b775ed
+  - NL · ss · 54775b
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy
