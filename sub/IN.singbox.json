@@ -1,0 +1,77 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "IN · vless · c1723b",
+        "IN · ss · fd4013"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "IN · vless · c1723b",
+        "IN · ss · fd4013"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "IN · vless · c1723b",
+      "server": "at-108-nsl7.new-wave-split.site",
+      "server_port": 443,
+      "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "at-108-nsl7.new-wave-split.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fVa30KkL-Q-B7C0WHvGh30NTLaUCUM_0a2QOd9p6BHo",
+          "short_id": "4cffb186a2c09392"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IN · ss · fd4013",
+      "server": "172.105.39.124",
+      "server_port": 7002,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

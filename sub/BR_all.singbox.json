@@ -1,0 +1,167 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "BR · vless · fda5dc",
+        "BR · vless · fdbe2f",
+        "BR · vmess · 1562bd",
+        "BR · vless · 6e9ddf",
+        "BR · vless · a55235",
+        "BR · vmess · 053014"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "BR · vless · fda5dc",
+        "BR · vless · fdbe2f",
+        "BR · vmess · 1562bd",
+        "BR · vless · 6e9ddf",
+        "BR · vless · a55235",
+        "BR · vmess · 053014"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · fda5dc",
+      "server": "201.58.190.223",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson7.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE",
+          "short_id": "2e3656d5425ca623"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · fdbe2f",
+      "server": "lesson7.schoolpizorbz.xyz",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson7.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE",
+          "short_id": "2e3656d5425ca623"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "BR · vmess · 1562bd",
+      "server": "103.88.232.55",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · 6e9ddf",
+      "server": "201.24.125.191",
+      "server_port": 25570,
+      "uuid": "740b9c33-3f1a-4269-bd09-a9fa7e4a80c1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kookas.fi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+          "short_id": "43dcff53849b81e6"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · a55235",
+      "server": "177.3.209.36",
+      "server_port": 443,
+      "uuid": "31bb50c4-06cf-43f0-a599-71cc3e76dc10",
+      "transport": {
+        "type": "ws",
+        "path": "/ws-direct-se3",
+        "headers": {
+          "Host": "se3.mmgse.dynv6.net"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "se3.mmgse.dynv6.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "BR · vmess · 053014",
+      "server": "103.14.27.207",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "103.14.27.207"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

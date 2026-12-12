@@ -1,0 +1,38 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: BZ · vless · 36ad70
+  server: 45.135.235.255
+  port: 443
+  udp: true
+  type: vless
+  uuid: 93cc7931-1c48-4377-a341-6f28e7e58d64
+  tls: true
+  servername: worker3.coxiy35895.workers.dev
+  network: ws
+  ws-opts:
+    path: /NxEvrDKOG7eWhZ20
+    headers:
+      Host: worker3.coxiy35895.workers.dev
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - BZ · vless · 36ad70
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - BZ · vless · 36ad70
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

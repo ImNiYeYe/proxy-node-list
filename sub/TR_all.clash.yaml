@@ -1,0 +1,129 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: TR · vless · adc6da
+  server: 153.56.229.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: random
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+- name: TR · vmess · 3bdbf0
+  server: 155.103.70.195
+  port: 26779
+  udp: true
+  type: vmess
+  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  alterId: 0
+  cipher: auto
+- name: TR · ss · a0d717
+  server: 45.92.219.110
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+- name: TR · vless · 2e4efe
+  server: 31.56.18.99
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  flow: xtls-rprx-vision
+  tls: true
+  servername: play.cloudconsole.ru
+  client-fingerprint: safari
+  reality-opts:
+    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
+    short-id: d16188300cd57a53
+- name: TR · ss · be707b
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: TR · ss · b764d9
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+- name: TR · vless · d181d4
+  server: 153.56.228.241
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: TR · vless · a33936
+  server: 153.56.230.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: TR · ss · 07d72c
+  server: 194.87.41.84
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: MpM6Z3u1zVnFjl6h
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - TR · vless · adc6da
+  - TR · vmess · 3bdbf0
+  - TR · ss · a0d717
+  - TR · vless · 2e4efe
+  - TR · ss · be707b
+  - TR · ss · b764d9
+  - TR · vless · d181d4
+  - TR · vless · a33936
+  - TR · ss · 07d72c
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - TR · vless · adc6da
+  - TR · vmess · 3bdbf0
+  - TR · ss · a0d717
+  - TR · vless · 2e4efe
+  - TR · ss · be707b
+  - TR · ss · b764d9
+  - TR · vless · d181d4
+  - TR · vless · a33936
+  - TR · ss · 07d72c
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,120 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "IR · vless · 38d6cf",
+        "IR · vless · b720b2",
+        "IR · vless · a4966d"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "IR · vless · 38d6cf",
+        "IR · vless · b720b2",
+        "IR · vless · a4966d"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "IR · vless · 38d6cf",
+      "server": "31.59.169.173",
+      "server_port": 443,
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "31-59-169-173.sslip.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8",
+          "short_id": "f3893dce87b95694"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IR · vless · b720b2",
+      "server": "5.222.1.72",
+      "server_port": 443,
+      "uuid": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app66.killershop.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
+          "short_id": "1b2a3f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IR · vless · a4966d",
+      "server": "45.131.4.255",
+      "server_port": 2083,
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "site.check-looks.space"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "site.check-looks.space",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

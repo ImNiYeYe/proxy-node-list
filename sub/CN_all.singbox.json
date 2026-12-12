@@ -1,0 +1,62 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "CN · socks · 05834c",
+        "CN · socks · 705e51"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "CN · socks · 05834c",
+        "CN · socks · 705e51"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "socks",
+      "version": "5",
+      "tag": "CN · socks · 05834c",
+      "server": "180.125.38.184",
+      "server_port": 8989
+    },
+    {
+      "type": "socks",
+      "version": "5",
+      "tag": "CN · socks · 705e51",
+      "server": "113.249.111.67",
+      "server_port": 1080
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

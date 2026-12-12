@@ -1,0 +1,244 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "FI · vless · 93027f",
+        "FI · vless · 65d1f4",
+        "FI · vless · cf461f",
+        "FI · vless · a994df",
+        "FI · vless · 137569",
+        "FI · vless · 4e48c1",
+        "FI · ss · c3f81b",
+        "FI · vless · acabb3",
+        "FI · vless · 782015",
+        "FI · vless · c8f5d5"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "FI · vless · 93027f",
+        "FI · vless · 65d1f4",
+        "FI · vless · cf461f",
+        "FI · vless · a994df",
+        "FI · vless · 137569",
+        "FI · vless · 4e48c1",
+        "FI · ss · c3f81b",
+        "FI · vless · acabb3",
+        "FI · vless · 782015",
+        "FI · vless · c8f5d5"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 93027f",
+      "server": "193.233.199.233",
+      "server_port": 8443,
+      "uuid": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M",
+          "short_id": "5f72ca3cb6ccd3f7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 65d1f4",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · cf461f",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · a994df",
+      "server": "94.183.234.245",
+      "server_port": 443,
+      "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
+      "flow": "xtls-rprx-vision",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
+          "short_id": "7f1e29593aa94ad1"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 137569",
+      "server": "45.38.143.210",
+      "server_port": 30584,
+      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
+      "tls": {
+        "enabled": true,
+        "server_name": "m.vk.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
+          "short_id": "67ece882d65d0f1a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 4e48c1",
+      "server": "164.5.225.125",
+      "server_port": 443,
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+      "tls": {
+        "enabled": true,
+        "server_name": "55661dt.nl9.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+          "short_id": "e1fe01eaac657173"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FI · ss · c3f81b",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · acabb3",
+      "server": "fin5.starmy.store",
+      "server_port": 443,
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fin5.starmy.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg",
+          "short_id": "4ea7e74904da4c0f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · 782015",
+      "server": "ultrafi2.scalenot.com",
+      "server_port": 443,
+      "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ultrafi2.scalenot.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
+          "short_id": "48900d5e744ad448"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "FI · vless · c8f5d5",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

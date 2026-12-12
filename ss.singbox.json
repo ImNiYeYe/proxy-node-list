@@ -1,0 +1,1544 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "US · ss · 06c54a",
+        "US · ss · 6f9789",
+        "ES · ss · d2f716",
+        "ES · ss · db144d",
+        "US · ss · a905bb",
+        "US · ss · fda266",
+        "US · ss · 0bb167",
+        "FR · ss · 3fadca",
+        "US · ss · c5ec38",
+        "US · ss · 5dfc12",
+        "US · ss · f51cbe",
+        "US · ss · 277625",
+        "US · ss · 875913",
+        "US · ss · a14497",
+        "US · ss · e548d7",
+        "US · ss · f10ccc",
+        "ES · ss · 48e882",
+        "ZA · ss · 5b6928",
+        "CZ · ss · 905d0a",
+        "US · ss · fcc0a5",
+        "US · ss · b7a2af",
+        "US · ss · 9295fa",
+        "US · ss · cb5577",
+        "US · ss · 245e26",
+        "CZ · ss · 0aa0a2",
+        "US · ss · c42cac",
+        "US · ss · e997ff",
+        "US · ss · becba0",
+        "US · ss · 588a75",
+        "US · ss · 5169c5",
+        "CZ · ss · b1e498",
+        "US · ss · 4754ba",
+        "US · ss · 12ef60",
+        "US · ss · 4f36db",
+        "US · ss · b4f123",
+        "US · ss · d69b23",
+        "US · ss · 323ac0",
+        "US · ss · 3ddfb0",
+        "US · ss · a59471",
+        "US · ss · 5fc59c",
+        "CZ · ss · defee7",
+        "US · ss · 5e6f46",
+        "US · ss · 50ffd4",
+        "NL · ss · 4ffd9b",
+        "US · ss · 0a11cb",
+        "US · ss · df21b3",
+        "US · ss · 6bcb58",
+        "CA · ss · a7ac98",
+        "US · ss · d301eb",
+        "US · ss · 271714",
+        "US · ss · 2cf34b",
+        "US · ss · 9a6f64",
+        "CA · ss · eb89c6",
+        "CA · ss · 1a60b1",
+        "ES · ss · b0d615",
+        "GB · ss · fb60c4",
+        "NL · ss · 8d1104",
+        "NL · ss · 319713",
+        "GB · ss · 604036",
+        "GB · ss · d3a8bd",
+        "FR · ss · 6bbf9d",
+        "NL · ss · 688477",
+        "GB · ss · 271bab",
+        "GB · ss · 6745a8",
+        "JP · ss · 915ff2",
+        "DE · ss · c30853",
+        "JP · ss · 432f29",
+        "NL · ss · 3088be",
+        "NL · ss · cda3e9",
+        "NL · ss · 1c4650",
+        "JP · ss · c3fd02",
+        "JP · ss · 8dc444",
+        "NL · ss · 8d1275",
+        "JP · ss · 1a4177",
+        "JP · ss · 2d6f55",
+        "JP · ss · a7f03b",
+        "NL · ss · 0abcdf",
+        "NL · ss · 6604b3",
+        "NL · ss · 44cf94",
+        "JP · ss · df6d8d",
+        "NL · ss · b5b20f",
+        "NL · ss · 4605d0",
+        "JP · ss · 94a2ab",
+        "JP · ss · b39464",
+        "NL · ss · 9190bb",
+        "GB · ss · 11d042",
+        "IE · ss · f3ef03",
+        "NL · ss · f74ffa",
+        "JP · ss · 17590d",
+        "JP · ss · 167a09",
+        "NL · ss · 197354",
+        "JP · ss · 1261c8",
+        "JP · ss · bd6498",
+        "NL · ss · ef9b74",
+        "JP · ss · ba9a93",
+        "NL · ss · 75ccdd",
+        "JP · ss · 8518aa",
+        "NL · ss · 1e15ed",
+        "FR · ss · cefb78",
+        "JP · ss · 788534",
+        "NL · ss · 4543ba",
+        "NL · ss · c66ee0",
+        "FR · ss · d5b060",
+        "JP · ss · bd88ea",
+        "NL · ss · 1d9f6f",
+        "NL · ss · b740ef",
+        "NL · ss · 005456",
+        "NL · ss · 92b95f",
+        "NL · ss · cfa217",
+        "NL · ss · 9247f1",
+        "NL · ss · e47501",
+        "NL · ss · 318187",
+        "NL · ss · 9d62a6",
+        "NL · ss · 7f8c60",
+        "FR · ss · c5b06b",
+        "FR · ss · 7d98d1",
+        "NL · ss · 4496e1",
+        "FR · ss · 0283c9",
+        "NL · ss · 920a59",
+        "FR · ss · 8c48cf",
+        "FR · ss · a08e1e",
+        "NL · ss · 213e84",
+        "US · ss · ac7552",
+        "FR · ss · 4a7fd7",
+        "JP · ss · f0fbd2",
+        "CH · ss · 459029",
+        "NL · ss · 43746b",
+        "US · ss · 0d8048",
+        "FR · ss · f0d7ba",
+        "NL · ss · 910cdd",
+        "CH · ss · 7aa692",
+        "NL · ss · 7e1e24",
+        "NL · ss · cebf66",
+        "US · ss · ef7509",
+        "GB · ss · 70d1cb",
+        "NL · ss · 0710a8",
+        "NL · ss · 31cc6a",
+        "NL · ss · 80cd08",
+        "NL · ss · 983260",
+        "NL · ss · 0a7392",
+        "NL · ss · 253d32",
+        "US · ss · 242833",
+        "CH · ss · 6a56b9",
+        "NL · ss · b20e84",
+        "NL · ss · e4b696",
+        "NL · ss · 4548a3",
+        "NL · ss · 8e6a70",
+        "CH · ss · fcdeb1",
+        "US · ss · a4a178",
+        "US · ss · e697d5"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "US · ss · 06c54a",
+        "US · ss · 6f9789",
+        "ES · ss · d2f716",
+        "ES · ss · db144d",
+        "US · ss · a905bb",
+        "US · ss · fda266",
+        "US · ss · 0bb167",
+        "FR · ss · 3fadca",
+        "US · ss · c5ec38",
+        "US · ss · 5dfc12",
+        "US · ss · f51cbe",
+        "US · ss · 277625",
+        "US · ss · 875913",
+        "US · ss · a14497",
+        "US · ss · e548d7",
+        "US · ss · f10ccc",
+        "ES · ss · 48e882",
+        "ZA · ss · 5b6928",
+        "CZ · ss · 905d0a",
+        "US · ss · fcc0a5",
+        "US · ss · b7a2af",
+        "US · ss · 9295fa",
+        "US · ss · cb5577",
+        "US · ss · 245e26",
+        "CZ · ss · 0aa0a2",
+        "US · ss · c42cac",
+        "US · ss · e997ff",
+        "US · ss · becba0",
+        "US · ss · 588a75",
+        "US · ss · 5169c5",
+        "CZ · ss · b1e498",
+        "US · ss · 4754ba",
+        "US · ss · 12ef60",
+        "US · ss · 4f36db",
+        "US · ss · b4f123",
+        "US · ss · d69b23",
+        "US · ss · 323ac0",
+        "US · ss · 3ddfb0",
+        "US · ss · a59471",
+        "US · ss · 5fc59c",
+        "CZ · ss · defee7",
+        "US · ss · 5e6f46",
+        "US · ss · 50ffd4",
+        "NL · ss · 4ffd9b",
+        "US · ss · 0a11cb",
+        "US · ss · df21b3",
+        "US · ss · 6bcb58",
+        "CA · ss · a7ac98",
+        "US · ss · d301eb",
+        "US · ss · 271714",
+        "US · ss · 2cf34b",
+        "US · ss · 9a6f64",
+        "CA · ss · eb89c6",
+        "CA · ss · 1a60b1",
+        "ES · ss · b0d615",
+        "GB · ss · fb60c4",
+        "NL · ss · 8d1104",
+        "NL · ss · 319713",
+        "GB · ss · 604036",
+        "GB · ss · d3a8bd",
+        "FR · ss · 6bbf9d",
+        "NL · ss · 688477",
+        "GB · ss · 271bab",
+        "GB · ss · 6745a8",
+        "JP · ss · 915ff2",
+        "DE · ss · c30853",
+        "JP · ss · 432f29",
+        "NL · ss · 3088be",
+        "NL · ss · cda3e9",
+        "NL · ss · 1c4650",
+        "JP · ss · c3fd02",
+        "JP · ss · 8dc444",
+        "NL · ss · 8d1275",
+        "JP · ss · 1a4177",
+        "JP · ss · 2d6f55",
+        "JP · ss · a7f03b",
+        "NL · ss · 0abcdf",
+        "NL · ss · 6604b3",
+        "NL · ss · 44cf94",
+        "JP · ss · df6d8d",
+        "NL · ss · b5b20f",
+        "NL · ss · 4605d0",
+        "JP · ss · 94a2ab",
+        "JP · ss · b39464",
+        "NL · ss · 9190bb",
+        "GB · ss · 11d042",
+        "IE · ss · f3ef03",
+        "NL · ss · f74ffa",
+        "JP · ss · 17590d",
+        "JP · ss · 167a09",
+        "NL · ss · 197354",
+        "JP · ss · 1261c8",
+        "JP · ss · bd6498",
+        "NL · ss · ef9b74",
+        "JP · ss · ba9a93",
+        "NL · ss · 75ccdd",
+        "JP · ss · 8518aa",
+        "NL · ss · 1e15ed",
+        "FR · ss · cefb78",
+        "JP · ss · 788534",
+        "NL · ss · 4543ba",
+        "NL · ss · c66ee0",
+        "FR · ss · d5b060",
+        "JP · ss · bd88ea",
+        "NL · ss · 1d9f6f",
+        "NL · ss · b740ef",
+        "NL · ss · 005456",
+        "NL · ss · 92b95f",
+        "NL · ss · cfa217",
+        "NL · ss · 9247f1",
+        "NL · ss · e47501",
+        "NL · ss · 318187",
+        "NL · ss · 9d62a6",
+        "NL · ss · 7f8c60",
+        "FR · ss · c5b06b",
+        "FR · ss · 7d98d1",
+        "NL · ss · 4496e1",
+        "FR · ss · 0283c9",
+        "NL · ss · 920a59",
+        "FR · ss · 8c48cf",
+        "FR · ss · a08e1e",
+        "NL · ss · 213e84",
+        "US · ss · ac7552",
+        "FR · ss · 4a7fd7",
+        "JP · ss · f0fbd2",
+        "CH · ss · 459029",
+        "NL · ss · 43746b",
+        "US · ss · 0d8048",
+        "FR · ss · f0d7ba",
+        "NL · ss · 910cdd",
+        "CH · ss · 7aa692",
+        "NL · ss · 7e1e24",
+        "NL · ss · cebf66",
+        "US · ss · ef7509",
+        "GB · ss · 70d1cb",
+        "NL · ss · 0710a8",
+        "NL · ss · 31cc6a",
+        "NL · ss · 80cd08",
+        "NL · ss · 983260",
+        "NL · ss · 0a7392",
+        "NL · ss · 253d32",
+        "US · ss · 242833",
+        "CH · ss · 6a56b9",
+        "NL · ss · b20e84",
+        "NL · ss · e4b696",
+        "NL · ss · 4548a3",
+        "NL · ss · 8e6a70",
+        "CH · ss · fcdeb1",
+        "US · ss · a4a178",
+        "US · ss · e697d5"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 06c54a",
+      "server": "108.181.88.2",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "6yzcGxLalx0T"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 6f9789",
+      "server": "172.111.36.123",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ES · ss · d2f716",
+      "server": "leviko-us1843.shopingggg.ir",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ES · ss · db144d",
+      "server": "185.215.132.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · a905bb",
+      "server": "38.22.17.129",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · fda266",
+      "server": "167.88.63.39",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 0bb167",
+      "server": "38.121.43.231",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · 3fadca",
+      "server": "95.215.201.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · c5ec38",
+      "server": "167.88.63.99",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 5dfc12",
+      "server": "38.22.17.214",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · f51cbe",
+      "server": "38.121.43.225",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 277625",
+      "server": "38.22.17.219",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 875913",
+      "server": "38.121.43.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · a14497",
+      "server": "173.244.56.9",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · e548d7",
+      "server": "38.22.17.139",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · f10ccc",
+      "server": "173.244.56.6",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ES · ss · 48e882",
+      "server": "185.215.132.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ZA · ss · 5b6928",
+      "server": "185.230.230.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · 905d0a",
+      "server": "45.86.51.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · fcc0a5",
+      "server": "38.107.226.140",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · b7a2af",
+      "server": "67.220.73.247",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "DGjtV63aPW3E"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 9295fa",
+      "server": "108.181.9.202",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "G5p6ww4o67HB"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · cb5577",
+      "server": "23.150.152.38",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 245e26",
+      "server": "172.111.38.72",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · 0aa0a2",
+      "server": "193.151.160.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · c42cac",
+      "server": "38.91.107.19",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · e997ff",
+      "server": "135.148.42.13",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · becba0",
+      "server": "15.204.247.244",
+      "server_port": 443,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 588a75",
+      "server": "66.163.125.120",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 5169c5",
+      "server": "38.91.107.57",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · b1e498",
+      "server": "193.151.160.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 4754ba",
+      "server": "15.204.247.244",
+      "server_port": 4444,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 12ef60",
+      "server": "216.106.178.169",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 4f36db",
+      "server": "38.91.100.39",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · b4f123",
+      "server": "40.160.86.43",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · d69b23",
+      "server": "67.220.73.178",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 323ac0",
+      "server": "38.128.66.32",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 3ddfb0",
+      "server": "108.181.133.138",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "H12pAAJYL"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · a59471",
+      "server": "138.197.89.234",
+      "server_port": 28960,
+      "method": "chacha20-ietf-poly1305",
+      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 5fc59c",
+      "server": "137.184.89.151",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CZ · ss · defee7",
+      "server": "193.151.163.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 5e6f46",
+      "server": "198.98.53.130",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "eDfN7SODQceIOmIAbtJJtK"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 50ffd4",
+      "server": "169.197.142.68",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 4ffd9b",
+      "server": "199.127.152.69",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "sJFGoLR6iAbtC08B"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 0a11cb",
+      "server": "200.102.179.179",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · df21b3",
+      "server": "38.143.66.146",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 6bcb58",
+      "server": "149.40.57.138",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CA · ss · a7ac98",
+      "server": "51.222.136.236",
+      "server_port": 8882,
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · d301eb",
+      "server": "149.40.57.133",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 271714",
+      "server": "149.40.57.134",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 2cf34b",
+      "server": "15.204.246.107",
+      "server_port": 8888,
+      "method": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 9a6f64",
+      "server": "149.40.57.135",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CA · ss · eb89c6",
+      "server": "134.195.198.163",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PmCqK98WqhSC"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CA · ss · 1a60b1",
+      "server": "192.99.151.230",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ES · ss · b0d615",
+      "server": "194.87.23.13",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "F5nlhAUViBoxeX43"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · fb60c4",
+      "server": "198.244.202.215",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 8d1104",
+      "server": "151.241.19.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 319713",
+      "server": "151.241.19.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · 604036",
+      "server": "185.176.204.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · d3a8bd",
+      "server": "94.156.250.148",
+      "server_port": 7001,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · 6bbf9d",
+      "server": "79.137.99.183",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 688477",
+      "server": "193.29.139.147",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · 271bab",
+      "server": "141.98.101.182",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · 6745a8",
+      "server": "185.176.206.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 915ff2",
+      "server": "jp.sth-outline.giize.com",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "l687GgWVkR2hOKCmp799zA"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "DE · ss · c30853",
+      "server": "64.188.98.2",
+      "server_port": 8444,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 432f29",
+      "server": "jp-telegram-khp25-viber-09773510813.premiumx.giize.com",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "cac43476cb1542a4830250444128b863"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 3088be",
+      "server": "82.38.31.201",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · cda3e9",
+      "server": "82.38.31.216",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 1c4650",
+      "server": "193.29.139.132",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · c3fd02",
+      "server": "jp.sth-outline.giize.com",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "r711ALsXTIQgmPTvUCqVkw"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 8dc444",
+      "server": "jp.sth-outline.giize.com",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "JGDTowVz1zQjcA3II5u6mA"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 8d1275",
+      "server": "82.38.31.212",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 1a4177",
+      "server": "8.216.8.84",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 2d6f55",
+      "server": "8.216.7.10",
+      "server_port": 6666,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · a7f03b",
+      "server": "8.216.5.230",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 0abcdf",
+      "server": "82.38.31.219",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 6604b3",
+      "server": "82.38.31.157",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 44cf94",
+      "server": "82.38.31.192",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · df6d8d",
+      "server": "8.209.253.213",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · b5b20f",
+      "server": "82.38.31.202",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 4605d0",
+      "server": "193.29.139.235",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 94a2ab",
+      "server": "8.209.249.205",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · b39464",
+      "server": "168.138.205.100",
+      "server_port": 53758,
+      "method": "aes-128-gcm",
+      "password": "Bwlqh7GcFB"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 9190bb",
+      "server": "82.38.31.218",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · 11d042",
+      "server": "66.163.117.245",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "n87cM0Lv7Y3T"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · f3ef03",
+      "server": "54.194.198.81",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · f74ffa",
+      "server": "82.38.31.206",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 17590d",
+      "server": "172.237.13.73",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "l687GgWVkR2hOKCmp799zA"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 167a09",
+      "server": "8.216.9.190",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 197354",
+      "server": "82.38.31.204",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 1261c8",
+      "server": "47.74.27.11",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · bd6498",
+      "server": "8.216.19.169",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · ef9b74",
+      "server": "82.38.31.213",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · ba9a93",
+      "server": "8.216.9.41",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 75ccdd",
+      "server": "82.38.31.49",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 8518aa",
+      "server": "8.216.8.0",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 1e15ed",
+      "server": "82.38.31.194",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · cefb78",
+      "server": "167.17.64.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 788534",
+      "server": "8.216.9.151",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 4543ba",
+      "server": "82.38.31.215",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · c66ee0",
+      "server": "108.181.124.226",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "6daLqV3AjUb3"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · d5b060",
+      "server": "15.236.226.83",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · bd88ea",
+      "server": "8.216.9.154",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 1d9f6f",
+      "server": "82.38.31.191",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · b740ef",
+      "server": "82.38.31.35",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 005456",
+      "server": "82.38.31.176",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 92b95f",
+      "server": "178.83.185.156",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · cfa217",
+      "server": "82.38.31.48",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 9247f1",
+      "server": "82.38.31.203",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · e47501",
+      "server": "82.38.31.217",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 318187",
+      "server": "82.38.31.61",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 9d62a6",
+      "server": "193.29.139.212",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QCXDxuDlTTMD7jtgHUjIoj"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 7f8c60",
+      "server": "82.38.31.205",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · c5b06b",
+      "server": "leviko-fr4843.shopingggg.ir",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ySGkGhr2sKHV"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · 7d98d1",
+      "server": "172.99.189.142",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 4496e1",
+      "server": "82.38.31.181",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · 0283c9",
+      "server": "167.17.64.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 920a59",
+      "server": "193.29.139.198",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · 8c48cf",
+      "server": "13.38.75.169",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · a08e1e",
+      "server": "23.162.152.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 213e84",
+      "server": "193.29.139.223",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · ac7552",
+      "server": "202.50.253.45",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · 4a7fd7",
+      "server": "38.109.228.110",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · f0fbd2",
+      "server": "8.216.8.176",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CH · ss · 459029",
+      "server": "23.166.88.189",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 43746b",
+      "server": "82.38.31.220",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 0d8048",
+      "server": "202.50.253.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "FR · ss · f0d7ba",
+      "server": "167.17.64.175",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 910cdd",
+      "server": "82.38.31.180",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CH · ss · 7aa692",
+      "server": "208.69.78.133",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 7e1e24",
+      "server": "82.38.31.208",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · cebf66",
+      "server": "108.181.122.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "CJmTCCx7Ltud"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · ef7509",
+      "server": "202.50.253.72",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "GB · ss · 70d1cb",
+      "server": "3.9.165.54",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 0710a8",
+      "server": "82.38.31.195",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 31cc6a",
+      "server": "82.38.31.66",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 80cd08",
+      "server": "82.38.31.179",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 983260",
+      "server": "193.29.139.168",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QCXDxuDlTTMD7jtgHUjIoj"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 0a7392",
+      "server": "82.38.31.39",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 253d32",
+      "server": "82.38.31.47",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · 242833",
+      "server": "202.50.253.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CH · ss · 6a56b9",
+      "server": "leviko-ch6289.shopingggg.ir",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · b20e84",
+      "server": "82.38.31.165",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · e4b696",
+      "server": "82.38.31.46",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 4548a3",
+      "server": "82.38.31.178",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "NL · ss · 8e6a70",
+      "server": "82.38.31.214",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "CH · ss · fcdeb1",
+      "server": "leviko-ch0305.shopingggg.ir",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · a4a178",
+      "server": "202.50.253.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "US · ss · e697d5",
+      "server": "202.50.253.63",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

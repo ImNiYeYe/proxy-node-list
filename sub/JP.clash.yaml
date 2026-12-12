@@ -1,0 +1,973 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: JP · vless · f82204
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · vless · 57459c
+  server: 45.63.127.213
+  port: 443
+  udp: true
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · vless · 10b08c
+  server: 45.76.100.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · ss · 915ff2
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: l687GgWVkR2hOKCmp799zA
+- name: JP · vless · 41baea
+  server: 172.105.197.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · vless · 0e5d75
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · vless · 5de0ed
+  server: 139.162.91.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  network: ws
+  ws-opts:
+    path: /ws
+- name: JP · ss · 432f29
+  server: jp-telegram-khp25-viber-09773510813.premiumx.giize.com
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: cac43476cb1542a4830250444128b863
+- name: JP · ss · c3fd02
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: r711ALsXTIQgmPTvUCqVkw
+- name: JP · ss · 8dc444
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JGDTowVz1zQjcA3II5u6mA
+- name: JP · ss · 1a4177
+  server: 8.216.8.84
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 2d6f55
+  server: 8.216.7.10
+  port: 6666
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 0e2546
+  server: 139.162.91.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · ss · a7f03b
+  server: 8.216.5.230
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 83a1da
+  server: jp.075661.xyz
+  port: 46935
+  udp: true
+  type: vless
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+- name: JP · vless · f199a4
+  server: 140.238.55.215
+  port: 46935
+  udp: true
+  type: vless
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+- name: JP · ss · df6d8d
+  server: 8.209.253.213
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 94a2ab
+  server: 8.209.249.205
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · b39464
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: JP · vless · 631e54
+  server: 116.206.93.33
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+- name: JP · vless · d3420c
+  server: 23.175.24.62
+  port: 443
+  udp: true
+  type: vless
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+- name: JP · ss · 17590d
+  server: 172.237.13.73
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: l687GgWVkR2hOKCmp799zA
+- name: JP · vless · ad1c07
+  server: 172.111.146.64
+  port: 80
+  udp: true
+  type: vless
+  uuid: 904f8ffa-4652-4076-8f2f-e586807840ec
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: join---i10vpn---join---i10vpn---join---i10vpn---join---i10vpn
+- name: JP · ss · 167a09
+  server: 8.216.9.190
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · dad1d1
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: JP · ss · 1261c8
+  server: 47.74.27.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · bd6498
+  server: 8.216.19.169
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 1419cd
+  server: 103.137.215.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+- name: JP · ss · ba9a93
+  server: 8.216.9.41
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 8518aa
+  server: 8.216.8.0
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 5984b1
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+- name: JP · ss · 788534
+  server: 8.216.9.151
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · a8b38b
+  server: 23.175.24.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+- name: JP · ss · bd88ea
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vmess · 44b0d3
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- name: JP · ss · f0fbd2
+  server: 8.216.8.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vmess · d69380
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vless
+- name: JP · ss · da5468
+  server: 8.216.7.248
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 16da9c
+  server: 8.209.198.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · c879c6
+  server: 8.209.199.75
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 311c5d
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · e86ceb
+  server: 8.216.14.14
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 55e20c
+  server: 8.211.128.146
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 92f1d2
+  server: 8.209.236.2
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 674183
+  server: 8.216.8.185
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 0c36cf
+  server: 8.209.221.90
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · aa1ec7
+  server: 47.91.15.175
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · a398dd
+  server: 47.74.49.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vmess · 0c958c
+  server: 168.138.43.75
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: JP · ss · 21a5a4
+  server: jpa.123069.xyz
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: JP · ss · 21446f
+  server: 8.209.249.190
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · cdcb5f
+  server: 8.216.17.52
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 585b84
+  server: 8.216.14.94
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 4ac80f
+  server: 8.216.17.19
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · e344a9
+  server: 47.74.41.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 70c863
+  server: 62.106.70.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: JP · vless · b160db
+  server: 46.250.250.149
+  port: 2053
+  udp: true
+  type: vless
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+- name: JP · vless · a2d927
+  server: 43.170.8.95
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: JP · vless · 06544a
+  server: 152.69.200.216
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: JP · ss · e974e5
+  server: 8.211.174.191
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 196b0e
+  server: 47.74.17.125
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 123bc7
+  server: 8.216.15.30
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · e0fd18
+  server: 47.74.0.207
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 00364d
+  server: 47.91.16.50
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 1bf892
+  server: 8.216.16.102
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 5ba000
+  server: 47.245.54.15
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 097f65
+  server: 8.216.5.89
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 744f35
+  server: 8.209.196.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 1582f9
+  server: 8.216.6.19
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 746720
+  server: 47.245.32.129
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 1c5601
+  server: 8.216.16.98
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · ad9c48
+  server: 8.211.174.60
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 955cb2
+  server: 185.200.66.193
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: JP · ss · 720e91
+  server: 8.216.9.42
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 49c0a5
+  server: 8.216.15.55
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · fad4ad
+  server: 47.91.15.111
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 1062c1
+  server: 8.216.1.127
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · f97aeb
+  server: 47.91.29.60
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · b9bb4e
+  server: 47.74.9.21
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · d321b5
+  server: 8.216.9.217
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 629f76
+  server: 47.74.40.77
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · d14554
+  server: 47.91.18.202
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 81dfef
+  server: 8.216.6.223
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 2e8706
+  server: 8.216.9.142
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · ef07f1
+  server: 8.216.18.189
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · ss · 28ce70
+  server: 8.216.3.160
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: JP · vless · 605de1
+  server: 168.110.21.56
+  port: 18461
+  udp: true
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+  packet-encoding: none
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - JP · vless · f82204
+  - JP · vless · 57459c
+  - JP · vless · 10b08c
+  - JP · ss · 915ff2
+  - JP · vless · 41baea
+  - JP · vless · 0e5d75
+  - JP · vless · 5de0ed
+  - JP · ss · 432f29
+  - JP · ss · c3fd02
+  - JP · ss · 8dc444
+  - JP · ss · 1a4177
+  - JP · ss · 2d6f55
+  - JP · vless · 0e2546
+  - JP · ss · a7f03b
+  - JP · vless · 83a1da
+  - JP · vless · f199a4
+  - JP · ss · df6d8d
+  - JP · ss · 94a2ab
+  - JP · ss · b39464
+  - JP · vless · 631e54
+  - JP · vless · d3420c
+  - JP · ss · 17590d
+  - JP · vless · ad1c07
+  - JP · ss · 167a09
+  - JP · vless · dad1d1
+  - JP · ss · 1261c8
+  - JP · ss · bd6498
+  - JP · vless · 1419cd
+  - JP · ss · ba9a93
+  - JP · ss · 8518aa
+  - JP · vless · 5984b1
+  - JP · ss · 788534
+  - JP · vless · a8b38b
+  - JP · ss · bd88ea
+  - JP · vmess · 44b0d3
+  - JP · ss · f0fbd2
+  - JP · vmess · d69380
+  - JP · ss · da5468
+  - JP · ss · 16da9c
+  - JP · ss · c879c6
+  - JP · ss · 311c5d
+  - JP · ss · e86ceb
+  - JP · ss · 55e20c
+  - JP · ss · 92f1d2
+  - JP · ss · 674183
+  - JP · ss · 0c36cf
+  - JP · ss · aa1ec7
+  - JP · ss · a398dd
+  - JP · vmess · 0c958c
+  - JP · ss · 21a5a4
+  - JP · ss · 21446f
+  - JP · ss · cdcb5f
+  - JP · ss · 585b84
+  - JP · ss · 4ac80f
+  - JP · ss · e344a9
+  - JP · vless · 70c863
+  - JP · vless · b160db
+  - JP · vless · a2d927
+  - JP · vless · 06544a
+  - JP · ss · e974e5
+  - JP · ss · 196b0e
+  - JP · ss · 123bc7
+  - JP · ss · e0fd18
+  - JP · ss · 00364d
+  - JP · ss · 1bf892
+  - JP · ss · 5ba000
+  - JP · ss · 097f65
+  - JP · ss · 744f35
+  - JP · ss · 1582f9
+  - JP · ss · 746720
+  - JP · ss · 1c5601
+  - JP · ss · ad9c48
+  - JP · vless · 955cb2
+  - JP · ss · 720e91
+  - JP · ss · 49c0a5
+  - JP · ss · fad4ad
+  - JP · ss · 1062c1
+  - JP · ss · f97aeb
+  - JP · ss · b9bb4e
+  - JP · ss · d321b5
+  - JP · ss · 629f76
+  - JP · ss · d14554
+  - JP · ss · 81dfef
+  - JP · ss · 2e8706
+  - JP · ss · ef07f1
+  - JP · ss · 28ce70
+  - JP · vless · 605de1
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP · vless · f82204
+  - JP · vless · 57459c
+  - JP · vless · 10b08c
+  - JP · ss · 915ff2
+  - JP · vless · 41baea
+  - JP · vless · 0e5d75
+  - JP · vless · 5de0ed
+  - JP · ss · 432f29
+  - JP · ss · c3fd02
+  - JP · ss · 8dc444
+  - JP · ss · 1a4177
+  - JP · ss · 2d6f55
+  - JP · vless · 0e2546
+  - JP · ss · a7f03b
+  - JP · vless · 83a1da
+  - JP · vless · f199a4
+  - JP · ss · df6d8d
+  - JP · ss · 94a2ab
+  - JP · ss · b39464
+  - JP · vless · 631e54
+  - JP · vless · d3420c
+  - JP · ss · 17590d
+  - JP · vless · ad1c07
+  - JP · ss · 167a09
+  - JP · vless · dad1d1
+  - JP · ss · 1261c8
+  - JP · ss · bd6498
+  - JP · vless · 1419cd
+  - JP · ss · ba9a93
+  - JP · ss · 8518aa
+  - JP · vless · 5984b1
+  - JP · ss · 788534
+  - JP · vless · a8b38b
+  - JP · ss · bd88ea
+  - JP · vmess · 44b0d3
+  - JP · ss · f0fbd2
+  - JP · vmess · d69380
+  - JP · ss · da5468
+  - JP · ss · 16da9c
+  - JP · ss · c879c6
+  - JP · ss · 311c5d
+  - JP · ss · e86ceb
+  - JP · ss · 55e20c
+  - JP · ss · 92f1d2
+  - JP · ss · 674183
+  - JP · ss · 0c36cf
+  - JP · ss · aa1ec7
+  - JP · ss · a398dd
+  - JP · vmess · 0c958c
+  - JP · ss · 21a5a4
+  - JP · ss · 21446f
+  - JP · ss · cdcb5f
+  - JP · ss · 585b84
+  - JP · ss · 4ac80f
+  - JP · ss · e344a9
+  - JP · vless · 70c863
+  - JP · vless · b160db
+  - JP · vless · a2d927
+  - JP · vless · 06544a
+  - JP · ss · e974e5
+  - JP · ss · 196b0e
+  - JP · ss · 123bc7
+  - JP · ss · e0fd18
+  - JP · ss · 00364d
+  - JP · ss · 1bf892
+  - JP · ss · 5ba000
+  - JP · ss · 097f65
+  - JP · ss · 744f35
+  - JP · ss · 1582f9
+  - JP · ss · 746720
+  - JP · ss · 1c5601
+  - JP · ss · ad9c48
+  - JP · vless · 955cb2
+  - JP · ss · 720e91
+  - JP · ss · 49c0a5
+  - JP · ss · fad4ad
+  - JP · ss · 1062c1
+  - JP · ss · f97aeb
+  - JP · ss · b9bb4e
+  - JP · ss · d321b5
+  - JP · ss · 629f76
+  - JP · ss · d14554
+  - JP · ss · 81dfef
+  - JP · ss · 2e8706
+  - JP · ss · ef07f1
+  - JP · ss · 28ce70
+  - JP · vless · 605de1
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

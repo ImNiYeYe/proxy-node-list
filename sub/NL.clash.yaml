@@ -1,0 +1,803 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: NL · ss · 4ffd9b
+  server: 199.127.152.69
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: sJFGoLR6iAbtC08B
+- name: NL · vmess · f86e61
+  server: 188.166.81.135
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: NL · ss · 8d1104
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · ss · 319713
+  server: 151.241.19.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL · vless · 8ef1fc
+  server: 51.158.206.34
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: random
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+- name: NL · vmess · a2459b
+  server: 209.38.42.238
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: NL · vless · 65140c
+  server: 86.54.28.75
+  port: 443
+  udp: true
+  type: vless
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
+- name: NL · vless · 0c8414
+  server: 163.172.214.188
+  port: 80
+  udp: true
+  type: vless
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: NL · ss · 688477
+  server: 193.29.139.147
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · vless · 90e7de
+  server: 51.158.206.26
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: random
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+- name: NL · ss · 3088be
+  server: 82.38.31.201
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · cda3e9
+  server: 82.38.31.216
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 1c4650
+  server: 193.29.139.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 8d1275
+  server: 82.38.31.212
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 0abcdf
+  server: 82.38.31.219
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 6604b3
+  server: 82.38.31.157
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 44cf94
+  server: 82.38.31.192
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · b5b20f
+  server: 82.38.31.202
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 4605d0
+  server: 193.29.139.235
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 9190bb
+  server: 82.38.31.218
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · vless · 0557f5
+  server: 31.58.182.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  tls: true
+  servername: 31-58-182-10.sslip.io
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc
+    short-id: 011cbb7196964a86
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: NL · ss · f74ffa
+  server: 82.38.31.206
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 197354
+  server: 82.38.31.204
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · ef9b74
+  server: 82.38.31.213
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · vless · 8d4798
+  server: sc-thenetherlands1.09vpn.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: sc-thenetherlands1.09vpn.com
+- name: NL · ss · 75ccdd
+  server: 82.38.31.49
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 1e15ed
+  server: 82.38.31.194
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 4543ba
+  server: 82.38.31.215
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · c66ee0
+  server: 108.181.124.226
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: NL · ss · 1d9f6f
+  server: 82.38.31.191
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · b740ef
+  server: 82.38.31.35
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 005456
+  server: 82.38.31.176
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 92b95f
+  server: 178.83.185.156
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · cfa217
+  server: 82.38.31.48
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 9247f1
+  server: 82.38.31.203
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · e47501
+  server: 82.38.31.217
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 318187
+  server: 82.38.31.61
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 9d62a6
+  server: 193.29.139.212
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: NL · ss · 7f8c60
+  server: 82.38.31.205
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 4496e1
+  server: 82.38.31.181
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 920a59
+  server: 193.29.139.198
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 213e84
+  server: 193.29.139.223
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 43746b
+  server: 82.38.31.220
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 910cdd
+  server: 82.38.31.180
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 7e1e24
+  server: 82.38.31.208
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · cebf66
+  server: 108.181.122.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+- name: NL · ss · 0710a8
+  server: 82.38.31.195
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 31cc6a
+  server: 82.38.31.66
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 80cd08
+  server: 82.38.31.179
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 983260
+  server: 193.29.139.168
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: NL · ss · 0a7392
+  server: 82.38.31.39
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 253d32
+  server: 82.38.31.47
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · b20e84
+  server: 82.38.31.165
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · e4b696
+  server: 82.38.31.46
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · 4548a3
+  server: 82.38.31.178
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 8e6a70
+  server: 82.38.31.214
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · vless · 765a98
+  server: 165.231.104.218
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v2.adhara.gripe
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: NL · ss · 112ff6
+  server: 82.38.31.62
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · ss · d1afb7
+  server: 82.38.31.162
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · vless · 062c35
+  server: 195.123.221.36
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81cd8b38-b317-486b-a69c-2f826a37554e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24
+    short-id: 946d06b6b1377d54
+- name: NL · vless · 20f755
+  server: 194.58.68.192
+  port: 443
+  udp: true
+  type: vless
+  uuid: 24491fcb-f180-4e9f-b091-36cfb2d918ce
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.nos.nl
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6bJTn_PjVC0zVkzv3157U0M1AbCc-W04t3Gh7mBgp3k
+    short-id: 1d8356aceee5f73a
+- name: NL · vless · 4b00a4
+  server: free-amsterdam-node-1.cloudwidecdn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
+- name: NL · ss · 1343ef
+  server: 82.38.31.156
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: NL · vless · 292a13
+  server: sc-thenetherlands2.09vpn.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: SC-TheNetherlands2.09vpn.com
+- name: NL · ss · 1cc7df
+  server: 82.38.31.207
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 5215d3
+  server: 82.38.31.190
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · vless · d084d8
+  server: 167.17.70.66
+  port: 443
+  udp: true
+  type: vless
+  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
+  tls: true
+  servername: fr-free.fastestrelay.com
+  network: ws
+  ws-opts:
+    path: /700gvl-us-free
+- name: NL · vless · 3b6553
+  server: fr-free.fastestrelay.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
+  tls: true
+  servername: fr-free.fastestrelay.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /700gvl-us-free
+    headers:
+      Host: fr-free.fastestrelay.com
+- name: NL · ss · fbfd7c
+  server: 82.38.31.211
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 8de6bf
+  server: 193.29.139.234
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+- name: NL · ss · 47f1e8
+  server: 82.38.31.182
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · 9c893f
+  server: 82.38.31.183
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · e16905
+  server: 82.38.31.184
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · vless · da2484
+  server: ntl.vmagnum.win
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.adhara.gripe
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: NL · vless · 54d5cc
+  server: 170.168.43.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: betmenvpn.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+- name: NL · ss · 8527ba
+  server: 82.38.31.210
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: NL · ss · d42489
+  server: 82.38.31.189
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - NL · ss · 4ffd9b
+  - NL · vmess · f86e61
+  - NL · ss · 8d1104
+  - NL · ss · 319713
+  - NL · vless · 8ef1fc
+  - NL · vmess · a2459b
+  - NL · vless · 65140c
+  - NL · vless · 0c8414
+  - NL · ss · 688477
+  - NL · vless · 90e7de
+  - NL · ss · 3088be
+  - NL · ss · cda3e9
+  - NL · ss · 1c4650
+  - NL · ss · 8d1275
+  - NL · ss · 0abcdf
+  - NL · ss · 6604b3
+  - NL · ss · 44cf94
+  - NL · ss · b5b20f
+  - NL · ss · 4605d0
+  - NL · ss · 9190bb
+  - NL · vless · 0557f5
+  - NL · ss · f74ffa
+  - NL · ss · 197354
+  - NL · ss · ef9b74
+  - NL · vless · 8d4798
+  - NL · ss · 75ccdd
+  - NL · ss · 1e15ed
+  - NL · ss · 4543ba
+  - NL · ss · c66ee0
+  - NL · ss · 1d9f6f
+  - NL · ss · b740ef
+  - NL · ss · 005456
+  - NL · ss · 92b95f
+  - NL · ss · cfa217
+  - NL · ss · 9247f1
+  - NL · ss · e47501
+  - NL · ss · 318187
+  - NL · ss · 9d62a6
+  - NL · ss · 7f8c60
+  - NL · ss · 4496e1
+  - NL · ss · 920a59
+  - NL · ss · 213e84
+  - NL · ss · 43746b
+  - NL · ss · 910cdd
+  - NL · ss · 7e1e24
+  - NL · ss · cebf66
+  - NL · ss · 0710a8
+  - NL · ss · 31cc6a
+  - NL · ss · 80cd08
+  - NL · ss · 983260
+  - NL · ss · 0a7392
+  - NL · ss · 253d32
+  - NL · ss · b20e84
+  - NL · ss · e4b696
+  - NL · ss · 4548a3
+  - NL · ss · 8e6a70
+  - NL · vless · 765a98
+  - NL · ss · 112ff6
+  - NL · ss · d1afb7
+  - NL · vless · 062c35
+  - NL · vless · 20f755
+  - NL · vless · 4b00a4
+  - NL · ss · 1343ef
+  - NL · vless · 292a13
+  - NL · ss · 1cc7df
+  - NL · ss · 5215d3
+  - NL · vless · d084d8
+  - NL · vless · 3b6553
+  - NL · ss · fbfd7c
+  - NL · ss · 8de6bf
+  - NL · ss · 47f1e8
+  - NL · ss · 9c893f
+  - NL · ss · e16905
+  - NL · vless · da2484
+  - NL · vless · 54d5cc
+  - NL · ss · 8527ba
+  - NL · ss · d42489
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - NL · ss · 4ffd9b
+  - NL · vmess · f86e61
+  - NL · ss · 8d1104
+  - NL · ss · 319713
+  - NL · vless · 8ef1fc
+  - NL · vmess · a2459b
+  - NL · vless · 65140c
+  - NL · vless · 0c8414
+  - NL · ss · 688477
+  - NL · vless · 90e7de
+  - NL · ss · 3088be
+  - NL · ss · cda3e9
+  - NL · ss · 1c4650
+  - NL · ss · 8d1275
+  - NL · ss · 0abcdf
+  - NL · ss · 6604b3
+  - NL · ss · 44cf94
+  - NL · ss · b5b20f
+  - NL · ss · 4605d0
+  - NL · ss · 9190bb
+  - NL · vless · 0557f5
+  - NL · ss · f74ffa
+  - NL · ss · 197354
+  - NL · ss · ef9b74
+  - NL · vless · 8d4798
+  - NL · ss · 75ccdd
+  - NL · ss · 1e15ed
+  - NL · ss · 4543ba
+  - NL · ss · c66ee0
+  - NL · ss · 1d9f6f
+  - NL · ss · b740ef
+  - NL · ss · 005456
+  - NL · ss · 92b95f
+  - NL · ss · cfa217
+  - NL · ss · 9247f1
+  - NL · ss · e47501
+  - NL · ss · 318187
+  - NL · ss · 9d62a6
+  - NL · ss · 7f8c60
+  - NL · ss · 4496e1
+  - NL · ss · 920a59
+  - NL · ss · 213e84
+  - NL · ss · 43746b
+  - NL · ss · 910cdd
+  - NL · ss · 7e1e24
+  - NL · ss · cebf66
+  - NL · ss · 0710a8
+  - NL · ss · 31cc6a
+  - NL · ss · 80cd08
+  - NL · ss · 983260
+  - NL · ss · 0a7392
+  - NL · ss · 253d32
+  - NL · ss · b20e84
+  - NL · ss · e4b696
+  - NL · ss · 4548a3
+  - NL · ss · 8e6a70
+  - NL · vless · 765a98
+  - NL · ss · 112ff6
+  - NL · ss · d1afb7
+  - NL · vless · 062c35
+  - NL · vless · 20f755
+  - NL · vless · 4b00a4
+  - NL · ss · 1343ef
+  - NL · vless · 292a13
+  - NL · ss · 1cc7df
+  - NL · ss · 5215d3
+  - NL · vless · d084d8
+  - NL · vless · 3b6553
+  - NL · ss · fbfd7c
+  - NL · ss · 8de6bf
+  - NL · ss · 47f1e8
+  - NL · ss · 9c893f
+  - NL · ss · e16905
+  - NL · vless · da2484
+  - NL · vless · 54d5cc
+  - NL · ss · 8527ba
+  - NL · ss · d42489
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

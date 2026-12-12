@@ -1,0 +1,157 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: FI · vless · 93027f
+  server: 193.233.199.233
+  port: 8443
+  udp: true
+  type: vless
+  uuid: aefad5ba-0f2f-4ff9-bbb6-33c3c954efce
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M
+    short-id: 5f72ca3cb6ccd3f7
+- name: FI · vless · 65d1f4
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
+  udp: true
+  type: vless
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: hy.cksurge.ir
+- name: FI · vless · cf461f
+  server: 46.62.152.237
+  port: 8009
+  udp: true
+  type: vless
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: hy.cksurge.ir
+  client-fingerprint: edge
+- name: FI · vless · a994df
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.bing.com
+  client-fingerprint: qq
+  reality-opts:
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+- name: FI · vless · 137569
+  server: 45.38.143.210
+  port: 30584
+  udp: true
+  type: vless
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  tls: true
+  servername: m.vk.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+    short-id: 67ece882d65d0f1a
+- name: FI · vless · 4e48c1
+  server: 164.5.225.125
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: FI · ss · c3f81b
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: FI · vless · acabb3
+  server: fin5.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fin5.starmy.store
+  client-fingerprint: edge
+  reality-opts:
+    public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg
+    short-id: 4ea7e74904da4c0f
+- name: FI · vless · 782015
+  server: ultrafi2.scalenot.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: a9326747-fcd9-466d-b451-9495457edfae
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ultrafi2.scalenot.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo
+    short-id: 48900d5e744ad448
+- name: FI · vless · c8f5d5
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - FI · vless · 93027f
+  - FI · vless · 65d1f4
+  - FI · vless · cf461f
+  - FI · vless · a994df
+  - FI · vless · 137569
+  - FI · vless · 4e48c1
+  - FI · ss · c3f81b
+  - FI · vless · acabb3
+  - FI · vless · 782015
+  - FI · vless · c8f5d5
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - FI · vless · 93027f
+  - FI · vless · 65d1f4
+  - FI · vless · cf461f
+  - FI · vless · a994df
+  - FI · vless · 137569
+  - FI · vless · 4e48c1
+  - FI · ss · c3f81b
+  - FI · vless · acabb3
+  - FI · vless · 782015
+  - FI · vless · c8f5d5
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

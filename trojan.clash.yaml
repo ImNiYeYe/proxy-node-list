@@ -1,0 +1,183 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: US · trojan · 92cc16
+  server: 31.57.47.120
+  port: 24421
+  udp: true
+  type: trojan
+  password: 6e40635c-401c-4f8b-9075-a27168844247
+  sni: v1us9.stablenode.cloud
+- name: US · trojan · 1dc10b
+  server: sclass-c2.catcat321.com
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: US · trojan · d11d0b
+  server: 157.254.38.210
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  client-fingerprint: chrome
+- name: SG · trojan · 068bbf
+  server: 45.135.228.80
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: faithful-lemming.otter826.click
+- name: DE · trojan · 5e37f9
+  server: 156.226.174.41
+  port: 3232
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t29.emnode.top
+- name: HK · trojan · 5029c5
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+- name: JP · trojan · 03c340
+  server: 193.123.160.109
+  port: 8443
+  udp: true
+  type: trojan
+  password: F3NzMNuYnG7akU2mSlBY
+  sni: 193.123.160.109
+  skip-cert-verify: true
+- name: SG · trojan · fdc550
+  server: free.free-host.store
+  port: 443
+  udp: true
+  type: trojan
+  password: gkar06wxcx9xu4uw
+  sni: aka.ms
+  skip-cert-verify: true
+- name: SG · trojan · a66133
+  server: 81.28.13.180
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: precise-bream.otter826.click
+  skip-cert-verify: true
+- name: US · trojan · 18f052
+  server: 31.57.47.120
+  port: 24421
+  udp: true
+  type: trojan
+  password: 1faf4714-e935-4277-911e-89cae6786f63
+  sni: v1us9.stablenode.cloud
+- name: SG · trojan · 8e7a66
+  server: 173.234.15.84
+  port: 48994
+  udp: true
+  type: trojan
+  password: Z5lvhmLqSc
+  skip-cert-verify: true
+- name: US · trojan · 1e8893
+  server: 170.114.45.6
+  port: 443
+  udp: true
+  type: trojan
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
+  sni: support.nathaya.web.id
+  network: ws
+  ws-opts:
+    path: /
+- name: US · trojan · 279ec1
+  server: nownl.cishosts.org
+  port: 8443
+  udp: true
+  type: trojan
+  password: 0v41fgEvvR4pCDBpV2-yhBHYh7BdMHKA
+  sni: nownl.cishosts.org
+- name: GB · trojan · 59367e
+  server: 217.217.222.230
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: US · trojan · 7730cc
+  server: nltrj2.cryposikel.ru
+  port: 443
+  udp: true
+  type: trojan
+  password: AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j
+  sni: nltrj2.cryposikel.ru
+  network: ws
+  ws-opts:
+    path: /
+- name: PL · trojan · 130080
+  server: 31.77.138.59
+  port: 443
+  udp: true
+  type: trojan
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  sni: fl.global-cdn.org
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - US · trojan · 92cc16
+  - US · trojan · 1dc10b
+  - US · trojan · d11d0b
+  - SG · trojan · 068bbf
+  - DE · trojan · 5e37f9
+  - HK · trojan · 5029c5
+  - JP · trojan · 03c340
+  - SG · trojan · fdc550
+  - SG · trojan · a66133
+  - US · trojan · 18f052
+  - SG · trojan · 8e7a66
+  - US · trojan · 1e8893
+  - US · trojan · 279ec1
+  - GB · trojan · 59367e
+  - US · trojan · 7730cc
+  - PL · trojan · 130080
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - US · trojan · 92cc16
+  - US · trojan · 1dc10b
+  - US · trojan · d11d0b
+  - SG · trojan · 068bbf
+  - DE · trojan · 5e37f9
+  - HK · trojan · 5029c5
+  - JP · trojan · 03c340
+  - SG · trojan · fdc550
+  - SG · trojan · a66133
+  - US · trojan · 18f052
+  - SG · trojan · 8e7a66
+  - US · trojan · 1e8893
+  - US · trojan · 279ec1
+  - GB · trojan · 59367e
+  - US · trojan · 7730cc
+  - PL · trojan · 130080
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

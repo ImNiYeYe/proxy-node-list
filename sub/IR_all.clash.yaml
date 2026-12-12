@@ -1,0 +1,73 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: IR · vless · 38d6cf
+  server: 31.59.169.173
+  port: 443
+  udp: true
+  type: vless
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  tls: true
+  servername: 31-59-169-173.sslip.io
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
+    short-id: f3893dce87b95694
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: IR · vless · b720b2
+  server: 5.222.1.72
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app66.killershop.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8
+    short-id: 1b2a3f
+- name: IR · vless · a4966d
+  server: 45.131.4.255
+  port: 2083
+  udp: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - IR · vless · 38d6cf
+  - IR · vless · b720b2
+  - IR · vless · a4966d
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - IR · vless · 38d6cf
+  - IR · vless · b720b2
+  - IR · vless · a4966d
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

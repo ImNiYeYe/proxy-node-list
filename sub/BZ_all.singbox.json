@@ -1,0 +1,64 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "BZ · vless · 36ad70"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "BZ · vless · 36ad70"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "BZ · vless · 36ad70",
+      "server": "45.135.235.255",
+      "server_port": 443,
+      "uuid": "93cc7931-1c48-4377-a341-6f28e7e58d64",
+      "transport": {
+        "type": "ws",
+        "path": "/NxEvrDKOG7eWhZ20",
+        "headers": {
+          "Host": "worker3.coxiy35895.workers.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "worker3.coxiy35895.workers.dev"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

@@ -1,0 +1,436 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: US · hysteria2 · 97dd46
+  server: dc1.evilnet.lat
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+- name: US · hysteria2 · 9e23b1
+  server: 217.60.94.247
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+- name: LV · hysteria2 · 81d88b
+  server: media.embrofree.org
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 1e66c28d-0132-43a2-9cd7-713bce32aed7
+  sni: media.embrofree.org
+- name: US · hysteria2 · c76567
+  server: 172.87.24.53
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  sni: hy2k2p.local
+  skip-cert-verify: true
+- name: US · hysteria2 · 2cc035
+  server: 47.89.232.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: 47.89.232.46
+  skip-cert-verify: true
+- name: US · hysteria2 · 7f477c
+  server: 38.76.150.108
+  port: 36712
+  udp: true
+  type: hysteria2
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  sni: 'off'
+  skip-cert-verify: true
+- name: US · hysteria2 · 264220
+  server: 3.16.50.88
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 3.16.50.88
+  skip-cert-verify: true
+- name: US · hysteria2 · 1f2789
+  server: 66.94.121.46
+  port: 443
+  udp: true
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  skip-cert-verify: true
+- name: SE · hysteria2 · 0f384b
+  server: 50.7.38.243
+  port: 443
+  udp: true
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+  skip-cert-verify: true
+- name: FR · hysteria2 · efe912
+  server: 13.36.234.11
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+- name: SE · hysteria2 · 61911c
+  server: promo.betust.net
+  port: 443
+  udp: true
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  skip-cert-verify: true
+- name: US · hysteria2 · 93145a
+  server: 128.254.186.213
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 128.254.186.213
+  skip-cert-verify: true
+- name: FR · hysteria2 · 865eac
+  server: 62.210.7.139
+  port: 60111
+  udp: true
+  type: hysteria2
+  password: github.com/Alvin9999-newpac/fanqiang
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: US · hysteria2 · a0481d
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: JP · hysteria2 · 75b1ba
+  server: oracle.fuxe-source.top
+  port: 443
+  udp: true
+  type: hysteria2
+  password: FuxeHy2_2026Pass
+  sni: oracle.fuxe-source.top
+  skip-cert-verify: true
+- name: JP · hysteria2 · 67055d
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  skip-cert-verify: true
+- name: HK · hysteria2 · a48648
+  server: 38.207.136.9
+  port: 443
+  udp: true
+  type: hysteria2
+  password: FuxeHy2_2026Pass
+  sni: jp.fuxe-source.top
+  skip-cert-verify: true
+- name: CH · hysteria2 · c69c44
+  server: 140.238.213.114
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: US · hysteria2 · b37c25
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: 'off'
+  skip-cert-verify: true
+- name: US · hysteria2 · d9ee06
+  server: 128.254.186.82
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: JP · hysteria2 · 45b32a
+  server: 185.184.223.135
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  sni: bing.com
+  skip-cert-verify: true
+- name: NL · hysteria2 · 294e66
+  server: 5.129.235.85
+  port: 443
+  udp: true
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  sni: 5.129.235.85
+  skip-cert-verify: true
+- name: TW · hysteria2 · 0d7818
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: TW · hysteria2 · 0134ea
+  server: 160.187.100.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: TW · hysteria2 · 6a5e92
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a
+  skip-cert-verify: true
+- name: FR · hysteria2 · 2bb2cb
+  server: 82.24.142.18
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0debbafb-d40b-43ec-81e8-1d2566d714c1
+  sni: fr3.umarketvpn.pro
+  skip-cert-verify: true
+- name: HK · hysteria2 · 055f2f
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: HK · hysteria2 · 12e0ab
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: HK · hysteria2 · d6573a
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: HK · hysteria2 · d45609
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: SG · hysteria2 · 00905c
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: KR · hysteria2 · a54ca1
+  server: 152-69-231-175.liao.kdns.fr
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  skip-cert-verify: true
+- name: KR · hysteria2 · 3b7d33
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 'off'
+  skip-cert-verify: true
+- name: HK · hysteria2 · 4b2256
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.89
+  skip-cert-verify: true
+- name: RU · hysteria2 · c91d68
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: US · hysteria2 · b5400c
+  server: 48.102.130.17
+  port: 443
+  udp: true
+  type: hysteria2
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  sni: de2.substituteme.space
+  skip-cert-verify: true
+- name: KR · hysteria2 · dd51e0
+  server: 152.69.231.175
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+- name: KR · hysteria2 · fceb85
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152.67.200.82
+  skip-cert-verify: true
+- name: KR · hysteria2 · 9bf87d
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
+  skip-cert-verify: true
+- name: RU · hysteria2 · d0562b
+  server: 188.225.38.181
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
+  skip-cert-verify: true
+- name: JP · hysteria2 · 912864
+  server: 8.209.247.109
+  port: 443
+  udp: true
+  type: hysteria2
+  password: usqmqUKJFIlCmvkCNSY64L3k
+  sni: bing.com
+  skip-cert-verify: true
+- name: HK · hysteria2 · fe3f20
+  server: 31.57.248.176
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: b0917015b656b3dd2286b5633af0c5c1
+  sni: www.bing.com#馃嚟馃嚢|hk|@wxgqlfx|147
+  skip-cert-verify: true
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - US · hysteria2 · 97dd46
+  - US · hysteria2 · 9e23b1
+  - LV · hysteria2 · 81d88b
+  - US · hysteria2 · c76567
+  - US · hysteria2 · 2cc035
+  - US · hysteria2 · 7f477c
+  - US · hysteria2 · 264220
+  - US · hysteria2 · 1f2789
+  - SE · hysteria2 · 0f384b
+  - FR · hysteria2 · efe912
+  - SE · hysteria2 · 61911c
+  - US · hysteria2 · 93145a
+  - FR · hysteria2 · 865eac
+  - US · hysteria2 · a0481d
+  - JP · hysteria2 · 75b1ba
+  - JP · hysteria2 · 67055d
+  - HK · hysteria2 · a48648
+  - CH · hysteria2 · c69c44
+  - US · hysteria2 · b37c25
+  - US · hysteria2 · d9ee06
+  - JP · hysteria2 · 45b32a
+  - NL · hysteria2 · 294e66
+  - TW · hysteria2 · 0d7818
+  - TW · hysteria2 · 0134ea
+  - TW · hysteria2 · 6a5e92
+  - FR · hysteria2 · 2bb2cb
+  - HK · hysteria2 · 055f2f
+  - HK · hysteria2 · 12e0ab
+  - HK · hysteria2 · d6573a
+  - HK · hysteria2 · d45609
+  - SG · hysteria2 · 00905c
+  - KR · hysteria2 · a54ca1
+  - KR · hysteria2 · 3b7d33
+  - HK · hysteria2 · 4b2256
+  - RU · hysteria2 · c91d68
+  - US · hysteria2 · b5400c
+  - KR · hysteria2 · dd51e0
+  - KR · hysteria2 · fceb85
+  - KR · hysteria2 · 9bf87d
+  - RU · hysteria2 · d0562b
+  - JP · hysteria2 · 912864
+  - HK · hysteria2 · fe3f20
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - US · hysteria2 · 97dd46
+  - US · hysteria2 · 9e23b1
+  - LV · hysteria2 · 81d88b
+  - US · hysteria2 · c76567
+  - US · hysteria2 · 2cc035
+  - US · hysteria2 · 7f477c
+  - US · hysteria2 · 264220
+  - US · hysteria2 · 1f2789
+  - SE · hysteria2 · 0f384b
+  - FR · hysteria2 · efe912
+  - SE · hysteria2 · 61911c
+  - US · hysteria2 · 93145a
+  - FR · hysteria2 · 865eac
+  - US · hysteria2 · a0481d
+  - JP · hysteria2 · 75b1ba
+  - JP · hysteria2 · 67055d
+  - HK · hysteria2 · a48648
+  - CH · hysteria2 · c69c44
+  - US · hysteria2 · b37c25
+  - US · hysteria2 · d9ee06
+  - JP · hysteria2 · 45b32a
+  - NL · hysteria2 · 294e66
+  - TW · hysteria2 · 0d7818
+  - TW · hysteria2 · 0134ea
+  - TW · hysteria2 · 6a5e92
+  - FR · hysteria2 · 2bb2cb
+  - HK · hysteria2 · 055f2f
+  - HK · hysteria2 · 12e0ab
+  - HK · hysteria2 · d6573a
+  - HK · hysteria2 · d45609
+  - SG · hysteria2 · 00905c
+  - KR · hysteria2 · a54ca1
+  - KR · hysteria2 · 3b7d33
+  - HK · hysteria2 · 4b2256
+  - RU · hysteria2 · c91d68
+  - US · hysteria2 · b5400c
+  - KR · hysteria2 · dd51e0
+  - KR · hysteria2 · fceb85
+  - KR · hysteria2 · 9bf87d
+  - RU · hysteria2 · d0562b
+  - JP · hysteria2 · 912864
+  - HK · hysteria2 · fe3f20
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,194 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: KZ · vless · e037b5
+  server: 196.198.111.244
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · ce2ef0
+  server: 196.198.111.251
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · 579828
+  server: 196.198.111.230
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · cad31d
+  server: one.alpheratzz.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · 0b952b
+  server: 196.198.111.212
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · 293b2c
+  server: 196.198.111.222
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+- name: KZ · vless · 2c27be
+  server: 196.198.111.206
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · 21d134
+  server: 196.198.111.220
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+- name: KZ · vless · 127843
+  server: 196.198.111.213
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · a11dd3
+  server: 3h-kazakhstan1.09vpn.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: KZ · vless · be8b32
+  server: 196.198.111.198
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  client-fingerprint: chrome
+- name: KZ · vless · 2ae605
+  server: 38.180.207.237
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz2.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+- name: KZ · vless · 9dc12f
+  server: 38.107.234.57
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: KZ · vmess · d7c02d
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - KZ · vless · e037b5
+  - KZ · vless · ce2ef0
+  - KZ · vless · 579828
+  - KZ · vless · cad31d
+  - KZ · vless · 0b952b
+  - KZ · vless · 293b2c
+  - KZ · vless · 2c27be
+  - KZ · vless · 21d134
+  - KZ · vless · 127843
+  - KZ · vless · a11dd3
+  - KZ · vless · be8b32
+  - KZ · vless · 2ae605
+  - KZ · vless · 9dc12f
+  - KZ · vmess · d7c02d
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - KZ · vless · e037b5
+  - KZ · vless · ce2ef0
+  - KZ · vless · 579828
+  - KZ · vless · cad31d
+  - KZ · vless · 0b952b
+  - KZ · vless · 293b2c
+  - KZ · vless · 2c27be
+  - KZ · vless · 21d134
+  - KZ · vless · 127843
+  - KZ · vless · a11dd3
+  - KZ · vless · be8b32
+  - KZ · vless · 2ae605
+  - KZ · vless · 9dc12f
+  - KZ · vmess · d7c02d
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

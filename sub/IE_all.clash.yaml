@@ -1,0 +1,110 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: IE · vless · c1a984
+  server: zibanabz.jonsonvip.ir
+  port: 3939
+  udp: true
+  type: vless
+  uuid: df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ai.android
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+- name: IE · ss · f3ef03
+  server: 54.194.198.81
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · 81e283
+  server: 108.131.68.131
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · 4d8473
+  server: 54.154.184.35
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · cc530a
+  server: 54.217.56.31
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · 0bd006
+  server: 34.241.13.130
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · fd9437
+  server: 34.240.190.51
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · 8e614f
+  server: 3.252.125.160
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · f22a06
+  server: 34.245.1.129
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - IE · vless · c1a984
+  - IE · ss · f3ef03
+  - IE · ss · 81e283
+  - IE · ss · 4d8473
+  - IE · ss · cc530a
+  - IE · ss · 0bd006
+  - IE · ss · fd9437
+  - IE · ss · 8e614f
+  - IE · ss · f22a06
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - IE · vless · c1a984
+  - IE · ss · f3ef03
+  - IE · ss · 81e283
+  - IE · ss · 4d8473
+  - IE · ss · cc530a
+  - IE · ss · 0bd006
+  - IE · ss · fd9437
+  - IE · ss · 8e614f
+  - IE · ss · f22a06
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,149 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: HK · vless · c44b98
+  server: 43.159.7.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: d65700f9-cac0-4178-8464-0e151e8c10ff
+  flow: xtls-rprx-vision
+  tls: true
+  servername: media-hkg-relay.appcli.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9fipKZKuS48mm-xNzPjROF3RX7zHU6frSZUGOEc6OR4
+    short-id: '8341'
+- name: HK · vless · 5a64f9
+  server: 156.226.168.221
+  port: 35193
+  udp: true
+  type: vless
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+- name: HK · vless · 6bf19b
+  server: 38.207.178.28
+  port: 20086
+  udp: true
+  type: vless
+  uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.paypal.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04
+    short-id: ''
+- name: HK · vless · 078adf
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+- name: HK · ss · 7a61e6
+  server: 38.207.142.92
+  port: 3443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: HK · vmess · 0fdb52
+  server: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+- name: HK · vless · 7c5644
+  server: 103.112.70.144
+  port: 35812
+  udp: true
+  type: vless
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  tls: true
+  servername: jp.jetstoreapp.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk
+    short-id: 9323df4cb9e0842a
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5eb5c18502f0
+- name: HK · vless · fb90bf
+  server: 13.141.51.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: HK · trojan · 5029c5
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - HK · vless · c44b98
+  - HK · vless · 5a64f9
+  - HK · vless · 6bf19b
+  - HK · vless · 078adf
+  - HK · ss · 7a61e6
+  - HK · vmess · 0fdb52
+  - HK · vless · 7c5644
+  - HK · vless · fb90bf
+  - HK · trojan · 5029c5
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - HK · vless · c44b98
+  - HK · vless · 5a64f9
+  - HK · vless · 6bf19b
+  - HK · vless · 078adf
+  - HK · ss · 7a61e6
+  - HK · vmess · 0fdb52
+  - HK · vless · 7c5644
+  - HK · vless · fb90bf
+  - HK · trojan · 5029c5
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy
