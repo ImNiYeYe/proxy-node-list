@@ -1,0 +1,451 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "US · trojan · 56afdf",
+        "GB · trojan · 59367e",
+        "US · trojan · 1dc10b",
+        "AU · trojan · 5b4271",
+        "CA · trojan · 2b31d0",
+        "SG · trojan · 28bb72",
+        "JP · trojan · 71baf1",
+        "JP · trojan · 4af1b0",
+        "TW · trojan · e61b92",
+        "SG · trojan · 068bbf",
+        "AU · trojan · 6747df",
+        "AU · trojan · a0b30c",
+        "AU · trojan · b9d3b0",
+        "AU · trojan · 1b6f2f",
+        "SG · trojan · d14a10",
+        "AU · trojan · cac0d5",
+        "HK · trojan · 9dba80",
+        "HK · trojan · 5029c5",
+        "CA · trojan · 810960",
+        "JP · trojan · 59e671",
+        "US · trojan · 766759",
+        "CA · trojan · d97c14",
+        "DE · trojan · 4a6034",
+        "MY · trojan · f10607",
+        "TW · trojan · 2fdb70",
+        "PL · trojan · 130080",
+        "JP · trojan · 03c340"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "US · trojan · 56afdf",
+        "GB · trojan · 59367e",
+        "US · trojan · 1dc10b",
+        "AU · trojan · 5b4271",
+        "CA · trojan · 2b31d0",
+        "SG · trojan · 28bb72",
+        "JP · trojan · 71baf1",
+        "JP · trojan · 4af1b0",
+        "TW · trojan · e61b92",
+        "SG · trojan · 068bbf",
+        "AU · trojan · 6747df",
+        "AU · trojan · a0b30c",
+        "AU · trojan · b9d3b0",
+        "AU · trojan · 1b6f2f",
+        "SG · trojan · d14a10",
+        "AU · trojan · cac0d5",
+        "HK · trojan · 9dba80",
+        "HK · trojan · 5029c5",
+        "CA · trojan · 810960",
+        "JP · trojan · 59e671",
+        "US · trojan · 766759",
+        "CA · trojan · d97c14",
+        "DE · trojan · 4a6034",
+        "MY · trojan · f10607",
+        "TW · trojan · 2fdb70",
+        "PL · trojan · 130080",
+        "JP · trojan · 03c340"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "trojan",
+      "tag": "US · trojan · 56afdf",
+      "server": "107.174.218.92",
+      "server_port": 8443,
+      "password": "dHv013vydkcElOjBP24jhj",
+      "tls": {
+        "enabled": true,
+        "server_name": "107.174.218.92"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "GB · trojan · 59367e",
+      "server": "217.217.222.230",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "US · trojan · 1dc10b",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "AU · trojan · 5b4271",
+      "server": "87.121.33.113",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "glad-mallard.otter826.click"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "CA · trojan · 2b31d0",
+      "server": "proxy.csctvawtfagent.com",
+      "server_port": 443,
+      "password": "SvCfTrojanbcdd0a945ddc",
+      "transport": {
+        "type": "ws",
+        "path": "/trojan-cf"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.csctvawtfagent.com"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "SG · trojan · 28bb72",
+      "server": "45.129.228.124",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "JP · trojan · 71baf1",
+      "server": "94.177.131.173",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "logical-kodiak.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "JP · trojan · 4af1b0",
+      "server": "logical-kodiak.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "TW · trojan · e61b92",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "SG · trojan · 068bbf",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "faithful-lemming.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "AU · trojan · 6747df",
+      "server": "87.121.33.206",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "inviting-serval.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "AU · trojan · a0b30c",
+      "server": "inviting-serval.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "inviting-serval.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "AU · trojan · b9d3b0",
+      "server": "87.121.33.34",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "liked-doe.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "AU · trojan · 1b6f2f",
+      "server": "liked-doe.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "liked-doe.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "SG · trojan · d14a10",
+      "server": "34.142.148.208",
+      "server_port": 443,
+      "password": "123456",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg.ctt25.uk",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "AU · trojan · cac0d5",
+      "server": "glad-mallard.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "glad-mallard.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "HK · trojan · 9dba80",
+      "server": "peaceful-lamprey.otter826.click",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "HK · trojan · 5029c5",
+      "server": "185.14.47.138",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "CA · trojan · 810960",
+      "server": "104.21.13.111",
+      "server_port": 443,
+      "password": "SvCfTrojanbcdd0a945ddc",
+      "transport": {
+        "type": "ws",
+        "path": "/trojan-cf",
+        "headers": {
+          "Host": "proxy.csctvawtfagent.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.csctvawtfagent.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "JP · trojan · 59e671",
+      "server": "144.48.80.235",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "US · trojan · 766759",
+      "server": "186.241.106.5",
+      "server_port": 443,
+      "password": "qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3",
+      "tls": {
+        "enabled": true,
+        "server_name": "186.241.106.5",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "CA · trojan · d97c14",
+      "server": "www.wto.org",
+      "server_port": 8443,
+      "password": "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "jiangjc.pages.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "jiangjc.pages.dev",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "DE · trojan · 4a6034",
+      "server": "159.69.25.32",
+      "server_port": 2053,
+      "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+      "transport": {
+        "type": "ws",
+        "path": "/tr/xgIpW572ghv1vWk0aW9?ed=2560",
+        "headers": {
+          "Host": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
+        "insecure": true,
+        "alpn": [
+          "http/1.1"
+        ]
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "MY · trojan · f10607",
+      "server": "47.250.84.25",
+      "server_port": 443,
+      "password": "5931134d1cde66bf83a54acdfebe7ab2",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "TW · trojan · 2fdb70",
+      "server": "zhilegelian444.bpca2026.top",
+      "server_port": 443,
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian444.bpca2026.top",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "PL · trojan · 130080",
+      "server": "31.77.138.59",
+      "server_port": 443,
+      "password": "N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K",
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org",
+        "alpn": [
+          "h2"
+        ]
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "JP · trojan · 03c340",
+      "server": "193.123.160.109",
+      "server_port": 8443,
+      "password": "F3NzMNuYnG7akU2mSlBY",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.123.160.109",
+        "insecure": true
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

@@ -1,0 +1,309 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: US · trojan · 56afdf
+  server: 107.174.218.92
+  port: 8443
+  udp: true
+  type: trojan
+  password: dHv013vydkcElOjBP24jhj
+  sni: 107.174.218.92
+- name: GB · trojan · 59367e
+  server: 217.217.222.230
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: US · trojan · 1dc10b
+  server: sclass-c2.catcat321.com
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  client-fingerprint: chrome
+- name: AU · trojan · 5b4271
+  server: 87.121.33.113
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+- name: CA · trojan · 2b31d0
+  server: proxy.csctvawtfagent.com
+  port: 443
+  udp: true
+  type: trojan
+  password: SvCfTrojanbcdd0a945ddc
+  sni: proxy.csctvawtfagent.com
+  network: ws
+  ws-opts:
+    path: /trojan-cf
+- name: SG · trojan · 28bb72
+  server: 45.129.228.124
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+- name: JP · trojan · 71baf1
+  server: 94.177.131.173
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: true
+- name: JP · trojan · 4af1b0
+  server: logical-kodiak.otter826.click
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  skip-cert-verify: true
+- name: TW · trojan · e61b92
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+- name: SG · trojan · 068bbf
+  server: 45.135.228.80
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: faithful-lemming.otter826.click
+  skip-cert-verify: true
+- name: AU · trojan · 6747df
+  server: 87.121.33.206
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: inviting-serval.otter826.click
+  skip-cert-verify: true
+- name: AU · trojan · a0b30c
+  server: inviting-serval.otter826.click
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: inviting-serval.otter826.click
+  skip-cert-verify: true
+- name: AU · trojan · b9d3b0
+  server: 87.121.33.34
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: liked-doe.otter826.click
+  skip-cert-verify: true
+- name: AU · trojan · 1b6f2f
+  server: liked-doe.otter826.click
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: liked-doe.otter826.click
+  skip-cert-verify: true
+- name: SG · trojan · d14a10
+  server: 34.142.148.208
+  port: 443
+  udp: true
+  type: trojan
+  password: '123456'
+  sni: sg.ctt25.uk
+  skip-cert-verify: true
+- name: AU · trojan · cac0d5
+  server: glad-mallard.otter826.click
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+  skip-cert-verify: true
+- name: HK · trojan · 9dba80
+  server: peaceful-lamprey.otter826.click
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: HK · trojan · 5029c5
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: CA · trojan · 810960
+  server: 104.21.13.111
+  port: 443
+  udp: true
+  type: trojan
+  password: SvCfTrojanbcdd0a945ddc
+  sni: proxy.csctvawtfagent.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /trojan-cf
+    headers:
+      Host: proxy.csctvawtfagent.com
+- name: JP · trojan · 59e671
+  server: 144.48.80.235
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+- name: US · trojan · 766759
+  server: 186.241.106.5
+  port: 443
+  udp: true
+  type: trojan
+  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
+  sni: 186.241.106.5
+  skip-cert-verify: true
+- name: CA · trojan · d97c14
+  server: www.wto.org
+  port: 8443
+  udp: true
+  type: trojan
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
+- name: DE · trojan · 4a6034
+  server: 159.69.25.32
+  port: 2053
+  udp: true
+  type: trojan
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- name: MY · trojan · f10607
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  type: trojan
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: TW · trojan · 2fdb70
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+- name: PL · trojan · 130080
+  server: 31.77.138.59
+  port: 443
+  udp: true
+  type: trojan
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  sni: fl.global-cdn.org
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
+- name: JP · trojan · 03c340
+  server: 193.123.160.109
+  port: 8443
+  udp: true
+  type: trojan
+  password: F3NzMNuYnG7akU2mSlBY
+  sni: 193.123.160.109
+  skip-cert-verify: true
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - US · trojan · 56afdf
+  - GB · trojan · 59367e
+  - US · trojan · 1dc10b
+  - AU · trojan · 5b4271
+  - CA · trojan · 2b31d0
+  - SG · trojan · 28bb72
+  - JP · trojan · 71baf1
+  - JP · trojan · 4af1b0
+  - TW · trojan · e61b92
+  - SG · trojan · 068bbf
+  - AU · trojan · 6747df
+  - AU · trojan · a0b30c
+  - AU · trojan · b9d3b0
+  - AU · trojan · 1b6f2f
+  - SG · trojan · d14a10
+  - AU · trojan · cac0d5
+  - HK · trojan · 9dba80
+  - HK · trojan · 5029c5
+  - CA · trojan · 810960
+  - JP · trojan · 59e671
+  - US · trojan · 766759
+  - CA · trojan · d97c14
+  - DE · trojan · 4a6034
+  - MY · trojan · f10607
+  - TW · trojan · 2fdb70
+  - PL · trojan · 130080
+  - JP · trojan · 03c340
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - US · trojan · 56afdf
+  - GB · trojan · 59367e
+  - US · trojan · 1dc10b
+  - AU · trojan · 5b4271
+  - CA · trojan · 2b31d0
+  - SG · trojan · 28bb72
+  - JP · trojan · 71baf1
+  - JP · trojan · 4af1b0
+  - TW · trojan · e61b92
+  - SG · trojan · 068bbf
+  - AU · trojan · 6747df
+  - AU · trojan · a0b30c
+  - AU · trojan · b9d3b0
+  - AU · trojan · 1b6f2f
+  - SG · trojan · d14a10
+  - AU · trojan · cac0d5
+  - HK · trojan · 9dba80
+  - HK · trojan · 5029c5
+  - CA · trojan · 810960
+  - JP · trojan · 59e671
+  - US · trojan · 766759
+  - CA · trojan · d97c14
+  - DE · trojan · 4a6034
+  - MY · trojan · f10607
+  - TW · trojan · 2fdb70
+  - PL · trojan · 130080
+  - JP · trojan · 03c340
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

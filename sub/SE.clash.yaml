@@ -1,0 +1,337 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: SE · vless · e5e16f
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: edge
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: SE · vless · d91a13
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: SE · vmess · 0c4ccb
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: SE · vless · c022d2
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  tls: true
+  servername: pl2.omgcloud.ru
+  alpn:
+  - http/1.1
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: SE · vless · 8bb584
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  type: vless
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  tls: true
+  servername: pl2.omgcloud.ru
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: SE · vless · 9efa91
+  server: 62.93.166.164
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SE · vmess · 78848a
+  server: 62.93.166.180
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: SE · vless · e86bd9
+  server: 62.93.166.168
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SE · vless · 8fa68f
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: SE · ss · 1af39d
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SE · vmess · 11d993
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: SE · vless · ea3b40
+  server: 62.93.166.155
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SE · vmess · 12621d
+  server: 62.93.166.169
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: SE · vmess · 5a1c05
+  server: 62.93.166.148
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: SE · vless · 354f4d
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: SE · vless · 11ac98
+  server: 3654ecg.fi7.lindqvist.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  tls: true
+  servername: 3654ecg.fi7.lindqvist.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 8x_fSaJJ8swtsnA_mE9hIkNDtKXwkjezZokIXQIuy1U
+    short-id: e9ee1fd56366a36f
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 540abbb76c85
+- name: SE · ss · 78a10f
+  server: 164.37.216.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: SE · vless · 981808
+  server: 164.37.216.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SE · vless · 36ce8a
+  server: da5ed1t.de25.rushfield.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  tls: true
+  servername: da5ed1t.de25.rushfield.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -zkw2ExYFRH7XLtbOcFdXUbRKDfHinIyaF6GhEasQxQ
+    short-id: caaa989de5ed55ca
+- name: SE · vless · d48e73
+  server: 6ff5f9t.fi7.lindqvist.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  tls: true
+  servername: 6ff5f9t.fi7.lindqvist.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+    short-id: 057e3af4c6596d4b
+- name: SE · vless · 914d32
+  server: 3077a4g.de25.rushfield.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  tls: true
+  servername: 3077a4g.de25.rushfield.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: LBj7NMS-AM_v_ZkzKa33E6FWaeZXbRXjdeWloJVrjzo
+    short-id: 55af82cbb4b3964f
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ac7fa245d92a
+- name: SE · vless · 3478e6
+  server: 61357ag.nl20.corvelin.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  tls: true
+  servername: 61357ag.nl20.corvelin.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: F6aQn5wKlHz7nbnK62TyLiB1JEt2hYEi0M_K6fA4IRE
+    short-id: 3d9709f5d4683018
+  network: grpc
+  grpc-opts:
+    grpc-service-name: '170014807892'
+- name: SE · vless · af023a
+  server: cb7fe6t.nl20.corvelin.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
+  tls: true
+  servername: cb7fe6t.nl20.corvelin.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: L2OseLqWMES2V7r4rFBVYOsjSaavqnaSXBfZuv6oUmk
+    short-id: 82acf59068106386
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - SE · vless · e5e16f
+  - SE · vless · d91a13
+  - SE · vmess · 0c4ccb
+  - SE · vless · c022d2
+  - SE · vless · 8bb584
+  - SE · vless · 9efa91
+  - SE · vmess · 78848a
+  - SE · vless · e86bd9
+  - SE · vless · 8fa68f
+  - SE · ss · 1af39d
+  - SE · vmess · 11d993
+  - SE · vless · ea3b40
+  - SE · vmess · 12621d
+  - SE · vmess · 5a1c05
+  - SE · vless · 354f4d
+  - SE · vless · 11ac98
+  - SE · ss · 78a10f
+  - SE · vless · 981808
+  - SE · vless · 36ce8a
+  - SE · vless · d48e73
+  - SE · vless · 914d32
+  - SE · vless · 3478e6
+  - SE · vless · af023a
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - SE · vless · e5e16f
+  - SE · vless · d91a13
+  - SE · vmess · 0c4ccb
+  - SE · vless · c022d2
+  - SE · vless · 8bb584
+  - SE · vless · 9efa91
+  - SE · vmess · 78848a
+  - SE · vless · e86bd9
+  - SE · vless · 8fa68f
+  - SE · ss · 1af39d
+  - SE · vmess · 11d993
+  - SE · vless · ea3b40
+  - SE · vmess · 12621d
+  - SE · vmess · 5a1c05
+  - SE · vless · 354f4d
+  - SE · vless · 11ac98
+  - SE · ss · 78a10f
+  - SE · vless · 981808
+  - SE · vless · 36ce8a
+  - SE · vless · d48e73
+  - SE · vless · 914d32
+  - SE · vless · 3478e6
+  - SE · vless · af023a
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

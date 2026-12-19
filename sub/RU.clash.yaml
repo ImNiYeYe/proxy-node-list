@@ -1,0 +1,142 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: RU · vless · 9696fc
+  server: 147.45.61.144
+  port: 443
+  udp: true
+  type: vless
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
+  flow: xtls-rprx-vision
+  tls: true
+  servername: s2.frenchymyrsep.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+- name: RU · vless · ab2899
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+- name: RU · vless · 98f1d2
+  server: 188.130.233.23
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: loravu.karzino-connected.com
+  client-fingerprint: firefox
+- name: RU · vless · f3567d
+  server: smallyak.com
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: RU · vless · 34806d
+  server: cdn.playremote.stream
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: cdn.playremote.stream
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: RU · vless · e626f3
+  server: 157.22.192.233
+  port: 443
+  udp: true
+  type: vless
+  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.wildberries.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
+    short-id: 843f1527bf032568
+- name: RU · vless · 2979d3
+  server: 188.225.84.213
+  port: 443
+  udp: true
+  type: vless
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ok.ru
+  client-fingerprint: edge
+  reality-opts:
+    public-key: pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs
+    short-id: 8c0c9c38452f4c74
+- name: RU · vless · df4924
+  server: 212.109.218.189
+  port: 443
+  udp: true
+  type: vless
+  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.lenovo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
+    short-id: 0c203e78519eb899
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - RU · vless · 9696fc
+  - RU · vless · ab2899
+  - RU · vless · 98f1d2
+  - RU · vless · f3567d
+  - RU · vless · 34806d
+  - RU · vless · e626f3
+  - RU · vless · 2979d3
+  - RU · vless · df4924
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - RU · vless · 9696fc
+  - RU · vless · ab2899
+  - RU · vless · 98f1d2
+  - RU · vless · f3567d
+  - RU · vless · 34806d
+  - RU · vless · e626f3
+  - RU · vless · 2979d3
+  - RU · vless · df4924
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

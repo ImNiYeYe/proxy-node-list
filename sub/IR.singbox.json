@@ -1,0 +1,77 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "IR · vless · 5e3aaf",
+        "IR · ss · 50f644"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "IR · vless · 5e3aaf",
+        "IR · ss · 50f644"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "IR · vless · 5e3aaf",
+      "server": "31.59.169.9",
+      "server_port": 8443,
+      "uuid": "5b422ca3-79c1-489e-bf54-f9cfa937749d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "de1.seliora.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8",
+          "short_id": "7f3a9c1e5b8d2460"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IR · ss · 50f644",
+      "server": "pishshot.fusetea.ir",
+      "server_port": 2222,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qTsIDP4vH2WH_1tKRoihIDiMk48IPDaB"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

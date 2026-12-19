@@ -1,0 +1,266 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: IE · ss · eaeb7f
+  server: 20.238.51.151
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: YR8C5nVB4BGgE9RC
+- name: IE · vmess · 20c7a4
+  server: 149.34.243.244
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: IE · vless · 60ca07
+  server: 151.245.149.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: IE · vmess · c17d7f
+  server: 151.245.149.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: IE · vmess · cf4afa
+  server: 151.245.149.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: IE · vless · 00c93e
+  server: 212.80.221.206
+  port: 3939
+  udp: true
+  type: vless
+  uuid: 09f985f1-ce18-4aca-b524-9ec55f089e04
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ai.android
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+- name: IE · ss · 6cb326
+  server: 151.245.149.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IE · vless · 8395f7
+  server: zibanabz.jonsonvip.ir
+  port: 3939
+  udp: true
+  type: vless
+  uuid: 09f985f1-ce18-4aca-b524-9ec55f089e04
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ai.android
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+- name: IE · ss · 9b39fc
+  server: 54.247.16.233
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: EXsJdNjG7o5iWAZ9zRA4o/xpy2IIgeh8MJFdTDiOcjM=
+- name: IE · ss · bd3993
+  server: 34.248.221.182
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · ae1fca
+  server: 3.252.202.155
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: nMfjVfnaPLK2iOTN9+3flDka1ZouMGN4IWK7YNYxAF4=
+- name: IE · ss · f92bb8
+  server: 3.252.124.239
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · 6c5d65
+  server: 63.35.162.253
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · de29dc
+  server: 54.194.31.254
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · 23d648
+  server: 46.137.39.8
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: f+owSIRSImB6o3fYH0GimW5ASEHIpBLOz03VfHd8Sxw=
+- name: IE · ss · ed46ff
+  server: 54.77.246.189
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: BP1iKraGsh6AGVVqWWymOzJGqjWmRyFrOtZBe+vA+Lo=
+- name: IE · ss · 8cbeaf
+  server: 54.247.44.246
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · ef9031
+  server: 3.250.68.83
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · fc83eb
+  server: 63.32.56.237
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · df5a22
+  server: 3.250.41.2
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA=
+- name: IE · ss · ca3230
+  server: 3.250.10.240
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: mb6KeGSEgVq/rwEX4CtjrWELOepdsgBojZyWwQ+P+hM=
+- name: IE · ss · 7b8dc7
+  server: 3.250.78.235
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4=
+- name: IE · ss · 536b16
+  server: 18.203.102.235
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: IE · ss · e2511a
+  server: 54.247.42.13
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 7HstuAK3+nvYIrIEPhfqX4XZ/dZg1+jpegsA44CYfMI=
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - IE · ss · eaeb7f
+  - IE · vmess · 20c7a4
+  - IE · vless · 60ca07
+  - IE · vmess · c17d7f
+  - IE · vmess · cf4afa
+  - IE · vless · 00c93e
+  - IE · ss · 6cb326
+  - IE · vless · 8395f7
+  - IE · ss · 9b39fc
+  - IE · ss · bd3993
+  - IE · ss · ae1fca
+  - IE · ss · f92bb8
+  - IE · ss · 6c5d65
+  - IE · ss · de29dc
+  - IE · ss · 23d648
+  - IE · ss · ed46ff
+  - IE · ss · 8cbeaf
+  - IE · ss · ef9031
+  - IE · ss · fc83eb
+  - IE · ss · df5a22
+  - IE · ss · ca3230
+  - IE · ss · 7b8dc7
+  - IE · ss · 536b16
+  - IE · ss · e2511a
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - IE · ss · eaeb7f
+  - IE · vmess · 20c7a4
+  - IE · vless · 60ca07
+  - IE · vmess · c17d7f
+  - IE · vmess · cf4afa
+  - IE · vless · 00c93e
+  - IE · ss · 6cb326
+  - IE · vless · 8395f7
+  - IE · ss · 9b39fc
+  - IE · ss · bd3993
+  - IE · ss · ae1fca
+  - IE · ss · f92bb8
+  - IE · ss · 6c5d65
+  - IE · ss · de29dc
+  - IE · ss · 23d648
+  - IE · ss · ed46ff
+  - IE · ss · 8cbeaf
+  - IE · ss · ef9031
+  - IE · ss · fc83eb
+  - IE · ss · df5a22
+  - IE · ss · ca3230
+  - IE · ss · 7b8dc7
+  - IE · ss · 536b16
+  - IE · ss · e2511a
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy
