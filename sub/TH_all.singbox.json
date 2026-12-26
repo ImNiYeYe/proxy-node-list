@@ -1,0 +1,81 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "TH · vless · 0de13d",
+        "TH · vmess · fe599e"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "TH · vless · 0de13d",
+        "TH · vmess · fe599e"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "TH · vless · 0de13d",
+      "server": "119.59.98.52",
+      "server_port": 443,
+      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A",
+          "short_id": "a6d88500078b6e0e"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "TH · vmess · fe599e",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/111"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

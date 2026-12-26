@@ -1,0 +1,211 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "BR · vless · 954713",
+        "BR · vless · af4009",
+        "BR · vmess · 053014",
+        "BR · vmess · 1562bd",
+        "BR · hysteria2 · ec0ab9",
+        "BR · ss · d5a5e0",
+        "BR · vless · be5410",
+        "BR · vless · a4bc2c",
+        "BR · vless · b52749"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "BR · vless · 954713",
+        "BR · vless · af4009",
+        "BR · vmess · 053014",
+        "BR · vmess · 1562bd",
+        "BR · hysteria2 · ec0ab9",
+        "BR · ss · d5a5e0",
+        "BR · vless · be5410",
+        "BR · vless · a4bc2c",
+        "BR · vless · b52749"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · 954713",
+      "server": "179.236.128.18",
+      "server_port": 8443,
+      "uuid": "e7884460-64ad-42d0-895d-119464e309b5",
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "cli3495.de2-vk6.wcloud.su",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · af4009",
+      "server": "177.3.214.49",
+      "server_port": 443,
+      "uuid": "eb61cd28-3131-412d-9948-68c79f178815",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "idjb.pashalloh.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY",
+          "short_id": "da4d87fa"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "BR · vmess · 053014",
+      "server": "103.14.27.207",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "BR · vmess · 1562bd",
+      "server": "103.88.232.55",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "BR · hysteria2 · ec0ab9",
+      "server": "134.65.224.86",
+      "server_port": 33000,
+      "password": "21a94b87-449a-4542-8537-af5f97599d5b",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy1.kipfel.dev"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "BR · ss · d5a5e0",
+      "server": "103.14.27.239",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · be5410",
+      "server": "179.236.128.86",
+      "server_port": 443,
+      "uuid": "e7884460-64ad-42d0-895d-119464e309b5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cli3211.ch2-dlw31.wcloud.su",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU",
+          "short_id": "5e482e2e95764cee"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · a4bc2c",
+      "server": "179.236.128.86",
+      "server_port": 8443,
+      "uuid": "e7884460-64ad-42d0-895d-119464e309b5",
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "cli3211.ch2-dlw31.wcloud.su",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BR · vless · b52749",
+      "server": "201.24.113.15",
+      "server_port": 7443,
+      "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
+      "transport": {
+        "type": "ws",
+        "path": "/api",
+        "headers": {
+          "Host": "rockdash113.argonaft2.online"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "rockdash113.argonaft2.online"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

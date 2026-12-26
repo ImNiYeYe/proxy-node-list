@@ -1,0 +1,431 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "IE · vless · 00f2f8",
+        "IE · vless · 69a90b",
+        "IE · vless · 2b1b6c",
+        "IE · vless · 5f68de",
+        "IE · vless · c78a28",
+        "IE · vless · 900c42",
+        "IE · vless · 1366bc",
+        "IE · ss · abf58f",
+        "IE · vmess · 20f415",
+        "IE · vless · e59220",
+        "IE · vmess · cf4afa",
+        "IE · vless · 60ca07",
+        "IE · ss · e32541",
+        "IE · vless · 8d4f69",
+        "IE · ss · 10ced8",
+        "IE · ss · 363443",
+        "IE · ss · 10814f",
+        "IE · ss · 42b8e3",
+        "IE · ss · 2f8e13",
+        "IE · ss · 880d3d",
+        "IE · ss · 719d92",
+        "IE · ss · 5e527a",
+        "IE · vless · 938f45"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "IE · vless · 00f2f8",
+        "IE · vless · 69a90b",
+        "IE · vless · 2b1b6c",
+        "IE · vless · 5f68de",
+        "IE · vless · c78a28",
+        "IE · vless · 900c42",
+        "IE · vless · 1366bc",
+        "IE · ss · abf58f",
+        "IE · vmess · 20f415",
+        "IE · vless · e59220",
+        "IE · vmess · cf4afa",
+        "IE · vless · 60ca07",
+        "IE · ss · e32541",
+        "IE · vless · 8d4f69",
+        "IE · ss · 10ced8",
+        "IE · ss · 363443",
+        "IE · ss · 10814f",
+        "IE · ss · 42b8e3",
+        "IE · ss · 2f8e13",
+        "IE · ss · 880d3d",
+        "IE · ss · 719d92",
+        "IE · ss · 5e527a",
+        "IE · vless · 938f45"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 00f2f8",
+      "server": "34.255.236.200",
+      "server_port": 443,
+      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws23-5f99.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 69a90b",
+      "server": "3.248.159.87",
+      "server_port": 443,
+      "uuid": "50a6b5fc-c9f5-47f3-a419-d5f130afc5d9",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws14-9484.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 2b1b6c",
+      "server": "52.210.159.34",
+      "server_port": 443,
+      "uuid": "9dd9257b-60a9-4f6d-82e8-a24674aa1f86",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=s6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws77-6ead.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 5f68de",
+      "server": "aws14-9484.ir-learn.com",
+      "server_port": 443,
+      "uuid": "50a6b5fc-c9f5-47f3-a419-d5f130afc5d9",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws14-9484.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · c78a28",
+      "server": "54.77.118.105",
+      "server_port": 443,
+      "uuid": "23edfcca-b804-4fbf-a284-f54ca645192c",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws50-3e74.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 900c42",
+      "server": "63.33.112.153",
+      "server_port": 443,
+      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws95-03d6.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 1366bc",
+      "server": "149.33.28.231",
+      "server_port": 443,
+      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
+          "short_id": "6a6680c01e3f601a"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · abf58f",
+      "server": "151.245.149.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "IE · vmess · 20f415",
+      "server": "151.245.149.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · e59220",
+      "server": "151.245.149.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "IE · vmess · cf4afa",
+      "server": "151.245.149.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 60ca07",
+      "server": "151.245.149.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · e32541",
+      "server": "54.155.81.210",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "SRAIiClAipYSIfxmEaHg0+2BUgIHkAsUt1rq4HUUAK8="
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 8d4f69",
+      "server": "aws32-6220.ir-learn.com",
+      "server_port": 443,
+      "uuid": "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws32-6220.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 10ced8",
+      "server": "108.130.105.186",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "v0Ulk9E2exgqPlvC83JQsahRsTMKDpZvpaKBGHq8yGs="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 363443",
+      "server": "52.213.84.75",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "X21u40kBD4mgN2RxCnWiLr1iNGpHRC+pXYtEvGsJZgg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 10814f",
+      "server": "52.31.5.193",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "EFwUbygTLgCW0PSW0hmx/at6Hr9cv6zD89N3nE0Ki64="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 42b8e3",
+      "server": "34.245.200.160",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "dCb7kA7ZnSqvpRih9nPrKXEk+VLxponXcaDlsw9gnTo="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 2f8e13",
+      "server": "54.247.204.119",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "HD5Ymi7yE8XPpG1WXEEyZyy/jLCQeVdwpNfCWbKN7rU="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 880d3d",
+      "server": "108.129.235.95",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "C1x3Ctb6zh3a8Q4XdzzysSfljLpV53eIEn4MKj71CoQ="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 719d92",
+      "server": "108.130.99.113",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "I93wFuJExzHqGU4ITlMnP2hBDGdPKfbySEzIc8bW2qY="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "IE · ss · 5e527a",
+      "server": "34.241.165.3",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "wqQZDgolBor+v/q5Ylw1tyTJQqRxp5qkH+YRcZANBGI="
+    },
+    {
+      "type": "vless",
+      "tag": "IE · vless · 938f45",
+      "server": "40.180.36.153",
+      "server_port": 443,
+      "uuid": "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4",
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "aws32-6220.ir-learn.com",
+        "alpn": [
+          "http/1.1"
+        ]
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

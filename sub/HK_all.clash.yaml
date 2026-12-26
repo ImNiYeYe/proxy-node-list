@@ -1,0 +1,1619 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: HK · vmess · 4a250d
+  server: 92.113.194.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · 9439c8
+  server: 92.113.194.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · 7242df
+  server: 92.113.194.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 4bcea9
+  server: 92.113.194.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 663cf9
+  server: 92.113.194.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vless · 5120c9
+  server: 92.113.194.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · ss · 8df695
+  server: 92.113.194.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vless · 00ab3e
+  server: 151.242.20.34
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · 0dccde
+  server: 151.242.20.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 522775
+  server: 151.242.20.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · ss · 120c3f
+  server: 151.242.20.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · 53daca
+  server: 151.242.20.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 424e2e
+  server: 151.242.20.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · ss · 4abd00
+  server: 151.242.20.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · f53b9f
+  server: 151.242.20.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 65039b
+  server: 151.242.20.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 117c6f
+  server: 151.242.20.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 22d06e
+  server: 151.242.20.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · beb91b
+  server: 151.242.20.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · 466f62
+  server: 151.242.20.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · ae816d
+  server: 151.242.20.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 9a67f2
+  server: 151.242.20.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · a11da3
+  server: 151.242.20.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vless · ebe9a0
+  server: 38.207.136.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+- name: HK · vless · 857bb1
+  server: 82.47.148.34
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · 654179
+  server: 82.47.148.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · 8fdb93
+  server: 82.47.148.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vless · 687c12
+  server: 82.47.148.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · 9dba08
+  server: 82.47.148.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · b61c97
+  server: 82.47.148.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · c13986
+  server: 82.47.148.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 43e826
+  server: 82.47.148.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 4ea595
+  server: 82.47.148.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · ss · dc370b
+  server: 82.47.148.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · e4a456
+  server: 82.47.148.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 21716e
+  server: 82.47.148.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · c965b8
+  server: 82.47.148.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · 2280f0
+  server: 82.47.148.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · adc9db
+  server: 82.47.148.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · 6e6057
+  server: 95.134.118.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · a05295
+  server: 95.134.118.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · 2e5158
+  server: 95.134.118.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vless · fdc59d
+  server: 95.134.118.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · 2c719a
+  server: 95.134.118.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 8cd3be
+  server: 95.134.118.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vmess · b5b834
+  server: 212.60.154.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · e8dda1
+  server: 212.60.154.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 82ceec
+  server: 212.60.154.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vless · 89b58b
+  server: 212.60.154.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · ss · 1b65c4
+  server: 212.60.154.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · 6c81cd
+  server: 212.60.154.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · ss · 763b57
+  server: 212.60.154.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · 5c230a
+  server: 212.60.154.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 226dc6
+  server: 154.64.249.76
+  port: 443
+  udp: true
+  type: vless
+  uuid: 906814df-0fa2-4c20-b061-d5c1a2131bdb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: liangyan.top
+  client-fingerprint: chrome
+- name: HK · ss · 5f9ff7
+  server: 91.124.168.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vless · ddf05e
+  server: 187.54.52.254
+  port: 15670
+  udp: true
+  type: vless
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.lovelive-anime.jp
+  client-fingerprint: ios
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: d405e0cb146f67f2
+- name: HK · vmess · 2edaed
+  server: 91.124.168.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vmess · 8c0bc0
+  server: 91.124.168.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 66068c
+  server: vzxvfld2e.szf-797q4z0thq1j-node.552213.xyz
+  port: 2105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 4c3aa0
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+- name: HK · ss · 9a0dca
+  server: 91.124.168.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK · vmess · e7f5af
+  server: 91.124.168.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 9b3e1a
+  server: 91.124.168.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vless · 950f5d
+  server: 181.215.18.22
+  port: 443
+  udp: true
+  type: vless
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: fac2b6838ebd77f9
+- name: HK · vless · d091ed
+  server: 103.112.70.144
+  port: 43812
+  udp: true
+  type: vless
+  uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
+  tls: true
+  servername: de.jetstoreapp.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vJz_VJOY2yUq045ZAp4zd1xiD1_Z95lfr60c3-iulFA
+    short-id: 74d2306dfa48ad69
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 359506367b77
+- name: HK · vmess · fa946b
+  server: 91.124.168.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: HK · vless · 9ad27d
+  server: 91.124.168.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: HK · vless · 161c1f
+  server: 103.112.70.144
+  port: 51812
+  udp: true
+  type: vless
+  uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
+  tls: true
+  servername: lt.jetstoreapp.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aCv8AWKo4IHBI5MfpIhcE-13v6UA2fZrlqtVb0Ye4gw
+    short-id: 979bdae065ce88f5
+  network: grpc
+  grpc-opts:
+    grpc-service-name: a011cbbf93c9
+- name: HK · vless · 6daeda
+  server: l829ixj4e.szf-797q4z0thq1j-node.552213.xyz
+  port: 3105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 0b501e
+  server: tkun94xoe.szf-797q4z0thq1j-node.552213.xyz
+  port: 10105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 27947a
+  server: lawmil88e.szf-797q4z0thq1j-node.552213.xyz
+  port: 10105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 7d2cad
+  server: 82.24.145.119
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 8cc3e3t.us14.garnetvale.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- name: HK · vless · 61ec73
+  server: cyhwh07we.szf-797q4z0thq1j-node.552213.xyz
+  port: 3105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 1472a3
+  server: xmhi8txoe.szf-797q4z0thq1j-node.552213.xyz
+  port: 3105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 090c96
+  server: vs11ulere.szf-797q4z0thq1j-node.552213.xyz
+  port: 10105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 67e92b
+  server: txt4dkpde.szf-797q4z0thq1j-node.552213.xyz
+  port: 4105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 358a73
+  server: mj0r1blce.szf-797q4z0thq1j-node.552213.xyz
+  port: 7105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 9ac767
+  server: rbjr1rbve.szf-797q4z0thq1j-node.552213.xyz
+  port: 7105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · df0b71
+  server: 103.238.227.211
+  port: 21002
+  udp: true
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+- name: HK · vless · 4c03de
+  server: 103.238.227.211
+  port: 21004
+  udp: true
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 2f34703f16523c80
+- name: HK · vless · 3e469e
+  server: d6lhay6se.szf-797q4z0thq1j-node.552213.xyz
+  port: 12105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · bb8e2d
+  server: git9i35ue.szf-797q4z0thq1j-node.552213.xyz
+  port: 12105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · d36909
+  server: 2ny35wm3e.szf-797q4z0thq1j-node.552213.xyz
+  port: 5105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · f4698f
+  server: t9bn3x2ge.szf-797q4z0thq1j-node.552213.xyz
+  port: 5105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 962b28
+  server: fu6s73zve.szf-797q4z0thq1j-node.552213.xyz
+  port: 7105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 8677e3
+  server: 103.112.70.144
+  port: 35812
+  udp: true
+  type: vless
+  uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
+  tls: true
+  servername: jp.jetstoreapp.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk
+    short-id: 9323df4cb9e0842a
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5eb5c18502f0
+- name: HK · vless · 5ed5a4
+  server: emoghc40e.szf-797q4z0thq1j-node.552213.xyz
+  port: 11105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 8e3446
+  server: 13.141.51.2
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 04535dt.us8.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
+    short-id: ba2a3dce62b99092
+- name: HK · vless · 6bd62b
+  server: fuen7vxne.szf-797q4z0thq1j-node.552213.xyz
+  port: 6105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · b61407
+  server: wzxt0w69e.szf-797q4z0thq1j-node.552213.xyz
+  port: 26105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 42db1b
+  server: 442xp7f3e.szf-797q4z0thq1j-node.552213.xyz
+  port: 21105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 243409
+  server: b0mqolfse.szf-797q4z0thq1j-node.552213.xyz
+  port: 21105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · c30ba3
+  server: ug19c59le.szf-797q4z0thq1j-node.552213.xyz
+  port: 22105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · b53298
+  server: c6afkw87e.szf-797q4z0thq1j-node.552213.xyz
+  port: 36105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · be7151
+  server: kgaizo5ze.szf-797q4z0thq1j-node.552213.xyz
+  port: 36105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 94f7fb
+  server: x0ro314ye.szf-797q4z0thq1j-node.552213.xyz
+  port: 16105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 8fb046
+  server: kqfpwq44e.szf-797q4z0thq1j-node.552213.xyz
+  port: 16105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · bcbd13
+  server: 3jhu2nk0e.szf-797q4z0thq1j-node.552213.xyz
+  port: 16105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · a52dfe
+  server: gq81b4nbe.szf-797q4z0thq1j-node.552213.xyz
+  port: 15105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 56e369
+  server: d5nxp49ee.szf-797q4z0thq1j-node.552213.xyz
+  port: 15105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 7034b2
+  server: o1jd96qme.szf-797q4z0thq1j-node.552213.xyz
+  port: 30105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · a5362a
+  server: etaifd4qe.szf-797q4z0thq1j-node.552213.xyz
+  port: 33105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 2f19cd
+  server: 2dqmf90se.szf-797q4z0thq1j-node.552213.xyz
+  port: 34105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 91b3ab
+  server: wz8j2304e.szf-797q4z0thq1j-node.552213.xyz
+  port: 34105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 816940
+  server: o0oh5o9te.szf-797q4z0thq1j-node.552213.xyz
+  port: 33105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 4abdf6
+  server: z2sg0ezje.szf-797q4z0thq1j-node.552213.xyz
+  port: 15105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 8d5903
+  server: 877mdj3de.szf-797q4z0thq1j-node.552213.xyz
+  port: 34105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 9adbec
+  server: xz16yg7qe.szf-797q4z0thq1j-node.552213.xyz
+  port: 32105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 12d9cd
+  server: szk8zux2e.szf-797q4z0thq1j-node.552213.xyz
+  port: 32105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vmess · f4f60d
+  server: 156.245.232.239
+  port: 35043
+  udp: true
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
+- name: HK · ss · 7a61e6
+  server: 38.207.142.92
+  port: 3443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: HK · hysteria2 · 4b2256
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: HK · hysteria2 · d45609
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2ð¨ð³
+  skip-cert-verify: true
+- name: HK · vless · 163d63
+  server: 91.199.84.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: ekb.eg
+- name: HK · vmess · 75abaf
+  server: 95.134.118.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+- name: HK · vless · 9ccf66
+  server: hrw49yvte.szf-797q4z0thq1j-node.552213.xyz
+  port: 29105
+  udp: true
+  type: vless
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  flow: xtls-rprx-vision
+  tls: true
+  servername: makona.is
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+- name: HK · vless · 2acf88
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+- name: HK · vless · 078adf
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+- name: HK · vless · d39b0d
+  server: 191.223.39.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: www.17173.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: HK · vless · d635e6
+  server: 191.223.39.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - HK · vmess · 4a250d
+  - HK · ss · 9439c8
+  - HK · vmess · 7242df
+  - HK · vmess · 4bcea9
+  - HK · vless · 663cf9
+  - HK · vless · 5120c9
+  - HK · ss · 8df695
+  - HK · vless · 00ab3e
+  - HK · vmess · 0dccde
+  - HK · vless · 522775
+  - HK · ss · 120c3f
+  - HK · vmess · 53daca
+  - HK · vless · 424e2e
+  - HK · ss · 4abd00
+  - HK · vmess · f53b9f
+  - HK · vmess · 65039b
+  - HK · vmess · 117c6f
+  - HK · vless · 22d06e
+  - HK · vmess · beb91b
+  - HK · ss · 466f62
+  - HK · vmess · ae816d
+  - HK · vmess · 9a67f2
+  - HK · ss · a11da3
+  - HK · vless · ebe9a0
+  - HK · vless · 857bb1
+  - HK · vmess · 654179
+  - HK · ss · 8fdb93
+  - HK · vless · 687c12
+  - HK · vmess · 9dba08
+  - HK · vmess · b61c97
+  - HK · vmess · c13986
+  - HK · vmess · 43e826
+  - HK · vless · 4ea595
+  - HK · ss · dc370b
+  - HK · vmess · e4a456
+  - HK · vmess · 21716e
+  - HK · vless · c965b8
+  - HK · vmess · 2280f0
+  - HK · ss · adc9db
+  - HK · vmess · 6e6057
+  - HK · vmess · a05295
+  - HK · ss · 2e5158
+  - HK · vless · fdc59d
+  - HK · vmess · 2c719a
+  - HK · vless · 8cd3be
+  - HK · vmess · b5b834
+  - HK · vmess · e8dda1
+  - HK · vless · 82ceec
+  - HK · vless · 89b58b
+  - HK · ss · 1b65c4
+  - HK · vmess · 6c81cd
+  - HK · ss · 763b57
+  - HK · vmess · 5c230a
+  - HK · vless · 226dc6
+  - HK · ss · 5f9ff7
+  - HK · vless · ddf05e
+  - HK · vmess · 2edaed
+  - HK · vmess · 8c0bc0
+  - HK · vless · 66068c
+  - HK · vless · 4c3aa0
+  - HK · ss · 9a0dca
+  - HK · vmess · e7f5af
+  - HK · vless · 9b3e1a
+  - HK · vless · 950f5d
+  - HK · vless · d091ed
+  - HK · vmess · fa946b
+  - HK · vless · 9ad27d
+  - HK · vless · 161c1f
+  - HK · vless · 6daeda
+  - HK · vless · 0b501e
+  - HK · vless · 27947a
+  - HK · vless · 7d2cad
+  - HK · vless · 61ec73
+  - HK · vless · 1472a3
+  - HK · vless · 090c96
+  - HK · vless · 67e92b
+  - HK · vless · 358a73
+  - HK · vless · 9ac767
+  - HK · vless · df0b71
+  - HK · vless · 4c03de
+  - HK · vless · 3e469e
+  - HK · vless · bb8e2d
+  - HK · vless · d36909
+  - HK · vless · f4698f
+  - HK · vless · 962b28
+  - HK · vless · 8677e3
+  - HK · vless · 5ed5a4
+  - HK · vless · 8e3446
+  - HK · vless · 6bd62b
+  - HK · vless · b61407
+  - HK · vless · 42db1b
+  - HK · vless · 243409
+  - HK · vless · c30ba3
+  - HK · vless · b53298
+  - HK · vless · be7151
+  - HK · vless · 94f7fb
+  - HK · vless · 8fb046
+  - HK · vless · bcbd13
+  - HK · vless · a52dfe
+  - HK · vless · 56e369
+  - HK · vless · 7034b2
+  - HK · vless · a5362a
+  - HK · vless · 2f19cd
+  - HK · vless · 91b3ab
+  - HK · vless · 816940
+  - HK · vless · 4abdf6
+  - HK · vless · 8d5903
+  - HK · vless · 9adbec
+  - HK · vless · 12d9cd
+  - HK · vmess · f4f60d
+  - HK · ss · 7a61e6
+  - HK · hysteria2 · 4b2256
+  - HK · hysteria2 · d45609
+  - HK · vless · 163d63
+  - HK · vmess · 75abaf
+  - HK · vless · 9ccf66
+  - HK · vless · 2acf88
+  - HK · vless · 078adf
+  - HK · vless · d39b0d
+  - HK · vless · d635e6
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - HK · vmess · 4a250d
+  - HK · ss · 9439c8
+  - HK · vmess · 7242df
+  - HK · vmess · 4bcea9
+  - HK · vless · 663cf9
+  - HK · vless · 5120c9
+  - HK · ss · 8df695
+  - HK · vless · 00ab3e
+  - HK · vmess · 0dccde
+  - HK · vless · 522775
+  - HK · ss · 120c3f
+  - HK · vmess · 53daca
+  - HK · vless · 424e2e
+  - HK · ss · 4abd00
+  - HK · vmess · f53b9f
+  - HK · vmess · 65039b
+  - HK · vmess · 117c6f
+  - HK · vless · 22d06e
+  - HK · vmess · beb91b
+  - HK · ss · 466f62
+  - HK · vmess · ae816d
+  - HK · vmess · 9a67f2
+  - HK · ss · a11da3
+  - HK · vless · ebe9a0
+  - HK · vless · 857bb1
+  - HK · vmess · 654179
+  - HK · ss · 8fdb93
+  - HK · vless · 687c12
+  - HK · vmess · 9dba08
+  - HK · vmess · b61c97
+  - HK · vmess · c13986
+  - HK · vmess · 43e826
+  - HK · vless · 4ea595
+  - HK · ss · dc370b
+  - HK · vmess · e4a456
+  - HK · vmess · 21716e
+  - HK · vless · c965b8
+  - HK · vmess · 2280f0
+  - HK · ss · adc9db
+  - HK · vmess · 6e6057
+  - HK · vmess · a05295
+  - HK · ss · 2e5158
+  - HK · vless · fdc59d
+  - HK · vmess · 2c719a
+  - HK · vless · 8cd3be
+  - HK · vmess · b5b834
+  - HK · vmess · e8dda1
+  - HK · vless · 82ceec
+  - HK · vless · 89b58b
+  - HK · ss · 1b65c4
+  - HK · vmess · 6c81cd
+  - HK · ss · 763b57
+  - HK · vmess · 5c230a
+  - HK · vless · 226dc6
+  - HK · ss · 5f9ff7
+  - HK · vless · ddf05e
+  - HK · vmess · 2edaed
+  - HK · vmess · 8c0bc0
+  - HK · vless · 66068c
+  - HK · vless · 4c3aa0
+  - HK · ss · 9a0dca
+  - HK · vmess · e7f5af
+  - HK · vless · 9b3e1a
+  - HK · vless · 950f5d
+  - HK · vless · d091ed
+  - HK · vmess · fa946b
+  - HK · vless · 9ad27d
+  - HK · vless · 161c1f
+  - HK · vless · 6daeda
+  - HK · vless · 0b501e
+  - HK · vless · 27947a
+  - HK · vless · 7d2cad
+  - HK · vless · 61ec73
+  - HK · vless · 1472a3
+  - HK · vless · 090c96
+  - HK · vless · 67e92b
+  - HK · vless · 358a73
+  - HK · vless · 9ac767
+  - HK · vless · df0b71
+  - HK · vless · 4c03de
+  - HK · vless · 3e469e
+  - HK · vless · bb8e2d
+  - HK · vless · d36909
+  - HK · vless · f4698f
+  - HK · vless · 962b28
+  - HK · vless · 8677e3
+  - HK · vless · 5ed5a4
+  - HK · vless · 8e3446
+  - HK · vless · 6bd62b
+  - HK · vless · b61407
+  - HK · vless · 42db1b
+  - HK · vless · 243409
+  - HK · vless · c30ba3
+  - HK · vless · b53298
+  - HK · vless · be7151
+  - HK · vless · 94f7fb
+  - HK · vless · 8fb046
+  - HK · vless · bcbd13
+  - HK · vless · a52dfe
+  - HK · vless · 56e369
+  - HK · vless · 7034b2
+  - HK · vless · a5362a
+  - HK · vless · 2f19cd
+  - HK · vless · 91b3ab
+  - HK · vless · 816940
+  - HK · vless · 4abdf6
+  - HK · vless · 8d5903
+  - HK · vless · 9adbec
+  - HK · vless · 12d9cd
+  - HK · vmess · f4f60d
+  - HK · ss · 7a61e6
+  - HK · hysteria2 · 4b2256
+  - HK · hysteria2 · d45609
+  - HK · vless · 163d63
+  - HK · vmess · 75abaf
+  - HK · vless · 9ccf66
+  - HK · vless · 2acf88
+  - HK · vless · 078adf
+  - HK · vless · d39b0d
+  - HK · vless · d635e6
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

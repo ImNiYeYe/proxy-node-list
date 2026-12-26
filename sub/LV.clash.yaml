@@ -1,0 +1,68 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: LV · vless · 84386e
+  server: 195.123.215.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 92d4c312-abe8-4a21-82bd-4d68bc9135d8
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kreativ.meadowlaneatelier.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c
+    short-id: 3306be60de417551
+- name: LV · vless · 727563
+  server: 46.28.64.160
+  port: 443
+  udp: true
+  type: vless
+  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
+    short-id: 532e18d89700dc9b
+- name: LV · vless · 770abb
+  server: 195.123.208.230
+  port: 443
+  udp: true
+  type: vless
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - LV · vless · 84386e
+  - LV · vless · 727563
+  - LV · vless · 770abb
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - LV · vless · 84386e
+  - LV · vless · 727563
+  - LV · vless · 770abb
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

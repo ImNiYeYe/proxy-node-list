@@ -1,0 +1,249 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "ID · ss · 07435f",
+        "ID · ss · 1dac31",
+        "ID · vmess · fc94eb",
+        "ID · vmess · 8951b0",
+        "ID · vless · 4c8c84",
+        "ID · vless · d5de4a",
+        "ID · vless · b88795",
+        "ID · vless · 06cabe",
+        "ID · vless · ffd228",
+        "ID · vless · f98d9e",
+        "ID · vless · 78f80e"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "ID · ss · 07435f",
+        "ID · ss · 1dac31",
+        "ID · vmess · fc94eb",
+        "ID · vmess · 8951b0",
+        "ID · vless · 4c8c84",
+        "ID · vless · d5de4a",
+        "ID · vless · b88795",
+        "ID · vless · 06cabe",
+        "ID · vless · ffd228",
+        "ID · vless · f98d9e",
+        "ID · vless · 78f80e"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ID · ss · 07435f",
+      "server": "31.59.70.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "ID · ss · 1dac31",
+      "server": "31.59.70.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "ID · vmess · fc94eb",
+      "server": "31.59.70.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "ID · vmess · 8951b0",
+      "server": "31.59.70.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · 4c8c84",
+      "server": "23.27.98.35",
+      "server_port": 443,
+      "uuid": "d50a4001-5263-4e79-be17-9a8e39aa2bcc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ins.burmy.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · d5de4a",
+      "server": "31.59.204.44",
+      "server_port": 443,
+      "uuid": "e5544327-834c-455a-9db5-2454c788fa17",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl1.static-s3.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nFJCJ2tvxLdLrc9G-O1laW8KDir5SDnaOTmYndVaOGQ",
+          "short_id": "7a3f9e2b1c8d4f6a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · b88795",
+      "server": "31.59.210.147",
+      "server_port": 8443,
+      "uuid": "3fa6efb6-559a-47b7-8706-cb9bd1223f29",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "elbpfad.guidedtours.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "R9ulHhgmJe2zrClwEyVKpnlhww25_ArueK-bk60dBmk",
+          "short_id": "62190344d76b526f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · 06cabe",
+      "server": "31.59.210.148",
+      "server_port": 2087,
+      "uuid": "3fa6efb6-559a-47b7-8706-cb9bd1223f29",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "amsterdam.langio.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "689h_orrmWfjS3synOW8kevjxCq6Kab9Qnv_TKshgmg",
+          "short_id": "52502834d7113c47"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · ffd228",
+      "server": "fr108.cedarcloud.site",
+      "server_port": 2087,
+      "uuid": "3fa6efb6-559a-47b7-8706-cb9bd1223f29",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lumiere.guidedtours.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LOhFcOZz4gXTkhyVtUTFfdmVeJNmsT4dByZvhjoSAVM",
+          "short_id": "05f7b57b006e4a45"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · f98d9e",
+      "server": "31.59.210.149",
+      "server_port": 2096,
+      "uuid": "3fa6efb6-559a-47b7-8706-cb9bd1223f29",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "eesti.langio.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vVwMig69G1V__VsAAy_l8bG92SVA7YpvkQXOSBfWAhA",
+          "short_id": "9766c77e011a49ab"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ID · vless · 78f80e",
+      "server": "31.58.191.140",
+      "server_port": 8443,
+      "uuid": "ddba5bcc-f901-4188-bdb1-a1e725463763",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc",
+          "short_id": "75add29ad308a69f"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

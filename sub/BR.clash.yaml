@@ -1,0 +1,142 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: BR · vless · 954713
+  server: 179.236.128.18
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e7884460-64ad-42d0-895d-119464e309b5
+  tls: true
+  servername: cli3495.de2-vk6.wcloud.su
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: BR · vless · af4009
+  server: 177.3.214.49
+  port: 443
+  udp: true
+  type: vless
+  uuid: eb61cd28-3131-412d-9948-68c79f178815
+  flow: xtls-rprx-vision
+  tls: true
+  servername: idjb.pashalloh.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY
+    short-id: da4d87fa
+- name: BR · vmess · 053014
+  server: 103.14.27.207
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: BR · vmess · 1562bd
+  server: 103.88.232.55
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: BR · hysteria2 · ec0ab9
+  server: 134.65.224.86
+  port: 33000
+  udp: true
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: hy1.kipfel.dev
+- name: BR · ss · d5a5e0
+  server: 103.14.27.239
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: BR · vless · be5410
+  server: 179.236.128.86
+  port: 443
+  udp: true
+  type: vless
+  uuid: e7884460-64ad-42d0-895d-119464e309b5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cli3211.ch2-dlw31.wcloud.su
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU
+    short-id: 5e482e2e95764cee
+- name: BR · vless · a4bc2c
+  server: 179.236.128.86
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e7884460-64ad-42d0-895d-119464e309b5
+  tls: true
+  servername: cli3211.ch2-dlw31.wcloud.su
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: BR · vless · b52749
+  server: 201.24.113.15
+  port: 7443
+  udp: true
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  tls: true
+  servername: rockdash113.argonaft2.online
+  network: ws
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - BR · vless · 954713
+  - BR · vless · af4009
+  - BR · vmess · 053014
+  - BR · vmess · 1562bd
+  - BR · hysteria2 · ec0ab9
+  - BR · ss · d5a5e0
+  - BR · vless · be5410
+  - BR · vless · a4bc2c
+  - BR · vless · b52749
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - BR · vless · 954713
+  - BR · vless · af4009
+  - BR · vmess · 053014
+  - BR · vmess · 1562bd
+  - BR · hysteria2 · ec0ab9
+  - BR · ss · d5a5e0
+  - BR · vless · be5410
+  - BR · vless · a4bc2c
+  - BR · vless · b52749
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

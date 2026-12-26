@@ -1,0 +1,188 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: CL · vless · 0878e3
+  server: 207.210.103.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: CL · ss · 417f64
+  server: 207.210.103.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CL · ss · e218d7
+  server: 207.210.103.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CL · vmess · f643c1
+  server: 207.210.103.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: CL · trojan · 1ccec1
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · f64414
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 3a8f00
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 3c083d
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 2a3be8
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 2dad7d
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: e2f2d48f-de70-4854-a877-61accde2ede8
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 33fcce
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 85b417
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 60647d
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 0247ea
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 0921b8
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: CL · trojan · 544327
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
+  sni: www.biliimg.com
+  skip-cert-verify: true
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - CL · vless · 0878e3
+  - CL · ss · 417f64
+  - CL · ss · e218d7
+  - CL · vmess · f643c1
+  - CL · trojan · 1ccec1
+  - CL · trojan · f64414
+  - CL · trojan · 3a8f00
+  - CL · trojan · 3c083d
+  - CL · trojan · 2a3be8
+  - CL · trojan · 2dad7d
+  - CL · trojan · 33fcce
+  - CL · trojan · 85b417
+  - CL · trojan · 60647d
+  - CL · trojan · 0247ea
+  - CL · trojan · 0921b8
+  - CL · trojan · 544327
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - CL · vless · 0878e3
+  - CL · ss · 417f64
+  - CL · ss · e218d7
+  - CL · vmess · f643c1
+  - CL · trojan · 1ccec1
+  - CL · trojan · f64414
+  - CL · trojan · 3a8f00
+  - CL · trojan · 3c083d
+  - CL · trojan · 2a3be8
+  - CL · trojan · 2dad7d
+  - CL · trojan · 33fcce
+  - CL · trojan · 85b417
+  - CL · trojan · 60647d
+  - CL · trojan · 0247ea
+  - CL · trojan · 0921b8
+  - CL · trojan · 544327
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

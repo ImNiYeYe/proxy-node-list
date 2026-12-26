@@ -1,0 +1,124 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: PH · vmess · 003c46
+  server: 217.119.143.10
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: PH · vless · 85de7d
+  server: 217.119.143.9
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: PH · vmess · da6858
+  server: 217.119.143.8
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: PH · vmess · 82331d
+  server: 217.119.143.17
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: PH · vless · 32047c
+  server: 217.119.143.18
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: PH · ss · 57e42b
+  server: 217.119.143.11
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: PH · ss · 01fda3
+  server: 217.119.143.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: PH · vless · a7eddd
+  server: 103.118.210.62
+  port: 25812
+  udp: true
+  type: vless
+  uuid: 1e8ba274-ed2a-4374-bab9-e0f4372af9a7
+  tls: true
+  servername: nl.jetstoreapp.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: YgSLUN90ily6rmi8gSpA1OsjBbLQwr37ENxuQEtvlk4
+    short-id: c14e067061c051e4
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ef908d70dd07
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - PH · vmess · 003c46
+  - PH · vless · 85de7d
+  - PH · vmess · da6858
+  - PH · vmess · 82331d
+  - PH · vless · 32047c
+  - PH · ss · 57e42b
+  - PH · ss · 01fda3
+  - PH · vless · a7eddd
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - PH · vmess · 003c46
+  - PH · vless · 85de7d
+  - PH · vmess · da6858
+  - PH · vmess · 82331d
+  - PH · vless · 32047c
+  - PH · ss · 57e42b
+  - PH · ss · 01fda3
+  - PH · vless · a7eddd
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

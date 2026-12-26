@@ -1,0 +1,102 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "BH · vless · 42a1b3",
+        "BH · vless · 7bdf78",
+        "BH · vless · b8afb6"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "BH · vless · 42a1b3",
+        "BH · vless · 7bdf78",
+        "BH · vless · b8afb6"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "BH · vless · 42a1b3",
+      "server": "38.54.2.249",
+      "server_port": 443,
+      "uuid": "0c2f6be2-2152-412f-8919-fb6d5ebecb33",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI",
+          "short_id": "77c67b671efb02c2"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BH · vless · 7bdf78",
+      "server": "212.2.34.190",
+      "server_port": 443,
+      "uuid": "5e080dc4-90ba-4cf1-b87b-cb6c1618c441",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "3f5607t.nl16.dunmore.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "BH · vless · b8afb6",
+      "server": "212.2.39.52",
+      "server_port": 443,
+      "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
+      "tls": {
+        "enabled": true,
+        "server_name": "8d3887t.nl25.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

@@ -1,0 +1,166 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: ID · ss · 07435f
+  server: 31.59.70.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ID · ss · 1dac31
+  server: 31.59.70.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ID · vmess · fc94eb
+  server: 31.59.70.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ID · vmess · 8951b0
+  server: 31.59.70.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ID · vless · 4c8c84
+  server: 23.27.98.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ins.burmy.xyz
+  client-fingerprint: chrome
+- name: ID · vless · d5de4a
+  server: 31.59.204.44
+  port: 443
+  udp: true
+  type: vless
+  uuid: e5544327-834c-455a-9db5-2454c788fa17
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl1.static-s3.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: nFJCJ2tvxLdLrc9G-O1laW8KDir5SDnaOTmYndVaOGQ
+    short-id: 7a3f9e2b1c8d4f6a
+- name: ID · vless · b88795
+  server: 31.59.210.147
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 3fa6efb6-559a-47b7-8706-cb9bd1223f29
+  flow: xtls-rprx-vision
+  tls: true
+  servername: elbpfad.guidedtours.online
+  client-fingerprint: qq
+  reality-opts:
+    public-key: R9ulHhgmJe2zrClwEyVKpnlhww25_ArueK-bk60dBmk
+    short-id: 62190344d76b526f
+- name: ID · vless · 06cabe
+  server: 31.59.210.148
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 3fa6efb6-559a-47b7-8706-cb9bd1223f29
+  flow: xtls-rprx-vision
+  tls: true
+  servername: amsterdam.langio.online
+  client-fingerprint: qq
+  reality-opts:
+    public-key: 689h_orrmWfjS3synOW8kevjxCq6Kab9Qnv_TKshgmg
+    short-id: 52502834d7113c47
+- name: ID · vless · ffd228
+  server: fr108.cedarcloud.site
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 3fa6efb6-559a-47b7-8706-cb9bd1223f29
+  flow: xtls-rprx-vision
+  tls: true
+  servername: lumiere.guidedtours.online
+  client-fingerprint: qq
+  reality-opts:
+    public-key: LOhFcOZz4gXTkhyVtUTFfdmVeJNmsT4dByZvhjoSAVM
+    short-id: 05f7b57b006e4a45
+- name: ID · vless · f98d9e
+  server: 31.59.210.149
+  port: 2096
+  udp: true
+  type: vless
+  uuid: 3fa6efb6-559a-47b7-8706-cb9bd1223f29
+  flow: xtls-rprx-vision
+  tls: true
+  servername: eesti.langio.online
+  client-fingerprint: qq
+  reality-opts:
+    public-key: vVwMig69G1V__VsAAy_l8bG92SVA7YpvkQXOSBfWAhA
+    short-id: 9766c77e011a49ab
+- name: ID · vless · 78f80e
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+    short-id: 75add29ad308a69f
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - ID · ss · 07435f
+  - ID · ss · 1dac31
+  - ID · vmess · fc94eb
+  - ID · vmess · 8951b0
+  - ID · vless · 4c8c84
+  - ID · vless · d5de4a
+  - ID · vless · b88795
+  - ID · vless · 06cabe
+  - ID · vless · ffd228
+  - ID · vless · f98d9e
+  - ID · vless · 78f80e
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - ID · ss · 07435f
+  - ID · ss · 1dac31
+  - ID · vmess · fc94eb
+  - ID · vmess · 8951b0
+  - ID · vless · 4c8c84
+  - ID · vless · d5de4a
+  - ID · vless · b88795
+  - ID · vless · 06cabe
+  - ID · vless · ffd228
+  - ID · vless · f98d9e
+  - ID · vless · 78f80e
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

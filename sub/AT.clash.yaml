@@ -1,0 +1,201 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: AT · ss · 4fa41c
+  server: 154.47.19.33
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: AT · vless · a18052
+  server: 152.53.33.156
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9056b54b-fee1-4c05-a7a2-bacfb296eb7a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.53.33.156
+- name: AT · vmess · c1de4c
+  server: 154.47.19.226
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: AT · vmess · 046ba0
+  server: 95.177.87.46
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: AT · ss · 69a133
+  server: 154.47.19.38
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: AT · vmess · 03439e
+  server: leviko-at9219.shopingggg.ir
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: AT · vless · 279e11
+  server: 154.47.19.45
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: AT · vmess · da6def
+  server: 95.177.87.56
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: AT · ss · bcc5ad
+  server: 154.47.19.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: AT · ss · fc7435
+  server: 154.47.19.43
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: AT · vless · b6d14f
+  server: 67.159.17.57
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4be71a5d-e218-4eff-9c03-314744957519
+  flow: xtls-rprx-vision
+  tls: true
+  servername: at01.importmsk.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
+    short-id: ''
+- name: AT · vmess · 341aa2
+  server: 95.177.87.46
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: AT · vless · 33adc3
+  server: 67.159.17.117
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4be71a5d-e218-4eff-9c03-314744957519
+  flow: xtls-rprx-vision
+  tls: true
+  servername: at02.importmsk.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
+    short-id: ''
+- name: AT · vless · 1fe0ab
+  server: 154.47.19.44
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: AT · ss · 431304
+  server: 152.53.1.57
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - AT · ss · 4fa41c
+  - AT · vless · a18052
+  - AT · vmess · c1de4c
+  - AT · vmess · 046ba0
+  - AT · ss · 69a133
+  - AT · vmess · 03439e
+  - AT · vless · 279e11
+  - AT · vmess · da6def
+  - AT · ss · bcc5ad
+  - AT · ss · fc7435
+  - AT · vless · b6d14f
+  - AT · vmess · 341aa2
+  - AT · vless · 33adc3
+  - AT · vless · 1fe0ab
+  - AT · ss · 431304
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - AT · ss · 4fa41c
+  - AT · vless · a18052
+  - AT · vmess · c1de4c
+  - AT · vmess · 046ba0
+  - AT · ss · 69a133
+  - AT · vmess · 03439e
+  - AT · vless · 279e11
+  - AT · vmess · da6def
+  - AT · ss · bcc5ad
+  - AT · ss · fc7435
+  - AT · vless · b6d14f
+  - AT · vmess · 341aa2
+  - AT · vless · 33adc3
+  - AT · vless · 1fe0ab
+  - AT · ss · 431304
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

@@ -1,0 +1,210 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: PL · vless · 363adb
+  server: 95.85.253.199
+  port: 443
+  udp: true
+  type: vless
+  uuid: 180f01b2-629a-475b-ac36-080e0155b44a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: lt.recloud.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zli_pfX8mw7Eiu2w7EjQ8IYQ1oVcTWxPZRmGJ_Fhals
+    short-id: 295cbd241c
+- name: PL · vless · e11255
+  server: 144.31.2.26
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0ddc8954-b7ea-4f61-8a4e-56d6341fcd41
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gmb2.khinikadze.com
+  client-fingerprint: qq
+  reality-opts:
+    public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
+    short-id: ''
+- name: PL · vmess · f569dd
+  server: 84.20.4.84
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: PL · ss · b20ad1
+  server: 84.20.4.84
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: PL · vless · a32318
+  server: 81.90.17.116
+  port: 777
+  udp: true
+  type: vless
+  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
+  tls: true
+  servername: it.nvidia.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
+    short-id: 8a0cce76
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: PL · hysteria2 · acfd6a
+  server: 91.211.27.231
+  port: 42848
+  udp: true
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+- name: PL · vless · 78090d
+  server: 45.198.0.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4b5006f0-824e-4b15-bb2f-348aeeb7a251
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4
+    short-id: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: PL · vless · 7d872c
+  server: 138.124.242.87
+  port: 10444
+  udp: true
+  type: vless
+  uuid: 96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f
+  tls: true
+  servername: docs.mediadocs.online
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api.v0e5d
+- name: PL · vmess · 7b68b1
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: PL · vless · 3ed077
+  server: 45.194.66.124
+  port: 9443
+  udp: true
+  type: vless
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sirnichki.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+- name: PL · vless · 9c8386
+  server: 45.194.66.117
+  port: 9443
+  udp: true
+  type: vless
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sirnichki.online
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: 4de271fe8843f745
+- name: PL · vless · fc211a
+  server: 45.198.0.90
+  port: 9443
+  udp: true
+  type: vless
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sirnichki.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+- name: PL · ss · 4bfb1b
+  server: 156.67.120.205
+  port: 51628
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+- name: PL · ss · e7f762
+  server: 31.77.143.194
+  port: 41697
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: wVLeGJNfDXwqQflLCSryq2
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - PL · vless · 363adb
+  - PL · vless · e11255
+  - PL · vmess · f569dd
+  - PL · ss · b20ad1
+  - PL · vless · a32318
+  - PL · hysteria2 · acfd6a
+  - PL · vless · 78090d
+  - PL · vless · 7d872c
+  - PL · vmess · 7b68b1
+  - PL · vless · 3ed077
+  - PL · vless · 9c8386
+  - PL · vless · fc211a
+  - PL · ss · 4bfb1b
+  - PL · ss · e7f762
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - PL · vless · 363adb
+  - PL · vless · e11255
+  - PL · vmess · f569dd
+  - PL · ss · b20ad1
+  - PL · vless · a32318
+  - PL · hysteria2 · acfd6a
+  - PL · vless · 78090d
+  - PL · vless · 7d872c
+  - PL · vmess · 7b68b1
+  - PL · vless · 3ed077
+  - PL · vless · 9c8386
+  - PL · vless · fc211a
+  - PL · ss · 4bfb1b
+  - PL · ss · e7f762
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy
