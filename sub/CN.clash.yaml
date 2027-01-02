@@ -1,0 +1,60 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: CN · vless · decdd8
+  server: 137.175.71.203
+  port: 443
+  udp: true
+  type: vless
+  uuid: 52305933-9911-4b54-b5bc-68042c265511
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: q2BQAa6US5kGdb5JaBykwaAzUWtQJLvO2N-WE7HH0gM
+    short-id: 459f241e0a16f50e
+- name: CN · vless · bdb6b4
+  server: 130.94.120.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
+    short-id: bab903504066c4ca
+- name: CN · vless · 29a161
+  server: 120.55.99.53
+  port: 5600
+  udp: true
+  type: vless
+  uuid: 7618daa4-08c3-4b40-a581-c9a9457be263
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - CN · vless · decdd8
+  - CN · vless · bdb6b4
+  - CN · vless · 29a161
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - CN · vless · decdd8
+  - CN · vless · bdb6b4
+  - CN · vless · 29a161
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

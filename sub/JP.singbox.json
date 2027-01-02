@@ -1,0 +1,1022 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "JP · vless · 3db9c6",
+        "JP · vless · 0e5d75",
+        "JP · ss · e063d2",
+        "JP · vless · e41b39",
+        "JP · ss · 973d5d",
+        "JP · vless · 0f7b36",
+        "JP · vmess · 188161",
+        "JP · vless · ea4e53",
+        "JP · vless · d3420c",
+        "JP · vless · a8b38b",
+        "JP · ss · f0fbd2",
+        "JP · vless · 5c9484",
+        "JP · ss · e974e5",
+        "JP · ss · 56835e",
+        "JP · ss · 92f1d2",
+        "JP · vless · be714b",
+        "JP · ss · f97aeb",
+        "JP · vless · 5984b1",
+        "JP · ss · d321b5",
+        "JP · vless · 631e54",
+        "JP · vless · a9e834",
+        "JP · vless · 6a46ac",
+        "JP · vless · 4a3c71",
+        "JP · vmess · 44b0d3",
+        "JP · ss · 003a04",
+        "JP · vmess · 0c958c",
+        "JP · vless · 1419cd",
+        "JP · ss · e91c24",
+        "JP · vmess · 7be950",
+        "JP · vless · 47ca5f",
+        "JP · vless · b83b2b",
+        "JP · ss · 99dbb8",
+        "JP · vless · e05fad",
+        "JP · ss · 1f62ca",
+        "JP · vmess · e03529",
+        "JP · vless · 56ff7d",
+        "JP · vless · 8470e1",
+        "JP · vless · 0c8625",
+        "JP · ss · ef07f1",
+        "JP · ss · 16da9c",
+        "JP · vless · a56ab3",
+        "JP · vless · f44fff",
+        "JP · ss · 84833e",
+        "JP · vless · 5e271a",
+        "JP · ss · 0c36cf",
+        "JP · vless · 6f579f",
+        "JP · ss · cdcb5f",
+        "JP · vless · 6cf03f",
+        "JP · ss · 21446f",
+        "JP · ss · 8a933e",
+        "JP · ss · 585b84",
+        "JP · ss · 311c5d",
+        "JP · ss · 788534",
+        "JP · ss · 28ce70",
+        "JP · ss · 196b0e",
+        "JP · ss · bd88ea",
+        "JP · ss · e86ceb",
+        "JP · ss · 123bc7",
+        "JP · ss · 2d6f55",
+        "JP · ss · 629f76",
+        "JP · ss · 720e91",
+        "JP · ss · ad9c48",
+        "JP · ss · 1582f9"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "JP · vless · 3db9c6",
+        "JP · vless · 0e5d75",
+        "JP · ss · e063d2",
+        "JP · vless · e41b39",
+        "JP · ss · 973d5d",
+        "JP · vless · 0f7b36",
+        "JP · vmess · 188161",
+        "JP · vless · ea4e53",
+        "JP · vless · d3420c",
+        "JP · vless · a8b38b",
+        "JP · ss · f0fbd2",
+        "JP · vless · 5c9484",
+        "JP · ss · e974e5",
+        "JP · ss · 56835e",
+        "JP · ss · 92f1d2",
+        "JP · vless · be714b",
+        "JP · ss · f97aeb",
+        "JP · vless · 5984b1",
+        "JP · ss · d321b5",
+        "JP · vless · 631e54",
+        "JP · vless · a9e834",
+        "JP · vless · 6a46ac",
+        "JP · vless · 4a3c71",
+        "JP · vmess · 44b0d3",
+        "JP · ss · 003a04",
+        "JP · vmess · 0c958c",
+        "JP · vless · 1419cd",
+        "JP · ss · e91c24",
+        "JP · vmess · 7be950",
+        "JP · vless · 47ca5f",
+        "JP · vless · b83b2b",
+        "JP · ss · 99dbb8",
+        "JP · vless · e05fad",
+        "JP · ss · 1f62ca",
+        "JP · vmess · e03529",
+        "JP · vless · 56ff7d",
+        "JP · vless · 8470e1",
+        "JP · vless · 0c8625",
+        "JP · ss · ef07f1",
+        "JP · ss · 16da9c",
+        "JP · vless · a56ab3",
+        "JP · vless · f44fff",
+        "JP · ss · 84833e",
+        "JP · vless · 5e271a",
+        "JP · ss · 0c36cf",
+        "JP · vless · 6f579f",
+        "JP · ss · cdcb5f",
+        "JP · vless · 6cf03f",
+        "JP · ss · 21446f",
+        "JP · ss · 8a933e",
+        "JP · ss · 585b84",
+        "JP · ss · 311c5d",
+        "JP · ss · 788534",
+        "JP · ss · 28ce70",
+        "JP · ss · 196b0e",
+        "JP · ss · bd88ea",
+        "JP · ss · e86ceb",
+        "JP · ss · 123bc7",
+        "JP · ss · 2d6f55",
+        "JP · ss · 629f76",
+        "JP · ss · 720e91",
+        "JP · ss · ad9c48",
+        "JP · ss · 1582f9"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 3db9c6",
+      "server": "35.213.73.162",
+      "server_port": 443,
+      "uuid": "42fef488-b331-4982-9ac3-5fd7c99488e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY",
+          "short_id": "a93c74ba2bd41e5f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 0e5d75",
+      "server": "139.162.91.182",
+      "server_port": 443,
+      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU",
+          "short_id": "db1a5f5e"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · e063d2",
+      "server": "104.105.137.70",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "zfIzZ8ra2qDXGu9LthR1uA"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · e41b39",
+      "server": "35.213.73.162",
+      "server_port": 8443,
+      "uuid": "42fef488-b331-4982-9ac3-5fd7c99488e4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY",
+          "short_id": "a93c74ba2bd41e5f"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 973d5d",
+      "server": "149.88.103.207",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 0f7b36",
+      "server": "140.245.91.236",
+      "server_port": 52923,
+      "uuid": "f6c628d0-209d-48cd-bf99-627e96138b8e",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "JP · vmess · 188161",
+      "server": "116.206.92.180",
+      "server_port": 443,
+      "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · ea4e53",
+      "server": "43.167.222.161",
+      "server_port": 8443,
+      "uuid": "cc3e05f7-7971-4e82-bf03-f02feee5bb56",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY",
+          "short_id": "0123456789abcdef"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · d3420c",
+      "server": "23.175.24.62",
+      "server_port": 443,
+      "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU",
+          "short_id": "a63367d06006b716"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · a8b38b",
+      "server": "23.175.24.78",
+      "server_port": 443,
+      "uuid": "a725456f-d38d-40f7-933b-eb477a25731e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE",
+          "short_id": "24a3286fe092a0c5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · f0fbd2",
+      "server": "8.216.8.176",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 5c9484",
+      "server": "54.150.156.5",
+      "server_port": 443,
+      "uuid": "bcb0dae5-c1b5-4b81-b703-71ea3566ba9e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU",
+          "short_id": "e66de2a1721ef7a5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · e974e5",
+      "server": "8.211.174.191",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 56835e",
+      "server": "8.216.18.139",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 92f1d2",
+      "server": "8.209.236.2",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · be714b",
+      "server": "132.145.119.56",
+      "server_port": 21467,
+      "uuid": "551bfb4b-7658-4126-a79b-4da0e11e9c92",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "132.145.119.56"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · f97aeb",
+      "server": "47.91.29.60",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 5984b1",
+      "server": "158.101.151.157",
+      "server_port": 443,
+      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
+          "short_id": "684c7531e599dec0"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · d321b5",
+      "server": "8.216.9.217",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 631e54",
+      "server": "116.206.93.33",
+      "server_port": 443,
+      "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
+          "short_id": "9b395e284c122848"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · a9e834",
+      "server": "node2.565651.xyz",
+      "server_port": 443,
+      "uuid": "bf6f8771-654f-4072-a1c9-dadb3b36da56",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4",
+          "short_id": "e295fe30ac8e9c41"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 6a46ac",
+      "server": "45.130.166.125",
+      "server_port": 443,
+      "uuid": "bdae1bbb-5c2b-4d6d-8dd7-8604f1721ac0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QkiUzMgBRc-1sQj52CPbbyoyd0oPtRcVlBdp1ySF11Q",
+          "short_id": "318590c6befcd581"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 4a3c71",
+      "server": "161.33.59.19",
+      "server_port": 443,
+      "uuid": "bf6f8771-654f-4072-a1c9-dadb3b36da56",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4",
+          "short_id": "e295fe30ac8e9c41"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "JP · vmess · 44b0d3",
+      "server": "161.33.20.255",
+      "server_port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 003a04",
+      "server": "8.216.7.48",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vmess",
+      "tag": "JP · vmess · 0c958c",
+      "server": "168.138.43.75",
+      "server_port": 80,
+      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/cctv13.m3u8",
+        "headers": {
+          "Host": "jp01.a0a.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 1419cd",
+      "server": "103.137.215.121",
+      "server_port": 443,
+      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
+          "short_id": "9de0781494911ff3"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · e91c24",
+      "server": "47.91.31.150",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vmess",
+      "tag": "JP · vmess · 7be950",
+      "server": "163.8.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 47ca5f",
+      "server": "31.76.91.98",
+      "server_port": 443,
+      "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuji.etherhub.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
+          "short_id": "bd6f67b6b2152b45"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · b83b2b",
+      "server": "fuji.etherhub.cc",
+      "server_port": 443,
+      "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuji.etherhub.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
+          "short_id": "bd6f67b6b2152b45"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 99dbb8",
+      "server": "163.8.44.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · e05fad",
+      "server": "node2.565651.xyz",
+      "server_port": 22,
+      "uuid": "5fdf9447-06e8-46a9-9cd2-67e949f32f17",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4",
+          "short_id": "814461672b42cf54"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 1f62ca",
+      "server": "163.8.44.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "JP · vmess · e03529",
+      "server": "163.8.44.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 56ff7d",
+      "server": "96.62.214.20",
+      "server_port": 443,
+      "uuid": "de992a29-f171-457c-9ef3-ee6c74c55097",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA",
+          "short_id": "4c9c63a5f4c30175"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 8470e1",
+      "server": "217.156.49.65",
+      "server_port": 443,
+      "uuid": "8a5b9c7c-669e-4bc4-b163-9ef0629027c4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mA-WWKB9AMzUj8CIJVAwVWN0vE23iXHiVdWbulyppRE",
+          "short_id": "95e1d85b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 0c8625",
+      "server": "45.192.207.238",
+      "server_port": 443,
+      "uuid": "c959f936-9291-408d-b3ae-7760044ab902",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA",
+          "short_id": "dbd6ddd1a25499d4"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · ef07f1",
+      "server": "8.216.18.189",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 16da9c",
+      "server": "8.209.198.176",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · a56ab3",
+      "server": "177.3.88.104",
+      "server_port": 46977,
+      "uuid": "5ace207a-c6e5-4d76-9341-c0726e628fe1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · f44fff",
+      "server": "217.156.49.65",
+      "server_port": 2053,
+      "uuid": "0fa4488b-6ab4-479f-affa-4c44fc768ddd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "sRl2ihqJifTgR03Y8sFuP3ZFSeYUKKJ_m5wOv38p9xw",
+          "short_id": "bdb78459"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 84833e",
+      "server": "47.74.18.249",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 5e271a",
+      "server": "45.129.8.204",
+      "server_port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "packet_encoding": "xudp",
+      "transport": {
+        "type": "ws",
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 0c36cf",
+      "server": "8.209.221.90",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 6f579f",
+      "server": "34.104.131.103",
+      "server_port": 443,
+      "uuid": "a680d952-9401-455b-a1c6-a07ff5946b89",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "p8IZlEkguVR3nbhMaRapdPJG9iDVMAJEWjBiwgczu00",
+          "short_id": "52e306c2"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · cdcb5f",
+      "server": "8.216.17.52",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "vless",
+      "tag": "JP · vless · 6cf03f",
+      "server": "209.248.46.191",
+      "server_port": 8443,
+      "uuid": "01031a63-071e-4f08-be37-1cfd2ff60f4c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.python.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw",
+          "short_id": "a26069da"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 21446f",
+      "server": "8.209.249.190",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 8a933e",
+      "server": "8.211.130.59",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 585b84",
+      "server": "8.216.14.94",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 311c5d",
+      "server": "8.216.18.167",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 788534",
+      "server": "8.216.9.151",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 28ce70",
+      "server": "8.216.3.160",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 196b0e",
+      "server": "47.74.17.125",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · bd88ea",
+      "server": "8.216.9.154",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · e86ceb",
+      "server": "8.216.14.14",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 123bc7",
+      "server": "8.216.15.30",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 2d6f55",
+      "server": "8.216.7.10",
+      "server_port": 6666,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 629f76",
+      "server": "47.74.40.77",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 720e91",
+      "server": "8.216.9.42",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · ad9c48",
+      "server": "8.211.174.60",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "JP · ss · 1582f9",
+      "server": "8.216.6.19",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

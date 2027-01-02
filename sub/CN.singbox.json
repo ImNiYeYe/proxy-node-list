@@ -1,0 +1,98 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "CN · vless · decdd8",
+        "CN · vless · bdb6b4",
+        "CN · vless · 29a161"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "CN · vless · decdd8",
+        "CN · vless · bdb6b4",
+        "CN · vless · 29a161"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "CN · vless · decdd8",
+      "server": "137.175.71.203",
+      "server_port": 443,
+      "uuid": "52305933-9911-4b54-b5bc-68042c265511",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "q2BQAa6US5kGdb5JaBykwaAzUWtQJLvO2N-WE7HH0gM",
+          "short_id": "459f241e0a16f50e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CN · vless · bdb6b4",
+      "server": "130.94.120.81",
+      "server_port": 443,
+      "uuid": "02889acc-ec94-4529-bb57-1ea9c0c82d92",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w",
+          "short_id": "bab903504066c4ca"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "CN · vless · 29a161",
+      "server": "120.55.99.53",
+      "server_port": 5600,
+      "uuid": "7618daa4-08c3-4b40-a581-c9a9457be263"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

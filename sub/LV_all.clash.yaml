@@ -1,0 +1,145 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: LV · vless · 791dca
+  server: 31.76.104.239
+  port: 24443
+  udp: true
+  type: vless
+  uuid: 64b73520-b1f0-482d-8abd-3e3e4f030f98
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cdn.onecloudstream.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+- name: LV · vless · d32ef9
+  server: 195.123.213.218
+  port: 443
+  udp: true
+  type: vless
+  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
+    short-id: 3893b2c91ed5b2e3
+- name: LV · vless · fc359b
+  server: lv.bloody-vpn.fun
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2ac8e704-85c5-4253-9a49-669fa5a102f7
+  tls: true
+  servername: lv.bloody-vpn.fun
+  network: ws
+  ws-opts:
+    path: /vpn
+- name: LV · vless · 586e43
+  server: 72.56.53.26
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: status74.killershop.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8
+    short-id: 1b2a3f
+- name: LV · vless · 727563
+  server: 46.28.64.160
+  port: 443
+  udp: true
+  type: vless
+  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
+    short-id: 532e18d89700dc9b
+- name: LV · vless · 770abb
+  server: 195.123.208.230
+  port: 443
+  udp: true
+  type: vless
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+- name: LV · vless · c7e603
+  server: 185.126.66.96
+  port: 24449
+  udp: true
+  type: vless
+  uuid: eef84c38-b4e3-4d11-ad73-734f2c34a89e
+  tls: true
+  servername: 84-38-184-32.sslip.io
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /region-d2
+    headers:
+      Host: 84-38-184-32.sslip.io
+- name: LV · vless · abb8d4
+  server: 185.126.66.96
+  port: 24450
+  udp: true
+  type: vless
+  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
+  tls: true
+  servername: 84-38-184-32.sslip.io
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /region-2
+    headers:
+      Host: 84-38-184-32.sslip.io
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - LV · vless · 791dca
+  - LV · vless · d32ef9
+  - LV · vless · fc359b
+  - LV · vless · 586e43
+  - LV · vless · 727563
+  - LV · vless · 770abb
+  - LV · vless · c7e603
+  - LV · vless · abb8d4
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - LV · vless · 791dca
+  - LV · vless · d32ef9
+  - LV · vless · fc359b
+  - LV · vless · 586e43
+  - LV · vless · 727563
+  - LV · vless · 770abb
+  - LV · vless · c7e603
+  - LV · vless · abb8d4
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

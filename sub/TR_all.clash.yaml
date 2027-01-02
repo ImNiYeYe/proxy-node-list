@@ -1,0 +1,439 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: TR · vless · ca23f1
+  server: 178.83.96.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vless · d505e2
+  server: 178.83.96.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vmess · f69a3a
+  server: 178.83.96.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · ss · 09fb58
+  server: 178.83.96.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TR · ss · bd9eb9
+  server: 178.83.96.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TR · vmess · 009fd6
+  server: 178.83.96.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vmess · 6821d9
+  server: 212.135.82.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vless · 799617
+  server: 212.135.82.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vmess · 5689f7
+  server: 212.135.83.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vless · 6bf765
+  server: 212.135.83.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vmess · 259174
+  server: 82.47.142.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vmess · 73dcab
+  server: 82.47.142.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · ss · 36dd88
+  server: 82.47.142.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TR · vless · 97bdc1
+  server: 82.47.142.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vmess · 97f12d
+  server: 82.22.99.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vmess · e6bac8
+  server: 82.22.99.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vless · fa4936
+  server: 82.22.99.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · ss · b78456
+  server: 82.22.99.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TR · vless · 1a90a4
+  server: 82.47.142.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vmess · 4e4bfe
+  server: 82.22.99.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vmess · 386ab9
+  server: 82.22.99.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vless · c5a662
+  server: 82.22.99.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vmess · 0b6e21
+  server: 82.47.142.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vmess · 6fedf2
+  server: 168.222.66.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: TR · vless · d771c4
+  server: 188.132.174.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- name: TR · vless · 582749
+  server: 168.222.66.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · ss · 419a6c
+  server: 168.222.66.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: TR · vmess · e156bb
+  server: 168.222.66.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: TR · vless · eda81b
+  server: 168.222.66.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: TR · vless · 329a08
+  server: 194.135.34.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 823cd1e4-52c6-523a-a7fa-d8bef2632dfa
+  tls: true
+  servername: media.kadrsevera.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Vw-itbcarlyNZSp46YUDzEb9bH8NlqqeAcPn0LclrVM
+    short-id: 2294b27a302641a0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: TR · vless · 58bdd2
+  server: sawyers-debrief.sports-streams.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: a9cd49f0-72cf-4f97-bf68-7920ed49dab8
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.samsung.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+- name: TR · vless · 338c11
+  server: 87.120.106.173
+  port: 443
+  udp: true
+  type: vless
+  uuid: 729345ab-f70a-4a30-9104-3b29f5fcdc2e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: play.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+    short-id: ''
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - TR · vless · ca23f1
+  - TR · vless · d505e2
+  - TR · vmess · f69a3a
+  - TR · ss · 09fb58
+  - TR · ss · bd9eb9
+  - TR · vmess · 009fd6
+  - TR · vmess · 6821d9
+  - TR · vless · 799617
+  - TR · vmess · 5689f7
+  - TR · vless · 6bf765
+  - TR · vmess · 259174
+  - TR · vmess · 73dcab
+  - TR · ss · 36dd88
+  - TR · vless · 97bdc1
+  - TR · vmess · 97f12d
+  - TR · vmess · e6bac8
+  - TR · vless · fa4936
+  - TR · ss · b78456
+  - TR · vless · 1a90a4
+  - TR · vmess · 4e4bfe
+  - TR · vmess · 386ab9
+  - TR · vless · c5a662
+  - TR · vmess · 0b6e21
+  - TR · vmess · 6fedf2
+  - TR · vless · d771c4
+  - TR · vless · 582749
+  - TR · ss · 419a6c
+  - TR · vmess · e156bb
+  - TR · vless · eda81b
+  - TR · vless · 329a08
+  - TR · vless · 58bdd2
+  - TR · vless · 338c11
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - TR · vless · ca23f1
+  - TR · vless · d505e2
+  - TR · vmess · f69a3a
+  - TR · ss · 09fb58
+  - TR · ss · bd9eb9
+  - TR · vmess · 009fd6
+  - TR · vmess · 6821d9
+  - TR · vless · 799617
+  - TR · vmess · 5689f7
+  - TR · vless · 6bf765
+  - TR · vmess · 259174
+  - TR · vmess · 73dcab
+  - TR · ss · 36dd88
+  - TR · vless · 97bdc1
+  - TR · vmess · 97f12d
+  - TR · vmess · e6bac8
+  - TR · vless · fa4936
+  - TR · ss · b78456
+  - TR · vless · 1a90a4
+  - TR · vmess · 4e4bfe
+  - TR · vmess · 386ab9
+  - TR · vless · c5a662
+  - TR · vmess · 0b6e21
+  - TR · vmess · 6fedf2
+  - TR · vless · d771c4
+  - TR · vless · 582749
+  - TR · ss · 419a6c
+  - TR · vmess · e156bb
+  - TR · vless · eda81b
+  - TR · vless · 329a08
+  - TR · vless · 58bdd2
+  - TR · vless · 338c11
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

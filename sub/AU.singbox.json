@@ -1,0 +1,148 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "proxy",
+      "outbounds": [
+        "auto",
+        "AU · ss · e02d58",
+        "AU · vmess · 49a4e0",
+        "AU · vless · 58ae3d",
+        "AU · ss · 8f1c16",
+        "AU · vless · e39cc7",
+        "AU · vless · f9fc2e"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "AU · ss · e02d58",
+        "AU · vmess · 49a4e0",
+        "AU · vless · 58ae3d",
+        "AU · ss · 8f1c16",
+        "AU · vless · e39cc7",
+        "AU · vless · f9fc2e"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "AU · ss · e02d58",
+      "server": "158.173.18.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "AU · vmess · 49a4e0",
+      "server": "158.173.18.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AU · vless · 58ae3d",
+      "server": "51.161.204.242",
+      "server_port": 443,
+      "uuid": "3c778768-d511-4221-8be3-3eba45640e9e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24",
+          "short_id": "d432fe14bbdc17f6"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "AU · ss · 8f1c16",
+      "server": "158.173.18.209",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "AU · vless · e39cc7",
+      "server": "54.79.198.219",
+      "server_port": 443,
+      "uuid": "aad760a3-568c-4a1a-87c0-d2391d6a98fe",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.stengg.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fm7qI7Drv4UzQBzFatMEeQ2Rtd_a_Ew209x_SC7pfkc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "AU · vless · f9fc2e",
+      "server": "153.76.249.188",
+      "server_port": 443,
+      "uuid": "5dd77050-4f65-47be-90f8-2d64e69bc47f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rK0XMkfOhY0bmtRPMqlYFIdHNp_ykgTGKJak5yh3NCk",
+          "short_id": "9ac65dd266d4055d"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "proxy"
+  }
+}

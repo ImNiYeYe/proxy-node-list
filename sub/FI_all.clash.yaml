@@ -1,0 +1,175 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: FI · vless · fa2f8f
+  server: 65.109.219.49
+  port: 443
+  udp: true
+  type: vless
+  uuid: fc27b8cf-e2d4-4e72-a6bb-b87c73476257
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4
+    short-id: e0a9a29791b649a4
+- name: FI · vless · 257608
+  server: 95.216.27.15
+  port: 2054
+  udp: true
+  type: vless
+  uuid: 041a57f7-e511-400a-96a3-ab2072774e72
+  tls: true
+  servername: www.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+- name: FI · vless · c8f5d5
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+- name: FI · vless · d8f081
+  server: 85.192.48.7
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4ba64596-6583-4572-bdc8-e2be1f9edc54
+  tls: true
+  servername: api1.rust-drive.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: R8rauEE9FOHjM9c21yl003o1uhF8suhk15yANhFiK3A
+    short-id: 218e3469a22716c7
+- name: FI · vless · e58c53
+  server: 164.5.225.111
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- name: FI · hysteria2 · 869d60
+  server: 95.85.251.241
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e45bf00-1479-42fc-93b4-2afea7940557
+  sni: fi.sk33t.lol
+  alpn:
+  - h3
+- name: FI · vless · a994df
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.bing.com
+  alpn:
+  - h3
+  client-fingerprint: qq
+  reality-opts:
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+- name: FI · vless · 07c3f3
+  server: 87.121.89.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7af8ad56-33ce-4f3d-ad15-ef32a71d67f7
+  flow: xtls-rprx-vision
+  tls: true
+  servername: hosting.sywl5.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
+    short-id: fa6ca0ce38e58033
+- name: FI · vless · 2fc686
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: chrome
+- name: FI · hysteria2 · c90f94
+  server: dl.shayanshopsoftnew.ir
+  port: 27822
+  udp: true
+  type: hysteria2
+  password: 55sr4jfcmwvaddh4
+  sni: dl.shayanshopsoftnew.ir
+  alpn:
+  - h3
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+- name: FI · hysteria2 · 641563
+  server: 31.76.80.69
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 6aab8efdf13945829ae3699c342be406
+  sni: fiproxy1.lockdwn.com
+  obfs: salamander
+  obfs-password: uw9b2qq5rx
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - FI · vless · fa2f8f
+  - FI · vless · 257608
+  - FI · vless · c8f5d5
+  - FI · vless · d8f081
+  - FI · vless · e58c53
+  - FI · hysteria2 · 869d60
+  - FI · vless · a994df
+  - FI · vless · 07c3f3
+  - FI · vless · 2fc686
+  - FI · hysteria2 · c90f94
+  - FI · hysteria2 · 641563
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - FI · vless · fa2f8f
+  - FI · vless · 257608
+  - FI · vless · c8f5d5
+  - FI · vless · d8f081
+  - FI · vless · e58c53
+  - FI · hysteria2 · 869d60
+  - FI · vless · a994df
+  - FI · vless · 07c3f3
+  - FI · vless · 2fc686
+  - FI · hysteria2 · c90f94
+  - FI · hysteria2 · 641563
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

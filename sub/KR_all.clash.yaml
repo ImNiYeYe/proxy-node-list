@@ -1,0 +1,735 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: KR · vless · ae3c0e
+  server: 147.90.31.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vmess · 24b20b
+  server: 147.90.31.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 893357
+  server: 147.90.31.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vmess · 588ea3
+  server: 147.90.31.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 057cec
+  server: 147.90.31.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vmess · 3d6815
+  server: 147.90.31.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 14ac0a
+  server: 82.41.188.101
+  port: 443
+  udp: true
+  type: vless
+  uuid: 027b0ae1-7a98-45ef-9ebb-f449d48baa1f
+  tls: true
+  servername: 6d92a0t.de27.quorral.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: suhSVR3hxVXQ3gXOyNcrO00SuzSp7iQwqbfB4mriZUI
+    short-id: a2676c52e73fd4d3
+- name: KR · vmess · 75d566
+  server: 147.90.31.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · ss · 467c96
+  server: 147.90.31.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: KR · vmess · 5ad952
+  server: 147.90.31.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 8aae30
+  server: 84.75.64.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: 3635cct.nl20.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
+    short-id: ba451acdec853fb8
+- name: KR · vless · 954c18
+  server: 82.41.188.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
+  tls: true
+  servername: f3b21at.de23.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+    short-id: 08485ad122fafbd5
+- name: KR · vless · 7e6205
+  server: bcfac2g.pl4.fernpath.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  packet-encoding: xudp
+  tls: true
+  servername: bcfac2g.pl4.fernpath.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY
+    short-id: ed2826587d6cd9a7
+  network: grpc
+  grpc-opts:
+    grpc-service-name: a3bc68a87656
+- name: KR · vless · 0f0644
+  server: 84.75.64.108
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  servername: bcd707t.es21.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
+    short-id: 44c5c40fa91e2b97
+- name: KR · vless · 1a55da
+  server: 82.41.188.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  tls: true
+  servername: 3642abt.pl4.fernpath.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+- name: KR · ss · e804ab
+  server: 158.247.239.153
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: KR · vmess · 352e8e
+  server: 158.247.233.85
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vmess · f813c9
+  server: 64.176.226.66
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · ss · 800a84
+  server: 141.164.54.56
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: KR · vless · 8e3fa9
+  server: 158.247.239.153
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vless · 587229
+  server: 158.247.218.240
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vless · 809112
+  server: 141.164.37.134
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vless · 007b01
+  server: 141.164.34.105
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vmess · 045ab8
+  server: 141.164.37.134
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vmess · eaf730
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+- name: KR · ss · f5edb6
+  server: 141.164.34.105
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: KR · vmess · 510673
+  server: 158.247.233.85
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vmess · 6272ea
+  server: 158.247.218.240
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vmess · b3f408
+  server: 141.164.54.56
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 442b20
+  server: 158.247.233.85
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vmess · d99ded
+  server: 141.164.54.56
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 2085fe
+  server: 64.176.226.66
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vless · 82c587
+  server: 141.164.34.105
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vless · 0224dd
+  server: 141.164.54.56
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · ss · 9816b0
+  server: 141.164.37.134
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: KR · vmess · da6506
+  server: 158.247.239.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · d872fc
+  server: 158.247.197.93
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR · vmess · 743023
+  server: 129.154.61.196
+  port: 800
+  udp: true
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+- name: KR · ss · 02644d
+  server: 158.247.197.93
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: KR · vmess · b410d0
+  server: 158.247.225.206
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: KR · vless · 9c05b4
+  server: 82.41.188.67
+  port: 443
+  udp: true
+  type: vless
+  uuid: 97095dcd-28c1-40c6-be6f-aa1679119586
+  tls: true
+  servername: 9adc8ft.pl14.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+    short-id: a617e095283c19d1
+- name: KR · vless · d5b826
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: KR · vless · 7da921
+  server: 84.75.64.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+- name: KR · vmess · c77e2e
+  server: dog-hk.kunlun01dns.com
+  port: 21020
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+- name: KR · hysteria2 · 3b7d33
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: KR · vmess · 61dd9c
+  server: 141.164.34.105
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+- name: KR · vless · a058ba
+  server: 152.67.211.114
+  port: 58337
+  udp: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  network: ws
+  ws-opts:
+    path: /flow=fp=firefoxsecurity=tls
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+- name: KR · vless · 058d29
+  server: 8.220.219.254
+  port: 443
+  udp: true
+  type: vless
+  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  network: ws
+  ws-opts:
+    path: /ws
+- name: KR · vless · a0bd64
+  server: 124.57.36.207
+  port: 37020
+  udp: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  tls: true
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: firefly-free-nodes.pages.dev
+- name: KR · vless · 184660
+  server: 43.202.192.75
+  port: 443
+  udp: true
+  type: vless
+  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: KR · vless · 6b8649
+  server: 31691bg.nl19.velvetoak.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: b1bf111a-d45f-4529-8461-c97ff9896513
+  tls: true
+  servername: 31691bg.nl19.velvetoak.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 4086b823c830
+- name: KR · vmess · a8c27a
+  server: 140.238.2.81
+  port: 39892
+  udp: true
+  type: vmess
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+    headers:
+      Host: www.bing.com
+- name: KR · vless · 087a55
+  server: 203.227.191.97
+  port: 443
+  udp: true
+  type: vless
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+- name: KR · vless · 93d263
+  server: 3.39.252.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  flow: xtls-rprx-vision
+  tls: true
+  servername: weolt.weolbu.com
+  client-fingerprint: chrome
+- name: KR · hysteria2 · a6c286
+  server: 168.107.24.19
+  port: 443
+  udp: true
+  type: hysteria2
+  password: f291b24a-1389-44e5-a741-eb02e1434e7e
+  sni: a-trust.at
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: salamander
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - KR · vless · ae3c0e
+  - KR · vmess · 24b20b
+  - KR · vless · 893357
+  - KR · vmess · 588ea3
+  - KR · vless · 057cec
+  - KR · vmess · 3d6815
+  - KR · vless · 14ac0a
+  - KR · vmess · 75d566
+  - KR · ss · 467c96
+  - KR · vmess · 5ad952
+  - KR · vless · 8aae30
+  - KR · vless · 954c18
+  - KR · vless · 7e6205
+  - KR · vless · 0f0644
+  - KR · vless · 1a55da
+  - KR · ss · e804ab
+  - KR · vmess · 352e8e
+  - KR · vmess · f813c9
+  - KR · ss · 800a84
+  - KR · vless · 8e3fa9
+  - KR · vless · 587229
+  - KR · vless · 809112
+  - KR · vless · 007b01
+  - KR · vmess · 045ab8
+  - KR · vmess · eaf730
+  - KR · ss · f5edb6
+  - KR · vmess · 510673
+  - KR · vmess · 6272ea
+  - KR · vmess · b3f408
+  - KR · vless · 442b20
+  - KR · vmess · d99ded
+  - KR · vless · 2085fe
+  - KR · vless · 82c587
+  - KR · vless · 0224dd
+  - KR · ss · 9816b0
+  - KR · vmess · da6506
+  - KR · vless · d872fc
+  - KR · vmess · 743023
+  - KR · ss · 02644d
+  - KR · vmess · b410d0
+  - KR · vless · 9c05b4
+  - KR · vless · d5b826
+  - KR · vless · 7da921
+  - KR · vmess · c77e2e
+  - KR · hysteria2 · 3b7d33
+  - KR · vmess · 61dd9c
+  - KR · vless · a058ba
+  - KR · vless · 058d29
+  - KR · vless · a0bd64
+  - KR · vless · 184660
+  - KR · vless · 6b8649
+  - KR · vmess · a8c27a
+  - KR · vless · 087a55
+  - KR · vless · 93d263
+  - KR · hysteria2 · a6c286
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - KR · vless · ae3c0e
+  - KR · vmess · 24b20b
+  - KR · vless · 893357
+  - KR · vmess · 588ea3
+  - KR · vless · 057cec
+  - KR · vmess · 3d6815
+  - KR · vless · 14ac0a
+  - KR · vmess · 75d566
+  - KR · ss · 467c96
+  - KR · vmess · 5ad952
+  - KR · vless · 8aae30
+  - KR · vless · 954c18
+  - KR · vless · 7e6205
+  - KR · vless · 0f0644
+  - KR · vless · 1a55da
+  - KR · ss · e804ab
+  - KR · vmess · 352e8e
+  - KR · vmess · f813c9
+  - KR · ss · 800a84
+  - KR · vless · 8e3fa9
+  - KR · vless · 587229
+  - KR · vless · 809112
+  - KR · vless · 007b01
+  - KR · vmess · 045ab8
+  - KR · vmess · eaf730
+  - KR · ss · f5edb6
+  - KR · vmess · 510673
+  - KR · vmess · 6272ea
+  - KR · vmess · b3f408
+  - KR · vless · 442b20
+  - KR · vmess · d99ded
+  - KR · vless · 2085fe
+  - KR · vless · 82c587
+  - KR · vless · 0224dd
+  - KR · ss · 9816b0
+  - KR · vmess · da6506
+  - KR · vless · d872fc
+  - KR · vmess · 743023
+  - KR · ss · 02644d
+  - KR · vmess · b410d0
+  - KR · vless · 9c05b4
+  - KR · vless · d5b826
+  - KR · vless · 7da921
+  - KR · vmess · c77e2e
+  - KR · hysteria2 · 3b7d33
+  - KR · vmess · 61dd9c
+  - KR · vless · a058ba
+  - KR · vless · 058d29
+  - KR · vless · a0bd64
+  - KR · vless · 184660
+  - KR · vless · 6b8649
+  - KR · vmess · a8c27a
+  - KR · vless · 087a55
+  - KR · vless · 93d263
+  - KR · hysteria2 · a6c286
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy

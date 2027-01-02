@@ -1,0 +1,346 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: PL · ss · 4bfb1b
+  server: 156.67.120.205
+  port: 51628
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+- name: PL · vless · f4919e
+  server: 31.77.129.187
+  port: 443
+  udp: true
+  type: vless
+  uuid: 600ad87c-a7ac-4f5f-af54-77c488bdbf37
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.arm.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: byVs3WcIhJEHbHm1TV8NtwmmELscoxSTxRA26Azu03k
+    short-id: fafeb7d1fb8c
+- name: PL · vless · d0904b
+  server: 151.115.96.84
+  port: 6748
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: culpavd.net
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · a32318
+  server: 81.90.17.116
+  port: 777
+  udp: true
+  type: vless
+  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
+  tls: true
+  servername: it.nvidia.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
+    short-id: 8a0cce76
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: PL · vless · 2baa5e
+  server: tg.riotvpn.eu
+  port: 443
+  udp: true
+  type: vless
+  uuid: a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: lk.vkimages.io
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho
+    short-id: 2f49bccf11150ef2
+- name: PL · vless · 2462db
+  server: 151.115.90.68
+  port: 9193
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: perferendisfh.net
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · df620e
+  server: 151.115.90.66
+  port: 7937
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rerumox.nl
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · 280e04
+  server: 151.115.89.179
+  port: 7382
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: nonhr.info
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · 6d022d
+  server: 151.115.88.57
+  port: 6613
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: consequaturvk.biz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · 6b2425
+  server: 151.115.90.69
+  port: 6266
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: recusandaeoa.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · 4be0d4
+  server: 146.59.83.117
+  port: 443
+  udp: true
+  type: vless
+  uuid: b6f58039-8538-48b1-ba0a-d1a9d535d3a3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-GjSqEth-kfU_GqsnsKG51ZmnzGJL8-6ix2HMYmpAg
+    short-id: b36c088eb2
+- name: PL · vless · 85c187
+  server: 151.115.90.20
+  port: 7362
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sitvh.info
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vmess · 7b68b1
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: PL · vless · 0ed906
+  server: 82.118.22.161
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+- name: PL · vmess · f569dd
+  server: 84.20.4.84
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: PL · ss · b20ad1
+  server: 84.20.4.84
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: PL · vless · 2eb0aa
+  server: 151.115.90.91
+  port: 6167
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: hicmg.info
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · 7b7920
+  server: 151.115.90.48
+  port: 7298
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: velitkm.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · d2fa97
+  server: 151.115.89.182
+  port: 6679
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: utks.nl
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · hysteria2 · 9cec70
+  server: 45.198.0.147
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e45bf00-1479-42fc-93b4-2afea7940557
+  sni: pl.sk33t.lol
+- name: PL · vless · d8187d
+  server: 185.223.57.104
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: random
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+- name: PL · vless · ff61d6
+  server: 151.115.89.11
+  port: 6658
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: utpn.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: PL · vless · 87c6e8
+  server: 82.22.41.57
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision-udp443
+  tls: true
+  servername: usher.ttvnw.net
+  client-fingerprint: chrome
+proxy-groups:
+- name: Proxy
+  type: select
+  proxies:
+  - Auto
+  - DIRECT
+  - PL · ss · 4bfb1b
+  - PL · vless · f4919e
+  - PL · vless · d0904b
+  - PL · vless · a32318
+  - PL · vless · 2baa5e
+  - PL · vless · 2462db
+  - PL · vless · df620e
+  - PL · vless · 280e04
+  - PL · vless · 6d022d
+  - PL · vless · 6b2425
+  - PL · vless · 4be0d4
+  - PL · vless · 85c187
+  - PL · vmess · 7b68b1
+  - PL · vless · 0ed906
+  - PL · vmess · f569dd
+  - PL · ss · b20ad1
+  - PL · vless · 2eb0aa
+  - PL · vless · 7b7920
+  - PL · vless · d2fa97
+  - PL · hysteria2 · 9cec70
+  - PL · vless · d8187d
+  - PL · vless · ff61d6
+  - PL · vless · 87c6e8
+- name: Auto
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - PL · ss · 4bfb1b
+  - PL · vless · f4919e
+  - PL · vless · d0904b
+  - PL · vless · a32318
+  - PL · vless · 2baa5e
+  - PL · vless · 2462db
+  - PL · vless · df620e
+  - PL · vless · 280e04
+  - PL · vless · 6d022d
+  - PL · vless · 6b2425
+  - PL · vless · 4be0d4
+  - PL · vless · 85c187
+  - PL · vmess · 7b68b1
+  - PL · vless · 0ed906
+  - PL · vmess · f569dd
+  - PL · ss · b20ad1
+  - PL · vless · 2eb0aa
+  - PL · vless · 7b7920
+  - PL · vless · d2fa97
+  - PL · hysteria2 · 9cec70
+  - PL · vless · d8187d
+  - PL · vless · ff61d6
+  - PL · vless · 87c6e8
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,Proxy
